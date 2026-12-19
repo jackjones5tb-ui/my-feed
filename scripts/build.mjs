@@ -124,9 +124,9 @@ async function collectTrends(t) {
     const newsUrl = tag(news, "ht:news_item_url");
     const pic = tag(news, "ht:news_item_picture") || tag(b, "ht:picture");
     return {
-      title: newsTitle ? `${term}: ${newsTitle}` : term,
+      title: newsTitle || term.replace(/^./, c => c.toUpperCase()),
       link: /^https?:\/\//.test(newsUrl) ? newsUrl : `https://www.google.com/search?q=${encodeURIComponent(term)}`,
-      source: [traffic && traffic + " searches", tag(news, "ht:news_item_source")].filter(Boolean).join(" · "),
+      source: ["🔥 " + term, traffic && traffic + " searches", tag(news, "ht:news_item_source")].filter(Boolean).join(" · "),
       date: Date.parse(tag(b, "pubDate")) || 0,
       image: /^https:\/\//.test(pic) ? pic : ""
     };
