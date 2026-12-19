@@ -1,5 +1,5 @@
 {
- "updated": 1797718072653,
+ "updated": 1797718253146,
  "topics": [
   {
    "name": "BMW",
@@ -54,13 +54,6 @@
    "query": "BeamNG",
    "items": [
     {
-     "title": "BeamNG.drive \"Западный скоростной диаметр - карта автомагистрали Санкт-Петербурга в масштабе 1:1\"",
-     "link": "https://www.playground.ru/beamng_drive/file/beamng_drive_zapadnyj_skorostnoj_diametr_karta_avtomagistrali_sankt_peterburga_v_masshtabe_1_1-1901232",
-     "source": "PlayGround.ru",
-     "date": 1797646200000,
-     "image": "https://i.playground.ru/e/n_KfivcfzM-7MireTUwXcA.png"
-    },
-    {
      "title": "BeamNG.drive si aggiorna alla versione 0.41: arriva una spettacolare mappa innevata e un nuovo fuoristrada",
      "link": "https://www.italiatopgames.it/articoli/news/beamng-drive-si-aggiorna-alla-versione-0-41-arriva-una-spettacolare-mappa-innevata-e-un-nuovo-fuoristrada/163630/",
      "source": "ItaliaTopGames",
@@ -89,11 +82,18 @@
      "image": "https://www.tecnogus.com.co/wp-content/uploads/2026/12/BeamNG.drive-actualizacion-0.41-gratis-en-Steam-y-PS5.webp"
     },
     {
-     "title": "10余年持续续迭代打磨！96%好评如潮《BeamNG.drive》又免费大更新",
-     "link": "https://www.msn.cn/zh-cn/gaming/%E7%94%B5%E8%84%91%E6%B8%B8%E6%88%8F/10%E4%BD%99%E5%B9%B4%E6%8C%81%E7%BB%AD%E7%BB%AD%E8%BF%AD%E4%BB%A3%E6%89%93%E7%A3%A8-96-%E5%A5%BD%E8%AF%84%E5%A6%82%E6%BD%AE-beamng-drive-%E5%8F%88%E5%85%8D%E8%B4%B9%E5%A4%A7%E6%9B%B4%E6%96%B0/ar-AA2jKqlp",
-     "source": "小黑盒游戏 on MSN",
-     "date": 1797448405000,
-     "image": "https://www.bing.com/th?id=ONUT.zRaD_oe7DBcp6WIm0ur-3Q&pid=News&w=800&h=450&c=14"
+     "title": "BeamNG.drive - Official update 0.41 overview trailer",
+     "link": "https://www.msn.com/en-us/news/other/beamngdrive-official-update-041-overview-trailer/vi-AA2jL5AH",
+     "source": "IGN on MSN",
+     "date": 1797433277000,
+     "image": "https://www.bing.com/th?id=ONUT.QZf84bhgQtMe_KiwjfP9uw&pid=News&w=800&h=450&c=14"
+    },
+    {
+     "title": "BeamNG.drive Update 0.41 Adds North Cascades Map, New Vehicles and More",
+     "link": "https://www.operationsports.com/beamng-drive-update-0-41-adds-north-cascades-map-new-vehicles-and-more/",
+     "source": "Operation Sports",
+     "date": 1797432840000,
+     "image": "https://www.bing.com/th?id=ONUT.BEC30dsTq5t-HnzqqAjDHQ&pid=News&w=800&h=450&c=14"
     }
    ]
   },
@@ -185,11 +185,11 @@
      "image": "https://www.bing.com/th?id=ONUT.H7xPwL_jdmNFA8cCx_Ozeg&pid=News&w=800&h=450&c=14"
     },
     {
-     "title": "Take-Two Reportedly Sends Cease-and-Desist Letters to GTA VI PC Port Developers",
-     "link": "https://twistedvoxel.com/gta-vi-pc-port-take-two-legal-notices/",
-     "source": "Twisted Voxel",
-     "date": 1797666300000,
-     "image": "https://twistedvoxel.com/wp-content/uploads/2026/08/gta-vi-screenshots-3-1024x576.png"
+     "title": "All 40 GTA 6 Illegal Operations Locations and Gangs",
+     "link": "https://www.vice.com/en/article/gta-6-illegal-operations-locations/",
+     "source": "VICE",
+     "date": 1797665220000,
+     "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/All-40-GTA-6-Illegal-Operations-Locations-and-Gangs.jpg?w=1280"
     }
    ]
   },
@@ -198,25 +198,11 @@
    "query": "\"AI agents\" OR Anthropic OR OpenAI",
    "items": [
     {
-     "title": "Anthropic's rally makes its seven founders worth nearly $260 billion on paper",
-     "link": "https://www.calcalistech.com/ctechnews/article/hyztgunz7g",
-     "source": "CTech",
-     "date": 1797684480000,
-     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/11/21/S1YHeSyk7x/S1YHeSyk7x_1_100_2000_1126_0_large.jpg"
-    },
-    {
      "title": "Hackers are targeting British firms with AI agents that work around the clock to find and exploit security flaws, experts warn",
      "link": "https://www.dailymail.com/news/article-16382455/Hackers-targeting-British-firms-AI-agents-work-clock-exploit-security-flaws-experts-warn.html",
      "source": "Daily Mail",
      "date": 1797684060000,
      "image": "https://www.bing.com/th?id=ONUT.C40HdUz7qVGYZX2e8Wo2kQ&pid=News&w=800&h=450&c=14"
-    },
-    {
-     "title": "Anthropic’s AI agents asked for permission 61,435 times in one day",
-     "link": "https://www.msn.com/en-us/news/other/anthropic-s-ai-agents-asked-for-permission-61435-times-in-one-day/ar-AA2jWhAi",
-     "source": "The Jerusalem Post on MSN",
-     "date": 1797681889000,
-     "image": "https://www.bing.com/th?id=ONUT.2-mg2hnFi-GD9daFwoPNHg&pid=News&w=800&h=450&c=14"
     },
     {
      "title": "Prediction: A $10,000 investment in Anthropic made now will be worth this much by the end of 2027",
@@ -233,11 +219,25 @@
      "image": "https://i.insider.com/6b26ab44480751c4521e05aa?width=1200&format=jpeg"
     },
     {
-     "title": "Deepwater ranks SpaceX’s Grok first among AI agents, ahead of Instinct and Meta’s Muse",
-     "link": "https://cryptobriefing.com/deepwater-ranks-grok-first-ai-agents/",
-     "source": "Crypto Briefing",
-     "date": 1797676500000,
-     "image": "https://www.bing.com/th?id=ONUT.PIRQBgLjsJTJOSj9eR20Dw&pid=News&w=800&h=450&c=14"
+     "title": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge",
+     "link": "https://247wallst.com/investing/2026/12/19/anthropic-just-surpassed-2-trillion-in-market-value-and-is-19-billion-away-from-dethroning-elon-musks-spacex-heres-which-stock-has-the-edge/",
+     "source": "24/7 Wall St.",
+     "date": 1797670020000,
+     "image": "https://247wallst.com/wp-content/uploads/2020/06/imageForEntry1-f4R.jpg"
+    },
+    {
+     "title": "Anthropic just turned up the volume on its OpenAI rivalry",
+     "link": "https://www.msn.com/en-us/technology/tech-companies/anthropic-just-turned-up-the-volume-on-its-openai-rivalry/ar-AA2jWLR7",
+     "source": "TheStreet on MSN",
+     "date": 1797669180000,
+     "image": "https://www.bing.com/th?id=ONUT.tt1xHcJzj1u5it7oOwormg&pid=News&w=800&h=450&c=14"
+    },
+    {
+     "title": "Anthropic Co-Founder Daniela Amodei Named the Richest Self-Made Woman in the US",
+     "link": "https://www.vanityfair.com/story/daniela-amodei-richest-woman-america",
+     "source": "Vanity Fair",
+     "date": 1797669060000,
+     "image": "https://media.vanityfair.com/photos/6b26ac2530e497c078d63a34/16:9/w_1280,c_limit/GettyImages-2280291520.jpg"
     }
    ]
   },
@@ -253,25 +253,11 @@
      "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-12/Bild1.jpg?h=b01e9e5c"
     },
     {
-     "title": "Netherlands Explores Domestic Maintenance for Ukrainian F-16 Fleet",
-     "link": "https://thedefensepost.com/2026/12/19/netherlands-explores-domestic-maintenance-for-ukrainian-f-16-fleet/",
-     "source": "The Defense Post",
-     "date": 1797660780000,
-     "image": "https://thedefensepost.com/wp-content/uploads/2026/11/tdp-ukraine-f16-sustainment-sale.jpg"
-    },
-    {
-     "title": "Netherlands Contracts Local Shipyard to Build Armed Amphibious Boats",
-     "link": "https://thedefensepost.com/2026/12/19/netherlands-contracts-local-shipyard-to-build-armed-amphibious-boats/",
-     "source": "The Defense Post",
-     "date": 1797652860000,
-     "image": "https://thedefensepost.com/wp-content/uploads/2026/12/netherlands-armed-amphibious-boats.jpg"
-    },
-    {
-     "title": "First-time home buyers in the Netherlands can borrow up to 21,840 euros more in 2027",
-     "link": "https://nltimes.nl/2026/12/19/first-time-home-buyers-netherlands-can-borrow-21840-euros-2027",
+     "title": "Netherlands aims to attract skilled foreign workers for key shortage sectors such AI",
+     "link": "https://nltimes.nl/2026/12/19/netherlands-aims-attract-skilled-foreign-workers-key-shortage-sectors-ai",
      "source": "NL Times",
-     "date": 1797639240000,
-     "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2022-07/Depositphotos_583043432_S.jpg?h=82f92a78"
+     "date": 1797645180000,
+     "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-01/Depositphotos_737422272_XL.jpg?h=3b5a4a44"
     },
     {
      "title": "Netherlands Flags 22 Nigerian States With High Violence Risk Ahead of 2027 Elections",
@@ -281,11 +267,25 @@
      "image": "https://cdn.legit.ng/images/1200x675/230bcb939cf9002a.jpeg?v=1"
     },
     {
-     "title": "BREAKING NEWS: Boskalis leaves the Netherlands after 116 years",
-     "link": "https://www.dredgingtoday.com/2026/12/18/breaking-news-boskalis-leaves-the-netherlands-after-116-years",
-     "source": "Dredging Today",
-     "date": 1797561780000,
-     "image": "https://www.bing.com/th?id=ONUT.RBIMoUWQZ71Zu4TYebKnUg&pid=News&w=800&h=450&c=14"
+     "title": "Netherlands Lists 13 Temporary Residence Categories That Cannot Qualify Foreigners for Citizenship",
+     "link": "https://www.legit.ng/world/1747394-netherlands-lists-13-temporary-residence-categories-qualify-foreigners-citizenship/",
+     "source": "Legit.ng",
+     "date": 1797558540000,
+     "image": "https://cdn.legit.ng/images/1200x675/73a1c57eff5e718b.jpeg?v=1"
+    },
+    {
+     "title": "The Netherlands wants to charge its rich on the way out. Europe’s exit-tax history says it may backfire",
+     "link": "https://www.msn.com/en-us/money/economy/the-netherlands-wants-to-charge-its-rich-on-the-way-out-europe-s-exit-tax-history-says-it-may-backfire/ar-AA2jPKx9",
+     "source": "Fortune on MSN",
+     "date": 1797552120000,
+     "image": "https://www.bing.com/th?id=ONUT.BRmTj84hKvyNVVly7fGTAA&pid=News&w=800&h=450&c=14"
+    },
+    {
+     "title": "Iconic views of the Netherlands: Amsterdam, Zaanse Schans, The Hague & more | DroneTV",
+     "link": "https://www.msn.com/en-us/travel/north-america-and-caribbean-travel/iconic-views-of-the-netherlands-amsterdam-zaanse-schans-the-hague-more-dronetv/vi-AA2jS9vK",
+     "source": "Amazon S3 on MSN",
+     "date": 1797544578000,
+     "image": "https://www.bing.com/th?id=ONUT.8U3oA2ZZLH9InvyUjCnU0g&pid=News&w=800&h=450&c=14"
     }
    ]
   },
@@ -301,39 +301,25 @@
      "image": "https://www.motorbiscuit.com/wp-content/uploads/2026/12/kevin-talbot-rc-jeep-range-rover-enhanced.jpg"
     },
     {
-     "title": "JohnnyQ90 Was Testing New Wheels on His 1/10 RC Chevy K10. Then a Working V8 Showed Up",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcG56eVc0cThmWEIxY1JKd1dEVEg2bkpBdGZhVTU5cWlnUDhiQlhrT1pwblRDZ3pZejBQQ0Nab0stbG5mdEk4X3UwQUU4NHllSEtGeF8xaW5YVlhsc3FOeVpSWlNockxEZ2xaeFNDMjVxLTdJRzdjcl8xckJ5N2N2WlQ4VmU4bnU0d3IwTnJzMUk1Q0RXbW1VdzJ1NmdfRlJNU2E1Sk13WUN0eWRXYzJZNVFWcHhZZw?oc=5",
-     "source": "MotorBiscuit",
-     "date": 1797552711000,
-     "image": ""
+     "title": "Axial Wraith RC crawler review and off-road performance",
+     "link": "https://www.msn.com/en-us/news/other/axial-wraith-rc-crawler-review-and-off-road-performance/vi-AA1I85VU",
+     "source": "RC Test Fight on MSN",
+     "date": 1797189518000,
+     "image": "https://www.bing.com/th?id=ONUT.UpJGC4vOpwsuN66jTLSQ-Q&pid=News&w=800&h=450&c=14"
     },
     {
-     "title": "PRI 2026 Off-Road Vehicles: Trophy Trucks, Bouncers, And Ultra4",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSUhaaVliU09XRS0yMlQzVUxvb3k0UW9neC1BV2xaTFBIZjlUWGduSjdtaHdKaTlCUTRHOFlmZnF5cXVCSm9odEt6U2tEelhETlFoc0xNWGVLdUxnb3FMXzNpOVc2NmxtcnVkcUJOYzZ1dGFrcEM5YTF3b1FmZV9uVWdVaGZzYkd6dVc3Tm9BTU5KQTVjeE80T09DVzZmZGdaaEo2azBkb2ZwRnc?oc=5",
-     "source": "Off Road Xtreme",
-     "date": 1797543732000,
-     "image": ""
+     "title": "Traxxas Maxx Slash: Built for tough RC performance",
+     "link": "https://www.msn.com/en-ca/news/other/traxxas-maxx-slash-built-for-tough-rc-performance/vi-AA2jpr6P",
+     "source": "kpopRC on MSN",
+     "date": 1797061223000,
+     "image": "https://www.bing.com/th?id=ONUT.2bMKJFXXfihk8H0_8CkPkA&pid=News&w=800&h=450&c=14"
     },
     {
-     "title": "We Have 275-Horsepower Side-by-Sides and I’m More Interested in How Slowly They Can Go",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hc29ONk1JUmN1Mmd3WnBnT3R6dl9lRjFIc0w1cUdCRmVOVnY2a1V4WWs3OWZCYWQ4NjJRdmEzTU9EYTRiMkZaTlMxMWdaYXcxUG9ya0tEaFV1aVlHRk5IRUhQUU50Umt1Y2RtWg?oc=5",
-     "source": "UTV Guide",
-     "date": 1797446446000,
-     "image": ""
-    },
-    {
-     "title": "New RC car testing course races into Champaign soon. What to know:",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYUVtSUNWdHc2ZHVyQWpmaTh3d1NLVzdVTTdDVWFzN1pSNG1sakJyVm15RXRkT2hkMDlhNm5iR2Jhc2VKNll0Q3VkaWpUQ2I5STBPNGQtM0JvQ0c5Y0JXN1ZQX3ZPMFVrRUIwSUxMWGI0MHMwSFB1WUh2UlpsREl6WnBNT0hGRWZzMktXX210TWVxZFpZUnJFamp3clpGLW1SUjV1UnBlTmRFTktN0gGyAUFVX3lxTE9XanVwVDdBQlZyWlpSaVhZUi1UampBTUFuNU8yRy1DUGxxZkEyRDkzV1V6NnpQZmk5d01uczR4c1lNNXZUQ2hBUGR4M3pXWDhYZDFpMk04LWhLXzljalNjRk5vdzQwN192cmdKVGs0b0NQVERwR0JvYnlBTWxwYjVGZjBsQVhFOUVZWDg5WTViUUdWSEdQc1NrUk9jU2NKN3JPY2Q1X1BqOVF2U3FGenZOU1E?oc=5",
-     "source": "WCIA.com",
-     "date": 1797441788000,
-     "image": ""
-    },
-    {
-     "title": "Only bigger wheels and no bumpers and it is a little crawler hero…",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tR2pwX2Jhbm5mV2pCWWxDLXgxeEZsN3pLcjE3ZHRBRjU5WGlFNlNDNnJaZVNRbGFNU3pmaVgzSWZ6dGxVQzR4WjhNcTg1OTZwYTZrOGVYakV3UF9Y?oc=5",
-     "source": "YouTube",
-     "date": 1797421003000,
-     "image": ""
+     "title": "Traxxas Maxx Slash vs. ARRMA Mojave: RC racing showdown",
+     "link": "https://www.msn.com/en-ca/news/other/traxxas-maxx-slash-vs-arrma-mojave-rc-racing-showdown/vi-AA2jpyoM",
+     "source": "kpopRC on MSN",
+     "date": 1797054953000,
+     "image": "https://www.bing.com/th?id=ONUT.2vWfG1EkP1v5hGZJNxuJPw&pid=News&w=800&h=450&c=14"
     }
    ]
   },
@@ -377,11 +363,11 @@
      "image": "https://www.bing.com/th?id=ONUT.xpbbQNG-bwzFuecj84QniQ&pid=News&w=800&h=450&c=14"
     },
     {
-     "title": "I stopped using the Arduino IDE for my ESP32 projects, and PlatformIO made them far easier to manage",
-     "link": "https://www.msn.com/en-us/news/other/i-stopped-using-the-arduino-ide-for-my-esp32-projects-and-platformio-made-them-far-easier-to-manage/ar-AA2jUnIH",
-     "source": "XDA Developers on MSN",
-     "date": 1797580822000,
-     "image": "https://www.bing.com/th?id=ONUT.sP7JZOYE9R-o0IKkg4DP4g&pid=News&w=800&h=450&c=14"
+     "title": "I built a Wi-Fi alert tool with a Raspberry Pi and PowerShell, and the first stranger it caught was my own AC",
+     "link": "https://www.msn.com/en-us/technology/hardware-and-devices/i-built-a-wi-fi-alert-tool-with-a-raspberry-pi-and-powershell-and-the-first-stranger-it-caught-was-my-own-ac/ar-AA2jUQzI",
+     "source": "MUO on MSN",
+     "date": 1797595216000,
+     "image": "https://www.bing.com/th?id=ONUT.1L9DNAxwNyL4P3ZC18FM3Q&pid=News&w=800&h=450&c=14"
     }
    ]
   }
