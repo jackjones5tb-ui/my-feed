@@ -1,0 +1,10 @@
+[
+  { "name": "BMW",                 "query": "BMW" },
+  { "name": "BeamNG.drive",        "query": "BeamNG" },
+  { "name": "Sim Racing",          "query": "sim racing OR iRacing OR \"Assetto Corsa\"" },
+  { "name": "GTA 6",               "query": "\"GTA 6\" OR \"GTA VI\"" },
+  { "name": "AI & Agents",         "query": "\"AI agents\" OR Anthropic OR OpenAI" },
+  { "name": "Netherlands",         "query": "Netherlands" },
+  { "name": "RC 4x4",              "query": "RC crawler OR Traxxas OR Axial RC" },
+  { "name": "ESP32 & Electronics", "query": "ESP32 OR Arduino OR Raspberry Pi" }
+]
