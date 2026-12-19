@@ -341,7 +341,7 @@ function linkRows(items){
 }
 function widget(t,i){
   const data=cache[keyOf(t)], items=data&&data.items||[], top=items[0];
-  const kind=LAYOUT[i%LAYOUT.length];
+  const kind=["feature","sq","list"].includes(t.layout)?t.layout:LAYOUT[i%LAYOUT.length];
   const fallback=data&&data.error?"Couldn't load":"Loading…";
   const w=el("div","wg "+kind);
   if(kind==="sq"){w.append(coverBlock(t,items,fallback));return w}
@@ -395,7 +395,7 @@ async function loadHosted(){
     const d=await r.json();
     if(!d||!Array.isArray(d.topics)) return false;
     hosted=true;$("#btnEdit").style.display="none";
-    topics=d.topics.map(t=>({name:t.name,query:t.query}));
+    topics=d.topics.map(t=>({name:t.name,query:t.query,layout:t.layout}));
     d.topics.forEach(t=>{cache[keyOf(t)]={items:(t.items||[]).filter(i=>safeUrl(i.link)).map(i=>({...i,image:safeUrl(i.image)?i.image:""})),at:d.updated}});
     render();
     $("#status").textContent="Updated "+ago(d.updated);

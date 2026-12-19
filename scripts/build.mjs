@@ -78,6 +78,63 @@ async function ogImage(url) {
   } catch { return ""; }
 }
 
+
+/* ---------- YouTube: newest videos from chosen channels ---------- */
+async function channelId(handle) {
+  if (/^UC[\w-]{22}$/.test(handle)) return handle;
+  const url = "https://www.youtube.com/" + (handle.startsWith("@") ? handle : "@" + handle);
+  const html = await get(url);
+  const m = html.match(/<link rel="canonical" href="https:\/\/www\.youtube\.com\/channel\/(UC[\w-]{22})"/) || html.match(/"externalId":"(UC[\w-]{22})"/) || html.match(/"channelId":"(UC[\w-]{22})"/);
+  if (!m) throw new Error("channel not found");
+  return m[1];
+}
+async function collectYouTube(t) {
+  const items = [], errors = [];
+  const cutoff = Date.now() - FRESH_DAYS * 864e5;
+  for (const ch of t.channels || []) {
+    try {
+      const id = await channelId(ch);
+      const xml = await get("https://www.youtube.com/feeds/videos.xml?channel_id=" + id);
+      const author = tag(xml.split(/<entry>/i)[0], "name") || ch;
+      for (const e of xml.split(/<entry>/i).slice(1)) {
+        const vid = tag(e, "yt:videoId");
+        const date = Date.parse(tag(e, "published")) || 0;
+        if (!vid || date < cutoff) continue;
+        items.push({ title: tag(e, "title"), link: "https://www.youtube.com/watch?v=" + vid, source: author, date, image: `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` });
+      }
+    } catch (e) { errors.push(`${ch}: ${e.message}`); console.warn(`[${t.name}] ${ch} failed: ${e.message}`); }
+    await sleep(300);
+  }
+  items.sort((a, b) => b.date - a.date);
+  // max 2 videos per channel so one busy channel doesn't fill everything
+  const perCh = {}, out = items.filter(i => (perCh[i.source] = (perCh[i.source] || 0) + 1) <= 2).slice(0, t.limit || 8);
+  console.log(`[${t.name}] ${out.length} videos`);
+  return { name: t.name, query: "youtube:" + (t.channels || []).join(","), layout: t.layout, items: out, errors };
+}
+
+/* ---------- Google Trends: what people search right now ---------- */
+async function collectTrends(t) {
+  const geo = t.geo || "US";
+  const xml = await get(`https://trends.google.com/trending/rss?geo=${geo}`);
+  const items = xml.split(/<item>/i).slice(1).map(b => {
+    const term = tag(b, "title");
+    const traffic = tag(b, "ht:approx_traffic");
+    const news = b.split(/<ht:news_item>/i)[1] || "";
+    const newsTitle = tag(news, "ht:news_item_title");
+    const newsUrl = tag(news, "ht:news_item_url");
+    const pic = tag(news, "ht:news_item_picture") || tag(b, "ht:picture");
+    return {
+      title: newsTitle ? `${term}: ${newsTitle}` : term,
+      link: /^https?:\/\//.test(newsUrl) ? newsUrl : `https://www.google.com/search?q=${encodeURIComponent(term)}`,
+      source: [traffic && traffic + " searches", tag(news, "ht:news_item_source")].filter(Boolean).join(" · "),
+      date: Date.parse(tag(b, "pubDate")) || 0,
+      image: /^https:\/\//.test(pic) ? pic : ""
+    };
+  }).filter(i => i.title).slice(0, t.limit || 8);
+  console.log(`[${t.name}] ${items.length} trends`);
+  return { name: t.name, query: "trends:" + geo, layout: t.layout, items };
+}
+
 const isRss = q => /^https?:\/\//i.test(q);
 const bingUrl = (q, newest) => "https://www.bing.com/news/search?format=rss&setlang=en-US&mkt=en-US&q=" + encodeURIComponent(q) + (newest ? "&qft=" + encodeURIComponent('sortbydate="1"') : "");
 // Bing handles "A OR B" badly, so every part is searched on its own
@@ -137,7 +194,16 @@ async function collect(t) {
 }
 
 const results = [];
-for (const t of topics) results.push(await collect(t));   // one topic at a time: polite to the sites
+for (const t of topics) {   // one topic at a time: polite to the sites
+  try {
+    if (t.type === "youtube") results.push(await collectYouTube(t));
+    else if (t.type === "trends") results.push(await collectTrends(t));
+    else results.push({ ...(await collect(t)), layout: t.layout });
+  } catch (e) {
+    console.warn(`[${t.name}] failed: ${e.message}`);
+    results.push({ name: t.name, query: t.query || t.type + ":" + (t.geo || (t.channels || []).join(",")), layout: t.layout, items: [], errors: [e.message] });
+  }
+}
 
 // if a topic came back empty this time, keep what we had before
 for (const r of results) {
