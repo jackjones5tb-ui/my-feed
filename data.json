@@ -1,5 +1,5 @@
 {
- "updated": 1797718253146,
+ "updated": 1797718713352,
  "topics": [
   {
    "name": "BMW",
@@ -130,18 +130,18 @@
      "image": "https://www.bing.com/th?id=ONUT.tp89quZlNy_gg4nTneT75w&pid=News&w=800&h=450&c=14"
     },
     {
+     "title": "These are the racing games we can't stop playing on PlayStation",
+     "link": "https://www.msn.com/en-us/gaming/gaming-platforms/these-are-the-racing-games-we-can-t-stop-playing-on-playstation/ar-AA2jScA3",
+     "source": "Road & Track on MSN",
+     "date": 1797576360000,
+     "image": "https://www.bing.com/th?id=ONUT.Tn216-cXfEU-ETbKximvpA&pid=News&w=800&h=450&c=14"
+    },
+    {
      "title": "CONSPIT’s 2026 sim racing highlights",
      "link": "https://traxion.gg/conspits-2026-sim-racing-highlights/",
      "source": "Traxion.GG",
      "date": 1797574200000,
      "image": "https://www.bing.com/th?id=ONUT.6mb6rCNw_dz36EwI17JCVg&pid=News&w=800&h=450&c=14"
-    },
-    {
-     "title": "Sim Racing boosts 2027 BMF calendar",
-     "link": "https://barbadostoday.bb/2026/12/18/sim-racing-boosts-2027-bmf-calendar/",
-     "source": "Barbados Today",
-     "date": 1797573540000,
-     "image": "https://barbadostoday.bb/wp-content/uploads/2026/12/Sim-Racing-takes-its-place-on-the-Barbados-Motoring-Federation-calendar-for-the-first-time-in-2027.jpg"
     }
    ]
   },
@@ -151,7 +151,7 @@
    "items": [
     {
      "title": "20 secret locations in GTA 6",
-     "link": "https://www.msn.com/en-us/gaming/general/20-secret-locations-in-gta-6/vi-AA2jX1xS",
+     "link": "https://www.msn.com/en-us/gaming/pc-games/20-secret-locations-in-gta-6/vi-AA2jX1xS",
      "source": "Dailymotion on MSN",
      "date": 1797685466000,
      "image": "https://www.bing.com/th?id=ONUT.5k5u7mEew4vhbkmElzBQJw&pid=News&w=800&h=450&c=14"
@@ -178,18 +178,18 @@
      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/all-unique-jets-in-gta-6.jpg?w=1600&h=900&fit=crop"
     },
     {
-     "title": "GTA 6: The five most viewed viral moments so far",
-     "link": "https://www.msn.com/en-au/entertainment/general/gta-6-the-five-most-viewed-viral-moments-so-far/ar-AA2jVUU5",
-     "source": "Indy100 on MSN",
-     "date": 1797668820000,
-     "image": "https://www.bing.com/th?id=ONUT.H7xPwL_jdmNFA8cCx_Ozeg&pid=News&w=800&h=450&c=14"
+     "title": "Tom Hardy 'Leaves \"MobLand\" Crew Waiting' Outside His Trailer as He Reportedly Refuses to Stop Playing 'GTA VI'",
+     "link": "https://www.fashiontimes.co.uk/tom-hardy-mobland-crew-waiting-gta-6-1770078",
+     "source": "fashiontimes",
+     "date": 1797669540000,
+     "image": "https://d.fashiontimes.co.uk/en/full/1788616/tom-hardy-leaves-mobland-crew-waiting-outside-his-trailer.png"
     },
     {
-     "title": "All 40 GTA 6 Illegal Operations Locations and Gangs",
-     "link": "https://www.vice.com/en/article/gta-6-illegal-operations-locations/",
-     "source": "VICE",
-     "date": 1797665220000,
-     "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/All-40-GTA-6-Illegal-Operations-Locations-and-Gangs.jpg?w=1280"
+     "title": "GTA 6: The five most viewed viral moments so far",
+     "link": "https://www.msn.com/en-us/entertainment/celebrities/gta-6-the-five-most-viewed-viral-moments-so-far/ar-AA2jWyo2",
+     "source": "Indy100 on MSN",
+     "date": 1797668820000,
+     "image": "https://www.bing.com/th?id=ONUT.p0shJGpug8P9e6u9DhICjA&pid=News&w=800&h=450&c=14"
     }
    ]
   },
@@ -198,15 +198,22 @@
    "query": "\"AI agents\" OR Anthropic OR OpenAI",
    "items": [
     {
-     "title": "Hackers are targeting British firms with AI agents that work around the clock to find and exploit security flaws, experts warn",
-     "link": "https://www.dailymail.com/news/article-16382455/Hackers-targeting-British-firms-AI-agents-work-clock-exploit-security-flaws-experts-warn.html",
-     "source": "Daily Mail",
-     "date": 1797684060000,
-     "image": "https://www.bing.com/th?id=ONUT.C40HdUz7qVGYZX2e8Wo2kQ&pid=News&w=800&h=450&c=14"
+     "title": "Anthropic's rally makes its seven founders worth nearly $260 billion on paper",
+     "link": "https://www.calcalistech.com/ctechnews/article/hyztgunz7g",
+     "source": "CTech",
+     "date": 1797684480000,
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/11/21/S1YHeSyk7x/S1YHeSyk7x_1_100_2000_1126_0_large.jpg"
+    },
+    {
+     "title": "Hackers target British firms with AI agents that find and exploit security flaws, experts warn",
+     "link": "https://www.msn.com/en-us/technology/cybersecurity/hackers-target-british-firms-with-ai-agents-that-find-and-exploit-security-flaws-experts-warn/ar-AA2jXdMF",
+     "source": "Daily Mail on MSN",
+     "date": 1797684113000,
+     "image": "https://www.bing.com/th?id=ONUT.J0Kg3RnG8s6oCS4uqI_99w&pid=News&w=800&h=450&c=14"
     },
     {
      "title": "Prediction: A $10,000 investment in Anthropic made now will be worth this much by the end of 2027",
-     "link": "https://www.msn.com/en-us/money/general/prediction-a-10-000-investment-in-anthropic-made-now-will-be-worth-this-much-by-the-end-of-2027/ar-AA2jWWeF",
+     "link": "https://www.msn.com/en-us/technology/tech-companies/prediction-a-10-000-investment-in-anthropic-made-now-will-be-worth-this-much-by-the-end-of-2027/ar-AA2jWWeF",
      "source": "The Motley Fool on MSN",
      "date": 1797680702000,
      "image": "https://www.bing.com/th?id=ONUT.SeKpwBL6ycsAc_pqXPmtbA&pid=News&w=800&h=450&c=14"
@@ -219,25 +226,18 @@
      "image": "https://i.insider.com/6b26ab44480751c4521e05aa?width=1200&format=jpeg"
     },
     {
+     "title": "I gave Qwen4 and GPT-6 Luna the same task, and OpenAI should be worried about the model on my GPU",
+     "link": "https://www.xda-developers.com/i-gave-qwen4-and-gpt-6-luna-the-same-task-and-the-model-running-on-my-gpu-came-ridiculously-close/",
+     "source": "XDA Developers",
+     "date": 1797672600000,
+     "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/qwen-and-gpt-luna-desktop-dashboard.jpeg?w=1600&h=900&fit=crop"
+    },
+    {
      "title": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge",
      "link": "https://247wallst.com/investing/2026/12/19/anthropic-just-surpassed-2-trillion-in-market-value-and-is-19-billion-away-from-dethroning-elon-musks-spacex-heres-which-stock-has-the-edge/",
      "source": "24/7 Wall St.",
      "date": 1797670020000,
      "image": "https://247wallst.com/wp-content/uploads/2020/06/imageForEntry1-f4R.jpg"
-    },
-    {
-     "title": "Anthropic just turned up the volume on its OpenAI rivalry",
-     "link": "https://www.msn.com/en-us/technology/tech-companies/anthropic-just-turned-up-the-volume-on-its-openai-rivalry/ar-AA2jWLR7",
-     "source": "TheStreet on MSN",
-     "date": 1797669180000,
-     "image": "https://www.bing.com/th?id=ONUT.tt1xHcJzj1u5it7oOwormg&pid=News&w=800&h=450&c=14"
-    },
-    {
-     "title": "Anthropic Co-Founder Daniela Amodei Named the Richest Self-Made Woman in the US",
-     "link": "https://www.vanityfair.com/story/daniela-amodei-richest-woman-america",
-     "source": "Vanity Fair",
-     "date": 1797669060000,
-     "image": "https://media.vanityfair.com/photos/6b26ac2530e497c078d63a34/16:9/w_1280,c_limit/GettyImages-2280291520.jpg"
     }
    ]
   },
@@ -253,11 +253,25 @@
      "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-12/Bild1.jpg?h=b01e9e5c"
     },
     {
-     "title": "Netherlands aims to attract skilled foreign workers for key shortage sectors such AI",
-     "link": "https://nltimes.nl/2026/12/19/netherlands-aims-attract-skilled-foreign-workers-key-shortage-sectors-ai",
-     "source": "NL Times",
-     "date": 1797645180000,
-     "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-01/Depositphotos_737422272_XL.jpg?h=3b5a4a44"
+     "title": "Netherlands Contracts Local Shipyard to Build Armed Amphibious Boats",
+     "link": "https://thedefensepost.com/2026/12/19/netherlands-contracts-local-shipyard-to-build-armed-amphibious-boats/",
+     "source": "The Defense Post",
+     "date": 1797652860000,
+     "image": "https://thedefensepost.com/wp-content/uploads/2026/12/netherlands-armed-amphibious-boats.jpg"
+    },
+    {
+     "title": "Netherlands Accelerates Saab GlobalEye Intelligence Aircraft Deal for NATO Air Surveillance.",
+     "link": "https://www.armyrecognition.com/news/aerospace-news/2026/netherlands-accelerates-saab-globaleye-intelligence-aircraft-deal-for-nato-air-surveillance",
+     "source": "Army Recognition",
+     "date": 1797609600000,
+     "image": "https://www.armyrecognition.com/images/stories/news/2026/december/Netherlands_Accelerates_Saab_GlobalEye_Intelligence_Aircraft_Deal_for_NATO_Air_Surveillance_1920_001.jpg"
+    },
+    {
+     "title": "The Netherlands aims to take over fighter jet maintenance amid delays in Belgium",
+     "link": "https://www.brusselstimes.com/belgium/2457780/the-netherlands-aims-to-take-over-fighter-jet-maintenance-amid-delays-in-belgium/",
+     "source": "The Brussels Times",
+     "date": 1797609600000,
+     "image": "https://www.bing.com/th?id=ONUT.Hkq4CkgV35kUkOWo61RNpQ&pid=News&w=800&h=450&c=14"
     },
     {
      "title": "Netherlands Flags 22 Nigerian States With High Violence Risk Ahead of 2027 Elections",
@@ -267,25 +281,11 @@
      "image": "https://cdn.legit.ng/images/1200x675/230bcb939cf9002a.jpeg?v=1"
     },
     {
-     "title": "Netherlands Lists 13 Temporary Residence Categories That Cannot Qualify Foreigners for Citizenship",
-     "link": "https://www.legit.ng/world/1747394-netherlands-lists-13-temporary-residence-categories-qualify-foreigners-citizenship/",
-     "source": "Legit.ng",
-     "date": 1797558540000,
-     "image": "https://cdn.legit.ng/images/1200x675/73a1c57eff5e718b.jpeg?v=1"
-    },
-    {
-     "title": "The Netherlands wants to charge its rich on the way out. Europe’s exit-tax history says it may backfire",
-     "link": "https://www.msn.com/en-us/money/economy/the-netherlands-wants-to-charge-its-rich-on-the-way-out-europe-s-exit-tax-history-says-it-may-backfire/ar-AA2jPKx9",
-     "source": "Fortune on MSN",
-     "date": 1797552120000,
-     "image": "https://www.bing.com/th?id=ONUT.BRmTj84hKvyNVVly7fGTAA&pid=News&w=800&h=450&c=14"
-    },
-    {
-     "title": "Iconic views of the Netherlands: Amsterdam, Zaanse Schans, The Hague & more | DroneTV",
-     "link": "https://www.msn.com/en-us/travel/north-america-and-caribbean-travel/iconic-views-of-the-netherlands-amsterdam-zaanse-schans-the-hague-more-dronetv/vi-AA2jS9vK",
-     "source": "Amazon S3 on MSN",
-     "date": 1797544578000,
-     "image": "https://www.bing.com/th?id=ONUT.8U3oA2ZZLH9InvyUjCnU0g&pid=News&w=800&h=450&c=14"
+     "title": "BREAKING NEWS: Boskalis leaves the Netherlands after 116 years",
+     "link": "https://www.dredgingtoday.com/2026/12/18/breaking-news-boskalis-leaves-the-netherlands-after-116-years",
+     "source": "Dredging Today",
+     "date": 1797561780000,
+     "image": "https://www.bing.com/th?id=ONUT.RBIMoUWQZ71Zu4TYebKnUg&pid=News&w=800&h=450&c=14"
     }
    ]
   },
@@ -293,6 +293,13 @@
    "name": "RC 4x4",
    "query": "RC crawler OR Traxxas OR Axial RC",
    "items": [
+    {
+     "title": "Is the Traxxas Slash BL-2S a better buy than the VXL?",
+     "link": "https://www.msn.com/en-ca/news/other/is-the-traxxas-slash-bl-2s-a-better-buy-than-the-vxl/vi-AA2jWBlZ",
+     "source": "kpopRC on MSN",
+     "date": 1797677475000,
+     "image": "https://www.bing.com/th?id=ONUT.yyF3TFVZmmqidanmt6U0yw&pid=News&w=800&h=450&c=14"
+    },
     {
      "title": "Can a $1 RC Rock Crawler Keep Up With a $2,000 One? Kevin Talbot Found Out",
      "link": "https://www.motorbiscuit.com/can-a-1-rc-rock-crawler-keep-up-with-a-2000-one-kevin-talbot-found-out/",
@@ -306,13 +313,6 @@
      "source": "RC Test Fight on MSN",
      "date": 1797189518000,
      "image": "https://www.bing.com/th?id=ONUT.UpJGC4vOpwsuN66jTLSQ-Q&pid=News&w=800&h=450&c=14"
-    },
-    {
-     "title": "Traxxas Maxx Slash: Built for tough RC performance",
-     "link": "https://www.msn.com/en-ca/news/other/traxxas-maxx-slash-built-for-tough-rc-performance/vi-AA2jpr6P",
-     "source": "kpopRC on MSN",
-     "date": 1797061223000,
-     "image": "https://www.bing.com/th?id=ONUT.2bMKJFXXfihk8H0_8CkPkA&pid=News&w=800&h=450&c=14"
     },
     {
      "title": "Traxxas Maxx Slash vs. ARRMA Mojave: RC racing showdown",
