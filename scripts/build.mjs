@@ -43,7 +43,7 @@ function realLink(link) {
 }
 function bigBing(u) {
   if (!/bing\.com\/th/.test(u)) return u;
-  return u.replace(/&(w|h|c)=[^&]*/g, "") + "&w=800&h=450&c=14";
+  return u.replace(/&(w|h|c)=[^&]*/g, "") + "&w=800&h=450&c=7";
 }
 
 function parseRss(xml) {
@@ -112,6 +112,9 @@ async function collect(t) {
   }
   // English only: skip headlines that are mostly non-Latin letters
   items = items.filter(i => { const letters = i.title.match(/\p{L}/gu) || []; return letters.filter(c => /[a-z]/i.test(c)).length >= letters.length * 0.7; });
+  // and skip obvious Italian / Spanish / German / Dutch / French headlines
+  const FOREIGN = /\b(si|una|und|der|die|das|het|een|los|las|della|nella|alla|avec|pour|dans|mit|für|auf|ist|voor|niet|nuevo|nueva|arriva|aggiorna|neue|nouveau|nouvelle)\b/i;
+  items = items.filter(i => !FOREIGN.test(i.title));
   {
   }
   // not enough from Bing → fill up from Google News (headlines only, usually no pictures)

@@ -173,7 +173,7 @@ const keyOf=t=>t.query;
 /* --- RSS parsing (Google, Bing, any RSS/Atom) --- */
 function bigBing(u){ // Bing thumbnails come small: ask for a larger crop
   if(!/bing\.com\/th/.test(u)) return u;
-  return u.replace(/&(w|h|c)=[^&]*/g,"")+"&w=800&h=450&c=14";
+  return u.replace(/&(w|h|c)=[^&]*/g,"")+"&w=800&h=450&c=7";
 }
 function realLink(link){ // Bing wraps the article link: .../apiclick.aspx?...&url=REAL
   try{const u=new URL(link);const r=u.searchParams.get("url");if(/bing\.com$/.test(u.hostname)&&r&&safeUrl(r))return r}catch(e){}
