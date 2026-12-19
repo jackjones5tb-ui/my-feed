@@ -59,7 +59,7 @@ function parseRss(xml) {
     let image = tag(b, "News:Image") || attr(b, "media:thumbnail", "url") || attr(b, "media:content", "url") || attr(b, "enclosure", "url");
     if (!image) { const m = tag(b, "description").match(/<img[^>]+src=["']([^"']+)/i); if (m) image = m[1]; }
     const date = Date.parse(tag(b, "pubDate")) || 0;
-    return { title, link, source, date, image: /^https?:\/\//.test(image) ? bigBing(image.replace(/^http:/, "https:")) : "" };
+    return { title, link, source, date, desc: tag(b, "description").replace(/<[^>]+>/g, " "), image: /^https?:\/\//.test(image) ? bigBing(image.replace(/^http:/, "https:")) : "" };
   }).filter(i => i.title && /^https?:\/\//.test(i.link) && (!i.date || i.date > cutoff))
     .sort((a, b) => b.date - a.date);
 }
@@ -79,7 +79,19 @@ async function ogImage(url) {
 }
 
 const isRss = q => /^https?:\/\//i.test(q);
-const bingUrl = q => "https://www.bing.com/news/search?format=rss&setlang=en-US&mkt=en-US&q=" + encodeURIComponent(q);
+const bingUrl = (q, newest) => "https://www.bing.com/news/search?format=rss&setlang=en-US&mkt=en-US&q=" + encodeURIComponent(q) + (newest ? "&qft=" + encodeURIComponent('sortbydate="1"') : "");
+// Bing handles "A OR B" badly, so every part is searched on its own
+const parts = q => q.split(/\s+OR\s+/i).map(x => x.trim()).filter(Boolean);
+// keep only results that actually mention the topic
+function relevant(item, q) {
+  const text = (item.title + " " + (item.desc || "")).toLowerCase();
+  return parts(q).some(p => {
+    const phrase = p.replace(/"/g, "").toLowerCase();
+    if (/^".*"$/.test(p)) return text.includes(phrase);
+    return phrase.split(/\s+/).every(w => text.includes(w));
+  });
+}
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 const googleUrl = q => isRss(q) ? q : "https://news.google.com/rss/search?q=" + encodeURIComponent(`${q} when:${FRESH_DAYS}d`) + "&hl=en-US&gl=US&ceid=US:en";
 
 function dedupe(items) {
@@ -90,11 +102,20 @@ function dedupe(items) {
 async function collect(t) {
   let items = [];
   if (!isRss(t.query)) {
-    try { items = parseRss(await get(bingUrl(t.query))); } catch (e) { console.warn(`[${t.name}] Bing failed: ${e.message}`); }
+    for (const p of parts(t.query)) {
+      for (const newest of [false, true]) {
+        try { items.push(...parseRss(await get(bingUrl(p, newest)))); } catch (e) { console.warn(`[${t.name}] Bing "${p}" failed: ${e.message}`); }
+        await sleep(400);
+      }
+    }
+    items = items.filter(i => relevant(i, t.query));
   }
-  if (!items.length) {
-    try { items = parseRss(await get(googleUrl(t.query))); } catch (e) { console.warn(`[${t.name}] Google failed: ${e.message}`); }
+  // not enough from Bing → fill up from Google News (headlines only, usually no pictures)
+  if (items.length < PER_TOPIC) {
+    try { items.push(...parseRss(await get(googleUrl(t.query)))); } catch (e) { console.warn(`[${t.name}] Google failed: ${e.message}`); }
   }
+  // newest first, but stories with a picture win over picture-less ones from the same day
+  items.sort((a, b) => (b.date + (b.image ? 864e5 : 0)) - (a.date + (a.image ? 864e5 : 0)));
   items = dedupe(items).slice(0, PER_TOPIC);
   // a real picture from the article page beats a small search thumbnail
   await Promise.all(items.map(async (it, i) => {
@@ -105,7 +126,7 @@ async function collect(t) {
   const firstWithImg = items.findIndex(i => i.image);
   if (firstWithImg > 0 && items[0].date - items[firstWithImg].date < 2 * 864e5) items.unshift(items.splice(firstWithImg, 1)[0]);
   console.log(`[${t.name}] ${items.length} items, ${items.filter(i => i.image).length} with pictures`);
-  return { name: t.name, query: t.query, items };
+  return { name: t.name, query: t.query, items: items.map(({ desc, ...rest }) => rest) };
 }
 
 const results = [];
