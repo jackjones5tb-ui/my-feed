@@ -110,6 +110,10 @@ async function collect(t) {
     }
     items = items.filter(i => relevant(i, t.query));
   }
+  // English only: skip headlines that are mostly non-Latin letters
+  items = items.filter(i => { const letters = i.title.match(/\p{L}/gu) || []; return letters.filter(c => /[a-z]/i.test(c)).length >= letters.length * 0.7; });
+  {
+  }
   // not enough from Bing → fill up from Google News (headlines only, usually no pictures)
   if (items.length < PER_TOPIC) {
     try { items.push(...parseRss(await get(googleUrl(t.query)))); } catch (e) { console.warn(`[${t.name}] Google failed: ${e.message}`); }
