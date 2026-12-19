@@ -1,5 +1,5 @@
 {
- "updated": 1797718980879,
+ "updated": 1797720342976,
  "topics": [
   {
    "name": "BMW",
@@ -20,13 +20,6 @@
      "image": "https://www.bing.com/th?id=ONUT.EQDUrHDYLzx85KPV71a0ng&pid=News&w=800&h=450&c=14"
     },
     {
-     "title": "BMW X6M competition vs Audi RSQ8 performance drag race and review",
-     "link": "https://www.msn.com/en-gb/cars/performance-cars/bmw-x6m-competition-vs-audi-rsq8-performance-drag-race-and-review/vi-AA2jVLIP",
-     "source": "YouTube on MSN",
-     "date": 1797656473000,
-     "image": "https://www.bing.com/th?id=ONUT.IEhqAkyfoF_hgmkw1IEfqQ&pid=News&w=800&h=450&c=14"
-    },
-    {
      "title": "2027 BMW iX5",
      "link": "https://www.msn.com/en-us/news/other/2027-bmw-ix5/ar-AA2jUWFQ",
      "source": "Autoblog on MSN",
@@ -39,6 +32,13 @@
      "source": "SlashGear",
      "date": 1797601500000,
      "image": "https://www.slashgear.com/img/gallery/not-bmw-or-honda-this-car-brand-gets-consumer-reports-top-road-test-score-in-2026/l-intro-1797448494.jpg"
+    },
+    {
+     "title": "BMW 5 Series G30 production line",
+     "link": "https://www.msn.com/en-us/autos/performance-cars/bmw-5-series-g30-production-line/vi-AA2jVPzU",
+     "source": "YOUCAR on MSN",
+     "date": 1797678965000,
+     "image": ""
     },
     {
      "title": "BMW Axes the 230i, Making Entry Into BMW’s Coupe Lineup More Expensive",
@@ -205,13 +205,6 @@
      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/11/21/S1YHeSyk7x/S1YHeSyk7x_1_100_2000_1126_0_large.jpg"
     },
     {
-     "title": "Hackers are targeting British firms with AI agents that work around the clock to find and exploit security flaws, experts warn",
-     "link": "https://www.dailymail.com/news/article-16382455/Hackers-targeting-British-firms-AI-agents-work-clock-exploit-security-flaws-experts-warn.html",
-     "source": "Daily Mail",
-     "date": 1797684060000,
-     "image": "https://www.bing.com/th?id=ONUT.C40HdUz7qVGYZX2e8Wo2kQ&pid=News&w=800&h=450&c=7"
-    },
-    {
      "title": "Anthropic’s AI agents asked for permission 61,435 times in one day",
      "link": "https://www.msn.com/en-us/news/other/anthropic-s-ai-agents-asked-for-permission-61435-times-in-one-day/ar-AA2jWhAi",
      "source": "The Jerusalem Post on MSN",
@@ -220,10 +213,10 @@
     },
     {
      "title": "Prediction: A $10,000 investment in Anthropic made now will be worth this much by the end of 2027",
-     "link": "https://www.msn.com/en-us/technology/tech-companies/prediction-a-10-000-investment-in-anthropic-made-now-will-be-worth-this-much-by-the-end-of-2027/ar-AA2jWWeF",
+     "link": "https://www.msn.com/en-us/money/general/prediction-a-10-000-investment-in-anthropic-made-now-will-be-worth-this-much-by-the-end-of-2027/ar-AA2jWWeF",
      "source": "The Motley Fool on MSN",
      "date": 1797680702000,
-     "image": "https://www.bing.com/th?id=ONUT.SeKpwBL6ycsAc_pqXPmtbA&pid=News&w=800&h=450&c=14"
+     "image": "https://www.bing.com/th?id=ONUT.SeKpwBL6ycsAc_pqXPmtbA&pid=News&w=800&h=450&c=7"
     },
     {
      "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
@@ -238,6 +231,13 @@
      "source": "Crypto Briefing",
      "date": 1797676500000,
      "image": "https://www.bing.com/th?id=ONUT.PIRQBgLjsJTJOSj9eR20Dw&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Anthropic Blocks AI Research to Curb China's Catch-Up, Drawing U.S. Developers' Ire",
+     "link": "https://www.kmib.co.kr/en/article/20261220500045",
+     "source": "KMIB",
+     "date": 1797672900000,
+     "image": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/20/.cache/512/20261220500044.jpg"
     }
    ]
   },
@@ -246,18 +246,18 @@
    "query": "Netherlands",
    "items": [
     {
-     "title": "Netherlands Explores Domestic Maintenance for Ukrainian F-16 Fleet",
-     "link": "https://thedefensepost.com/2026/12/19/netherlands-explores-domestic-maintenance-for-ukrainian-f-16-fleet/",
-     "source": "The Defense Post",
-     "date": 1797660780000,
-     "image": "https://thedefensepost.com/wp-content/uploads/2026/11/tdp-ukraine-f16-sustainment-sale.jpg"
-    },
-    {
      "title": "Netherlands Contracts Local Shipyard to Build Armed Amphibious Boats",
      "link": "https://thedefensepost.com/2026/12/19/netherlands-contracts-local-shipyard-to-build-armed-amphibious-boats/",
      "source": "The Defense Post",
      "date": 1797652860000,
      "image": "https://thedefensepost.com/wp-content/uploads/2026/12/netherlands-armed-amphibious-boats.jpg"
+    },
+    {
+     "title": "Netherlands Accelerates Saab GlobalEye Intelligence Aircraft Deal for NATO Air Surveillance.",
+     "link": "https://www.armyrecognition.com/news/aerospace-news/2026/netherlands-accelerates-saab-globaleye-intelligence-aircraft-deal-for-nato-air-surveillance",
+     "source": "Army Recognition",
+     "date": 1797609600000,
+     "image": "https://www.armyrecognition.com/images/stories/news/2026/december/Netherlands_Accelerates_Saab_GlobalEye_Intelligence_Aircraft_Deal_for_NATO_Air_Surveillance_1920_001.jpg"
     },
     {
      "title": "Netherlands Flags 22 Nigerian States With High Violence Risk Ahead of 2027 Elections",
@@ -294,13 +294,6 @@
    "query": "RC crawler OR Traxxas OR Axial RC",
    "items": [
     {
-     "title": "Is the Traxxas Slash BL-2S a better buy than the VXL?",
-     "link": "https://www.msn.com/en-ca/news/other/is-the-traxxas-slash-bl-2s-a-better-buy-than-the-vxl/vi-AA2jWBlZ",
-     "source": "kpopRC on MSN",
-     "date": 1797677475000,
-     "image": "https://www.bing.com/th?id=ONUT.yyF3TFVZmmqidanmt6U0yw&pid=News&w=800&h=450&c=14"
-    },
-    {
      "title": "Can a $1 RC Rock Crawler Keep Up With a $2,000 One? Kevin Talbot Found Out",
      "link": "https://www.motorbiscuit.com/can-a-1-rc-rock-crawler-keep-up-with-a-2000-one-kevin-talbot-found-out/",
      "source": "MotorBiscuit",
@@ -313,6 +306,13 @@
      "source": "RC Test Fight on MSN",
      "date": 1797189518000,
      "image": "https://www.bing.com/th?id=ONUT.UpJGC4vOpwsuN66jTLSQ-Q&pid=News&w=800&h=450&c=14"
+    },
+    {
+     "title": "Traxxas Maxx Slash: Built for tough RC performance",
+     "link": "https://www.msn.com/en-ca/news/other/traxxas-maxx-slash-built-for-tough-rc-performance/vi-AA2jpr6P",
+     "source": "kpopRC on MSN",
+     "date": 1797061223000,
+     "image": "https://www.bing.com/th?id=ONUT.2bMKJFXXfihk8H0_8CkPkA&pid=News&w=800&h=450&c=7"
     },
     {
      "title": "Traxxas Maxx Slash vs. ARRMA Mojave: RC racing showdown",
@@ -342,6 +342,13 @@
      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/esp32-s3-on-washer.jpg?w=1600&h=900&fit=crop"
     },
     {
+     "title": "New Raspberry Pi alternative launches with M.2 SSD slot and 2.5 Gbps Ethernet",
+     "link": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-M-2-SSD-slot-and-2-5-Gbps-Ethernet.1483452.0.html",
+     "source": "Notebookcheck",
+     "date": 1797646320000,
+     "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/odroidr1.jpg"
+    },
+    {
      "title": "4 3D-printed cases for my ESP32 and Raspberry Pi projects that beat anything I could buy",
      "link": "https://www.xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy/",
      "source": "XDA Developers",
@@ -361,13 +368,6 @@
      "source": "Prestige Online",
      "date": 1797600840000,
      "image": "https://www.bing.com/th?id=ONUT.xpbbQNG-bwzFuecj84QniQ&pid=News&w=800&h=450&c=14"
-    },
-    {
-     "title": "I built a Wi-Fi alert tool with a Raspberry Pi and PowerShell, and the first stranger it caught was my own AC",
-     "link": "https://www.msn.com/en-us/technology/hardware-and-devices/i-built-a-wi-fi-alert-tool-with-a-raspberry-pi-and-powershell-and-the-first-stranger-it-caught-was-my-own-ac/ar-AA2jUQzI",
-     "source": "MUO on MSN",
-     "date": 1797595216000,
-     "image": "https://www.bing.com/th?id=ONUT.1L9DNAxwNyL4P3ZC18FM3Q&pid=News&w=800&h=450&c=14"
     }
    ]
   }
