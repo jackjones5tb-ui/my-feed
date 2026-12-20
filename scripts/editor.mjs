@@ -9,6 +9,10 @@ const KEY = process.env.OPENROUTER_API_KEY;
 // Models to try, best first. Free models come and go, so we also ask OpenRouter
 // which free models exist right now and add the strongest ones as a fallback.
 const PREFERRED = (process.env.EDITOR_MODELS || "").split(",").map(s => s.trim()).filter(Boolean);
+// sensible free text models (checked Dec 2026); "openrouter/free" lets OpenRouter pick any working free model
+const DEFAULTS = ["nvidia/nemotron-3-ultra-550b-a55b:free", "nvidia/nemotron-3.5-lightning:free", "openrouter/free"];
+// specialised models that can't do this job
+const SKIP = /vision|image|audio|embed|guard|coder|toolcall|decider|rerank|raven|flint|omni|-vl|nano|1\.7b|^~/i;
 
 async function freeModels() {
   try {
@@ -16,7 +20,7 @@ async function freeModels() {
     const j = await r.json();
     return (j.data || [])
       .filter(m => m.id.endsWith(":free") && (m.context_length || 0) >= 32000)
-      .filter(m => !/vision|image|audio|embed|guard|coder/i.test(m.id))
+      .filter(m => !SKIP.test(m.id))
       .sort((a, b) => (b.context_length || 0) - (a.context_length || 0))
       .map(m => m.id);
   } catch { return []; }
@@ -31,7 +35,7 @@ function extractJson(text) {
 
 async function ask(model, prompt) {
   const ctl = new AbortController();
-  const timer = setTimeout(() => ctl.abort(), 120000);
+  const timer = setTimeout(() => ctl.abort(), 240000);
   try {
     const r = await fetch(`${API}/chat/completions`, {
       method: "POST",
@@ -42,7 +46,7 @@ async function ask(model, prompt) {
         "HTTP-Referer": "https://jackjones5tb-ui.github.io/my-feed/",
         "X-Title": "My Feed"
       },
-      body: JSON.stringify({ model, temperature: 0.2, messages: [{ role: "user", content: prompt }] })
+      body: JSON.stringify({ model, temperature: 0.2, max_tokens: 8000, reasoning: { effort: "low", exclude: true }, messages: [{ role: "user", content: prompt }] })
     });
     const j = await r.json();
     if (!r.ok || j.error) throw new Error(j.error?.message || `HTTP ${r.status}`);
@@ -59,7 +63,7 @@ export async function edit(topics, { language = "English", keep = 6 } = {}) {
     lines.push(`\n## T${ti} ${t.name}`);
     t.items.forEach((it, ii) => {
       const age = it.date ? Math.round((Date.now() - it.date) / 36e5) + "h" : "?";
-      lines.push(`T${ti}.${ii} | ${it.title} | ${it.source || ""} | ${age}${it.image ? " | pic" : ""}${it.desc ? " | " + it.desc.slice(0, 160) : ""}`);
+      lines.push(`T${ti}.${ii} | ${it.title} | ${it.source || ""} | ${age}${it.image ? " | pic" : ""}${it.desc ? " | " + it.desc.slice(0, 100) : ""}`);
     });
   });
 
@@ -79,7 +83,7 @@ Reply with JSON only, no comments:
 
 Candidates:${lines.join("\n")}`;
 
-  const models = [...PREFERRED, ...(await freeModels())].filter((m, i, a) => a.indexOf(m) === i).slice(0, 5);
+  const models = [...PREFERRED, ...DEFAULTS, ...(await freeModels())].filter((m, i, a) => a.indexOf(m) === i).slice(0, 5);
   if (!models.length) { console.log("[editor] no free models available"); return null; }
 
   for (const model of models) {

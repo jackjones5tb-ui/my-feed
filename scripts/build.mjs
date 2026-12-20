@@ -5,7 +5,7 @@ import { edit } from "./editor.mjs";
 
 const FRESH_DAYS = 14;
 const PER_TOPIC = 6;
-const CANDIDATES = 12;   // collected per topic; the AI editor (if on) picks the best PER_TOPIC
+const CANDIDATES = 10;   // collected per topic; the AI editor (if on) picks the best PER_TOPIC
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
 
 const topics = JSON.parse(await readFile("topics.json", "utf8"));
