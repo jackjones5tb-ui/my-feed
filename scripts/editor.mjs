@@ -10,7 +10,7 @@ const KEY = process.env.OPENROUTER_API_KEY;
 // which free models exist right now and add the strongest ones as a fallback.
 const PREFERRED = (process.env.EDITOR_MODELS || "").split(",").map(s => s.trim()).filter(Boolean);
 // sensible free text models (checked Dec 2026); "openrouter/free" lets OpenRouter pick any working free model
-const DEFAULTS = ["nvidia/nemotron-3-ultra-550b-a55b:free", "nvidia/nemotron-3.5-lightning:free", "openrouter/free"];
+const DEFAULTS = ["z-ai/glm-5.3:free", "nvidia/nemotron-3-ultra-550b-a55b:free", "openrouter/free"];
 // specialised models that can't do this job
 const SKIP = /vision|image|audio|embed|guard|coder|toolcall|decider|rerank|raven|flint|omni|-vl|nano|1\.7b|^~/i;
 
@@ -72,7 +72,8 @@ Below are candidate headlines grouped by topic (id | title | source | age | pic 
 
 For EACH topic pick up to ${keep} stories, best first:
 - prefer real news, reviews, releases and announcements from proper publications;
-- drop clickbait, hashtag spam, "secret locations / where to find" farming, low-effort video reposts, off-topic items and duplicates (same story from several outlets: keep the best one);
+- drop clickbait, hashtag spam, "secret locations / where to find" farming, low-effort video reposts and off-topic items;
+- NEVER keep two stories about the same event or announcement: keep only the best article about it;
 - slightly prefer stories marked "pic" for the first spot;
 - write a one-sentence summary (max 20 words) in ${language} for every story you keep.
 
@@ -83,7 +84,7 @@ Reply with JSON only, no comments:
 
 Candidates:${lines.join("\n")}`;
 
-  const models = [...PREFERRED, ...DEFAULTS, ...(await freeModels())].filter((m, i, a) => a.indexOf(m) === i).slice(0, 5);
+  const models = [...PREFERRED, ...DEFAULTS, ...(await freeModels())].filter((m, i, a) => a.indexOf(m) === i).slice(0, 3);   // max 3 tries: saves the free daily limit
   if (!models.length) { console.log("[editor] no free models available"); return null; }
 
   for (const model of models) {
