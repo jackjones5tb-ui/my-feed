@@ -1,17 +1,10 @@
 {
- "updated": 1797765051490,
+ "updated": 1797765289144,
  "topics": [
   {
    "name": "Cars",
    "query": "Cars",
    "items": [
-    {
-     "title": "Cars drive under a lake while boats pass overhead",
-     "link": "https://www.msn.com/en-us/news/other/cars-drive-under-a-lake-while-boats-pass-overhead/vi-AA2jMwFT",
-     "source": "Ali-A on MSN",
-     "date": 1797733685000,
-     "image": "https://www.bing.com/th?id=ONUT.8L_bfRCCVUZeNLusnWVhEQ&pid=News&w=800&h=450&c=7"
-    },
     {
      "title": "In the UAE, giant jeeps and rare cars anchor a big collection",
      "link": "https://www.msn.com/en-ph/autos/general/in-the-uae-giant-jeeps-and-rare-cars-anchor-a-big-collection/ar-AA2jZ1CF",
@@ -20,18 +13,18 @@
      "image": "https://www.bing.com/th?id=ONUT.z5rn1V0bfFu9iDdUWihJsw&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "5 Criminally Underrated Movie Cars From The '80s",
-     "link": "https://www.aol.com/articles/5-criminally-underrated-movie-cars-083500000.html",
-     "source": "AOL",
-     "date": 1797726960000,
-     "image": "https://hermes.media.static.aol.com/media/2026/12/20/a8470864-6ea3-3ec0-93ab-f5526b904e53/c095a68f-704f-4262-b438-c3e52597b076.jpg"
-    },
-    {
      "title": "You Can Now Enable Android Auto in Windows CE Cars (if You're Lucky)",
      "link": "https://www.autoevolution.com/news/you-can-now-enable-android-auto-in-windows-ce-cars-if-you-re-lucky-280160.html",
      "source": "autoevolution",
      "date": 1797725880000,
      "image": "https://s1.cdn.autoevolution.com/images/news/you-can-now-enable-android-auto-in-windows-ce-cars-if-you-re-lucky-280160_1.jpg"
+    },
+    {
+     "title": "Disneyland's Autopia keeps its gas cars as Tomorrowland plans form",
+     "link": "https://www.msn.com/en-us/news/other/disneylands-autopia-keeps-its-gas-cars-as-tomorrowland-plans-form/ar-AA2jYoBw",
+     "source": "Pirates & Princesses on MSN",
+     "date": 1797721316000,
+     "image": "https://www.bing.com/th?id=ONUT.w5n2pJn2gSS4oKo_VvhgaQ&pid=News&w=800&h=450&c=7"
     },
     {
      "title": "Lagos gas explosion destroys 42 cars",
@@ -46,54 +39,61 @@
      "source": "CarDekho",
      "date": 1797696000000,
      "image": "https://stimg.cardekho.com/pwa/img/Desktop-logo.svg"
+    },
+    {
+     "title": "12 Used BMW 3 Series Cars in Bangalore",
+     "link": "https://www.cardekho.com/used-bmw-3-series+cars+in+bangalore",
+     "source": "CarDekho",
+     "date": 1797696000000,
+     "image": "https://stimg.cardekho.com/pwa/img/Desktop-logo.svg"
     }
    ]
   },
   {
-   "name": "Tech",
-   "query": "Tech",
+   "name": "Trends",
+   "query": "Trends",
    "items": [
     {
-     "title": "Miami football’s Malachi Toney breaks his own Hurricanes record in CFP epic vs. Texas Tech",
-     "link": "https://sports.yahoo.com/college-football/articles/miami-football-malachi-toney-breaks-105434027.html",
-     "source": "Yahoo Sports",
-     "date": 1797735240000,
-     "image": "https://s.yimg.com/lo/mysterio/api/7089b6b22d276741a796c319958933dd508bd08148cc52daa371b09aa3a5506a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fdaafe93082156461c135b64521837e93.jpg_up.jpg"
+     "title": "Bigg Boss 20 voting trends today: Qazi Touqeer, Yung DSA, Gullu or others who is leading the race? Check grand finale streaming date and time on OTT",
+     "link": "https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-voting-trends-today-qazi-touqeer-yung-dsa-gullu-or-others-who-is-leading-the-race-check-grand-finale-streaming-date-and-time-on-ott/articleshow/136892582.cms",
+     "source": "The Economic Times",
+     "date": 1797730140000,
+     "image": "https://img.etimg.com/thumb/width-1200,height-675,imgsize-115777,resizemode-75,msid-136892582/entertainment/ott/bigg-boss-20-voting-trends-today-qazi-touqeer-yung-dsa-gullu-or-others-who-is-leading-the-race-check-grand-finale-streaming-date-and-time-on-ott.jpg"
     },
     {
-     "title": "No. 6 Duke Blue Devils take on the No. 17 Texas Tech Red Raiders",
-     "link": "https://apnews.com/article/duke-blue-devils-mens-college-basketball-texas-tech-red-raiders-patrick-ngongba-texas-1a017576811d4125b4e322d085ef013e",
-     "source": "Associated Press News",
-     "date": 1797732180000,
-     "image": "https://www.bing.com/th?id=ONUT.0bGOZYxTzUn0DaByHyjQLA&pid=News&w=800&h=450&c=7"
+     "title": "Trends concludes its first participation in 2026 Istanbul International Book Fair",
+     "link": "https://www.msn.com/en-ae/news/other/trends-concludes-its-first-participation-in-2026-istanbul-international-book-fair/ar-AA2jXMT9",
+     "source": "Emirates News Agency on MSN",
+     "date": 1797717724000,
+     "image": "https://www.bing.com/th?id=ONUT.I6mdzUno3kDlKYix-Nnyww&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "Miami overcomes controversial calls and late deficits to defeat Texas Tech in College Football Playoff",
-     "link": "https://www.msn.com/en-us/sports/college-sports/miami-overcomes-controversial-calls-and-late-deficits-to-defeat-texas-tech-in-college-football-playoff/ar-AA2jXK1b",
-     "source": "CNN on MSN",
-     "date": 1797716211000,
-     "image": "https://www.bing.com/th?id=ONUT.mr3sQ96ht8K92-MdAUT2vA&pid=News&w=800&h=450&c=7"
+     "title": "IBM vs. ServiceNow: What Revenue Trends Tell Investors About These Tech Stocks",
+     "link": "https://www.fool.com/coverage/charts/2026/12/20/ibm-vs-servicenow-what-revenue-trends-tell-investors-about-these-tech-stocks/",
+     "source": "The Motley Fool",
+     "date": 1797715800000,
+     "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fcharts%2Fproduction%2Fprocessed%2Fibm-now%2Fquarter%2Frevenue%2Fbar%2Fprimary%2Fstandard%2Flimit-8%2Flatest%2Fibm-now_quarter_revenue_bar_primary_standard_limit8.png&w=1200&op=resize"
     },
     {
-     "title": "College Football Playoff First Round Top Moments, Results: Miami Outlasts Texas Tech",
-     "link": "https://www.foxsports.com/live-blog/college-football/college-football-playoff-first-round-top-moments-results-byu-indiana",
-     "source": "FOX Sports",
-     "date": 1797715920000,
-     "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1408/814/16x9-7.jpg?ve=1&tl=1"
+     "title": "NFL Week 15 oddsmaker analysis, betting trends: What top bookmaker is seeing on wagers for weekend's top games",
+     "link": "https://www.sportsline.com/insiders/nfl-week-15-oddsmaker-analysis-betting-trends-what-top-bookmaker-is-seeing-on-wagers-for-weekends-top-games/",
+     "source": "SportsLine",
+     "date": 1797700800000,
+     "image": "https://splnhub.cbsistatic.com/i/2026/11/16/8e1c9c06-7840-400b-854e-66bd82957a30/kirk-cousins-minnesota-vikings-imagn-images.jpg"
     },
     {
-     "title": "Miami overcomes Texas Tech, controversy to survive wild CFP first-round game",
-     "link": "https://www.usatoday.com/story/sports/ncaaf/college-football-playoffs/2026/12/19/miami-texas-tech-football-live-score-updates-cfp-first-round--live/93289337007/",
-     "source": "USA TODAY",
-     "date": 1797701400000,
-     "image": "https://www.bing.com/th?id=ONUT.KIIBzH_EyV19E9YCN_j9WA&pid=News&w=800&h=450&c=7"
+     "title": "NFL ATS picks, expert predictions: Bets, trends for every Week 15 game",
+     "link": "https://www.nytimes.com/athletic/7873601/2026/12/19/nfl-picks-predictions-ats-week-15-betting/",
+     "source": "The New York Times",
+     "date": 1797700320000,
+     "image": "https://www.bing.com/th?id=ONUT.P9Rdzr6mok0G26ftkz6IPw&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "How to Watch the Texas Tech vs. Miami 2026 College Football Playoff Game for Free",
-     "link": "https://www.pcmag.com/news/how-to-watch-the-texas-tech-vs-miami-2026-college-football-playoff-game",
-     "source": "PCMag",
-     "date": 1797697800000,
-     "image": "https://i.pcmag.com/imagery/articles/06xv3dU3Tq3oNZeJzR61GD0-1.fit_lim.size_1200x630.v1796997982.jpg"
+     "title": "Flooring trends that took over in 2026",
+     "link": "https://www.msn.com/en-us/news/other/flooring-trends-that-took-over-in-2026/ar-AA2jX9AU",
+     "source": "House Digest on MSN",
+     "date": 1797686400000,
+     "image": "https://www.bing.com/th?id=ONUT.MLsefRhadRkfP6nvnu3GmA&pid=News&w=800&h=450&c=7"
     }
    ]
   },
@@ -123,11 +123,11 @@
      "image": "https://splnhub.cbsistatic.com/i/2026/12/17/30f8e84a-303e-47b1-b11e-59d907eb4159/dj-moore-buffalo-bills-imagn.jpg"
     },
     {
-     "title": "I gave $1,000 to AI agents and let them invest it: Here’s how it went",
-     "link": "https://www.msn.com/en-us/money/general/i-gave-1-000-to-ai-agents-and-let-them-invest-it-here-s-how-it-went/vi-AA2jXmal",
-     "source": "The Wall Street Journal on MSN",
+     "title": "Football focuses on marginal gains, but can AI unlock ‘99% of potential improvement’?",
+     "link": "https://www.nytimes.com/athletic/7874592/2026/12/20/football-analysis-gamecode-ai/",
+     "source": "The New York Times",
      "date": 1797696000000,
-     "image": "https://www.bing.com/th?id=ONUT.9WcNIpebNSRAsbKXbGP3hg&pid=News&w=800&h=450&c=7"
+     "image": "https://www.bing.com/th?id=ONUT.cOM7gBFqjVX2vWSZH0d_rA&pid=News&w=800&h=450&c=7"
     },
     {
      "title": "The evolving politics of AI",
@@ -194,9 +194,52 @@
    ]
   },
   {
-   "name": "Assettocorsadrift",
-   "query": "Assettocorsadrift",
-   "items": []
+   "name": "Drift",
+   "query": "Drift",
+   "items": [
+    {
+     "title": "Transforming Niki Lauda's Mercedes C230 into a drift machine",
+     "link": "https://www.msn.com/en-ie/cars/performance-cars/transforming-niki-lauda-s-mercedes-c230-into-a-drift-machine/vi-AA2jXSCD",
+     "source": "YouTube on MSN",
+     "date": 1797721257000,
+     "image": "https://www.bing.com/th?id=ONUT.UKzKbf6LkpEp5bDwC4n1YA&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Outdoor GPS 12/19 David Johnson's Drift Fishing Setup for Steelhead",
+     "link": "https://www.kptv.com/video/2026/12/19/outdoor-gps-1219-david-johnsons-drift-fishing-setup-steelhead/",
+     "source": "KPTV",
+     "date": 1797690120000,
+     "image": "https://gray-kptv-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-19-2026%2Ft_4704e95e5f2f4b9ab2f358cc053d184c_name_OUTDOOR_GPS.jpg?auth=ac560b896b1b0b6f2cbe009977737622c7e7ea5185d3d861ebbda18a4f5079ba&width=1200&height=600&smart=true"
+    },
+    {
+     "title": "Liverpool To Finish In The Top 2 Of The Premier League Odds Drift To +130",
+     "link": "https://www.oddschecker.com/us/insight/soccer/cng203-20261219-liverpool-to-finish-in-the-top-2-of-the-premier-league-odds-drift-to-plus-130",
+     "source": "Oddschecker",
+     "date": 1797681720000,
+     "image": "https://www.bing.com/th?id=ONUT.1mECwFS5qZnstE6c2TUdbg&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Endrick To Join AC Milan Odds Drift To 1/1 At Skybet",
+     "link": "https://www.oddschecker.com/insight/football/cng103-20261219-endrick-to-join-ac-milan-odds-drift-to-1-1-at-skybet",
+     "source": "Oddschecker",
+     "date": 1797672360000,
+     "image": "https://www.bing.com/th?id=ONUT.owxwtp_TmKvyKLYZbRTd4g&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Matt Field's Drift Cave reveals the workshop behind the drift builds",
+     "link": "https://www.msn.com/en-us/news/other/matt-fields-drift-cave-reveals-the-workshop-behind-the-drift-builds/vi-AA2jVpeC",
+     "source": "YouTube on MSN",
+     "date": 1797656473000,
+     "image": "https://www.bing.com/th?id=ONUT.M-S3_ww746p6Jez2DIEVng&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Universal Orlando Uncovers the Fast & Furious: Hollywood Drift Ride Vehicles",
+     "link": "https://thatparkplace.com/universal-orlando-fast-furious-hollywood-drift-ride-vehicles/",
+     "source": "That Park Place",
+     "date": 1797597900000,
+     "image": "https://thatparkplace.com/wp-content/uploads/2026/12/universal-orlando-fast-furious-hollywood-drift-ride-vehicles-featured.jpg"
+    }
+   ]
   },
   {
    "name": "BeamNG.drive",
@@ -279,18 +322,18 @@
      "image": "https://www.bing.com/th?id=ONUT.tp89quZlNy_gg4nTneT75w&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "These are the racing games we can't stop playing on PlayStation",
-     "link": "https://www.msn.com/en-us/gaming/gaming-platforms/these-are-the-racing-games-we-can-t-stop-playing-on-playstation/ar-AA2jScA3",
-     "source": "Road & Track on MSN",
-     "date": 1797576360000,
-     "image": "https://www.bing.com/th?id=ONUT.Tn216-cXfEU-ETbKximvpA&pid=News&w=800&h=450&c=7"
-    },
-    {
      "title": "CONSPIT’s 2026 sim racing highlights",
      "link": "https://traxion.gg/conspits-2026-sim-racing-highlights/",
      "source": "Traxion.GG",
      "date": 1797574200000,
      "image": "https://www.bing.com/th?id=ONUT.6mb6rCNw_dz36EwI17JCVg&pid=News&w=800&h=450&c=14"
+    },
+    {
+     "title": "Sim Racing boosts 2027 BMF calendar",
+     "link": "https://barbadostoday.bb/2026/12/18/sim-racing-boosts-2027-bmf-calendar/",
+     "source": "Barbados Today",
+     "date": 1797573540000,
+     "image": "https://barbadostoday.bb/wp-content/uploads/2026/12/Sim-Racing-takes-its-place-on-the-Barbados-Motoring-Federation-calendar-for-the-first-time-in-2027.jpg"
     }
    ]
   },
@@ -298,6 +341,13 @@
    "name": "GTA 6",
    "query": "\"GTA 6\" OR \"GTA VI\"",
    "items": [
+    {
+     "title": "GTA 6's Mandy Reacts to Mandy Memes",
+     "link": "https://www.ign.com/videos/gta-6s-mandy-reacts-to-mandy-memes",
+     "source": "IGN",
+     "date": 1797735600000,
+     "image": "https://www.bing.com/th?id=ONUT.DsiwUVYExt_wBUMRO4LvRg&pid=News&w=800&h=450&c=7"
+    },
     {
      "title": "What We Know About Iran’s Ban on GTA VI Over Violence and Nudity",
      "link": "https://aroundprague.cz/en/news/technology/what-we-know-about-irans-ban-on-gta-vi-over-violence-and-nudity",
@@ -332,13 +382,6 @@
      "source": "Indy100 on MSN",
      "date": 1797731395000,
      "image": "https://www.bing.com/th?id=ONUT.ge-rHLcLZm2Uwb8tn1_96Q&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "GTA VI gets up to 120 FPS on PS5 Pro with open-source frame generation mod",
-     "link": "https://videocardz.com/newz/gta-vi-gets-up-to-120-fps-on-ps5-pro-with-open-source-frame-generation-mod",
-     "source": "VideoCardz.com",
-     "date": 1797730740000,
-     "image": "https://cdn.videocardz.com/1/2026/12/GTA6-FGNG-4.webp"
     }
    ]
   },
@@ -361,6 +404,13 @@
      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/04/27/ryf8MP36Wx/ryf8MP36Wx_509_123_1388_781_0_large.jpg"
     },
     {
+     "title": "Anthropic study finds simple AI agents beat complex tools at spotting logic bugs",
+     "link": "https://cryptobriefing.com/anthropic-ai-agents-detect-software-logic-bugs/",
+     "source": "Crypto Briefing",
+     "date": 1797732180000,
+     "image": "https://www.bing.com/th?id=ONUT.E2zogLOdF89i5GZbUQcavA&pid=News&w=800&h=450&c=7"
+    },
+    {
      "title": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
      "link": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556",
      "source": "Gizmodo",
@@ -375,18 +425,11 @@
      "image": "https://www.bing.com/th?id=ONUT.WIJ-OjoZ7aFlsGTQvfDQdw&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "I let AI agents manage my portfolio. Here’s how they did.",
-     "link": "https://www.msn.com/en-us/news/other/i-let-ai-agents-manage-my-portfolio-here-s-how-they-did/ar-AA2jXto3",
-     "source": "The Wall Street Journal on MSN",
-     "date": 1797696000000,
-     "image": "https://www.bing.com/th?id=ONUT.FXg43evTZmudwDnFegKnCg&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "I gave $1,000 to AI agents and let them invest it: Here’s how it went",
-     "link": "https://www.msn.com/en-us/money/general/i-gave-1-000-to-ai-agents-and-let-them-invest-it-here-s-how-it-went/vi-AA2jXmal",
-     "source": "The Wall Street Journal on MSN",
-     "date": 1797696000000,
-     "image": "https://www.bing.com/th?id=ONUT.9WcNIpebNSRAsbKXbGP3hg&pid=News&w=800&h=450&c=7"
+     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+     "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+     "source": "Wired",
+     "date": 1797715800000,
+     "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/191:100/w_1280,c_limit/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg"
     }
    ]
   },
@@ -395,32 +438,18 @@
    "query": "Netherlands",
    "items": [
     {
-     "title": "Netherlands plans to take on maintenance of Ukrainian F-16s amid delays in Belgium",
-     "link": "https://www.msn.com/en-us/news/other/netherlands-plans-to-take-on-maintenance-of-ukrainian-f-16s-amid-delays-in-belgium/ar-AA2jYHJn",
-     "source": "Ukrainska Pravda on MSN",
-     "date": 1797730980000,
-     "image": "https://www.bing.com/th?id=ONUT.gngTqx6f2Q2DISUyTEMe5g&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "Escaped German inmate caught in Bonn after reports he might head to the Netherlands",
-     "link": "https://nltimes.nl/2026/12/20/escaped-german-inmate-caught-bonn-reports-might-head-netherlands",
-     "source": "NL Times",
-     "date": 1797729300000,
-     "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-12/Bild2.jpg?h=8c695fea"
+     "title": "Jewish Family Flees Netherlands After Police Say They Cannot Protect Father From Death Threat",
+     "link": "https://themedialine.org/headlines/jewish-family-flees-netherlands-after-police-say-they-cannot-protect-father-from-death-threat/",
+     "source": "The Media Line",
+     "date": 1797732300000,
+     "image": "https://themedialine.org/wp-content/uploads/2026/12/Amstelveen_Laan_van_Deshima-scaled-e1797761018855.jpg"
     },
     {
      "title": "Streetgasm supercars accelerating in the Netherlands",
-     "link": "https://www.msn.com/en-us/autos/performance-cars/streetgasm-supercars-accelerating-in-the-netherlands/vi-AA2jXXDX",
+     "link": "https://www.msn.com/en-us/news/other/streetgasm-supercars-accelerating-in-the-netherlands/vi-AA2jXXDX",
      "source": "CarSpotterQVS on MSN",
      "date": 1797728150000,
      "image": "https://www.bing.com/th?id=ONUT.uxclVfZNG15NqSKHaoPeNg&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "Dutch warned not to approach escaped German inmate who may have fled to the Netherlands",
-     "link": "https://nltimes.nl/2026/12/19/dutch-warned-approach-escaped-german-inmate-may-fled-netherlands",
-     "source": "NL Times",
-     "date": 1797669300000,
-     "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-12/Bild1.jpg?h=b01e9e5c"
     },
     {
      "title": "Netherlands Explores Domestic Maintenance for Ukrainian F-16 Fleet",
@@ -430,11 +459,25 @@
      "image": "https://thedefensepost.com/wp-content/uploads/2026/11/tdp-ukraine-f16-sustainment-sale.jpg"
     },
     {
+     "title": "Netherlands Wants to Service Ukrainian F-16s Due to Delays in Belgium",
+     "link": "https://militarnyi.com/en/news/netherlands-wants-to-service-ukrainian-f-16s-due-to-delays-in-belgium/",
+     "source": "militarnyi",
+     "date": 1797658440000,
+     "image": "https://s.militarnyi.com/rpHIziHLwrZpb5Rq/i/1200x630/p/3/17/08830163c1e2d4a6c82c6b9a0be18173.jpg"
+    },
+    {
      "title": "Netherlands Contracts Local Shipyard to Build Armed Amphibious Boats",
      "link": "https://thedefensepost.com/2026/12/19/netherlands-contracts-local-shipyard-to-build-armed-amphibious-boats/",
      "source": "The Defense Post",
      "date": 1797652860000,
      "image": "https://thedefensepost.com/wp-content/uploads/2026/12/netherlands-armed-amphibious-boats.jpg"
+    },
+    {
+     "title": "Netherlands plans to take on maintenance of Ukrainian F-16s amid delays in Belgium",
+     "link": "https://www.msn.com/en-us/news/other/netherlands-plans-to-take-on-maintenance-of-ukrainian-f-16s-amid-delays-in-belgium/ar-AA2jYHJn",
+     "source": "Ukrainska Pravda on MSN",
+     "date": 1797730980000,
+     "image": "https://www.bing.com/th?id=ONUT.gngTqx6f2Q2DISUyTEMe5g&pid=News&w=800&h=450&c=7"
     }
    ]
   },
@@ -590,6 +633,13 @@
    "layout": "list",
    "items": [
     {
+     "title": "South Africa vs England LIVE: First Test, day four, Johannesburg - cricket score & updates",
+     "link": "https://www.bbc.com/sport/cricket/live/cn07n527gn8t",
+     "source": "🔥 eng vs sa · 100+ searches · BBC",
+     "date": 1797764400000,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKm95CHq3UQLtIFutoILmeX4k5zx38GsnlO7tZ1vySvuJ7dzr7oWE5o59NZBE"
+    },
+    {
      "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
      "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
      "source": "🔥 israel iran war · 200+ searches · Al Jazeera",
@@ -597,11 +647,11 @@
      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZnaVcTAtzKL5gmbeEONpuNlOQxuW48uMrm1TPOMdGYAW_7hPkKV7qVuf4-O4"
     },
     {
-     "title": "Kevin Feige Teases “Streamlined....Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
-     "link": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
-     "source": "🔥 upcoming marvel movies · 100+ searches · The Playlist",
-     "date": 1797761400000,
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDthJnT86pIC9SsX0-sBdnNsa2lXtmicQaTns9k8uk_In_XDRxCkQHQTlJAA"
+     "title": "Enrique Iglesias opens up about meeting Anna Kournikova: ‘There was a spark’",
+     "link": "https://www.miamiherald.com/miami-com/miami-com-news/article318563780.html",
+     "source": "🔥 anna kournikova · 100+ searches · Miami Herald",
+     "date": 1797760800000,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy7Iu6YTWvMxFmRG5ou8SGuNQq7qCIWNvm1q0lKKUxHxaqlo0F8xM99El8C_w"
     },
     {
      "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
@@ -637,13 +687,6 @@
      "source": "🔥 antti niemi · 1000+ searches · Kiekko-Vantaa",
      "date": 1797759000000,
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgRJNPddP_MfWVVojf1W4N2-F_rT8PPvN3zhtlmCGchbrlIsXMptNHqHU-r4"
-    },
-    {
-     "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
-     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
-     "source": "🔥 starship · 2000+ searches · Space",
-     "date": 1797759000000,
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc_bDI6O8qPlKY4V3WKmSutwSOQUEQkCZC1SXzsZr6g7UUpwDYgX7ISwv9Dzw"
     }
    ]
   }
