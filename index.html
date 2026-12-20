@@ -350,7 +350,7 @@ function renderBrief(list,model){
   if(!list.length) return;
   const w=el("div","brief"),h=el("div","bh");
   h.append(el("div","cap","Today's briefing"));
-  if(model) h.append(el("span","by","AI editor · "+String(model).split("/").pop().replace(":free","")));
+  if(model) h.append(el("span","by","AI editor · "+String(model).split("/").pop().replace(":free"," (free)")));
   w.append(h);
   list.forEach((b,i)=>{
     const a=el("a");linkify(a,b);
