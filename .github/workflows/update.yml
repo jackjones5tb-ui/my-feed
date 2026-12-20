@@ -31,6 +31,9 @@ jobs:
 
       - name: Collect news
         run: node scripts/build.mjs
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          EDITOR_MODELS: ${{ vars.EDITOR_MODELS }}
 
       - name: Save data.json (keeps found pictures for next time)
         run: |

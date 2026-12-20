@@ -1,0 +1,125 @@
+// AI editor: a free OpenRouter model reads the collected headlines,
+// throws out junk and duplicates, picks the best stories per topic,
+// writes one-line summaries and a short "briefing" for the top of the page.
+// If there's no key or the model fails, the feed simply stays unedited.
+
+const API = "https://openrouter.ai/api/v1";
+const KEY = process.env.OPENROUTER_API_KEY;
+
+// Models to try, best first. Free models come and go, so we also ask OpenRouter
+// which free models exist right now and add the strongest ones as a fallback.
+const PREFERRED = (process.env.EDITOR_MODELS || "").split(",").map(s => s.trim()).filter(Boolean);
+
+async function freeModels() {
+  try {
+    const r = await fetch(`${API}/models`, { headers: { authorization: `Bearer ${KEY}` } });
+    const j = await r.json();
+    return (j.data || [])
+      .filter(m => m.id.endsWith(":free") && (m.context_length || 0) >= 32000)
+      .filter(m => !/vision|image|audio|embed|guard|coder/i.test(m.id))
+      .sort((a, b) => (b.context_length || 0) - (a.context_length || 0))
+      .map(m => m.id);
+  } catch { return []; }
+}
+
+function extractJson(text) {
+  const t = text.replace(/```(?:json)?/g, "");
+  const a = t.indexOf("{"), b = t.lastIndexOf("}");
+  if (a < 0 || b <= a) throw new Error("no JSON in reply");
+  return JSON.parse(t.slice(a, b + 1));
+}
+
+async function ask(model, prompt) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 120000);
+  try {
+    const r = await fetch(`${API}/chat/completions`, {
+      method: "POST",
+      signal: ctl.signal,
+      headers: {
+        authorization: `Bearer ${KEY}`,
+        "content-type": "application/json",
+        "HTTP-Referer": "https://jackjones5tb-ui.github.io/my-feed/",
+        "X-Title": "My Feed"
+      },
+      body: JSON.stringify({ model, temperature: 0.2, messages: [{ role: "user", content: prompt }] })
+    });
+    const j = await r.json();
+    if (!r.ok || j.error) throw new Error(j.error?.message || `HTTP ${r.status}`);
+    return j.choices?.[0]?.message?.content || "";
+  } finally { clearTimeout(timer); }
+}
+
+export async function edit(topics, { language = "English", keep = 6 } = {}) {
+  if (!KEY) { console.log("[editor] no OPENROUTER_API_KEY, skipping"); return null; }
+
+  // short ids keep the prompt small and let us check the answer
+  const lines = [];
+  topics.forEach((t, ti) => {
+    lines.push(`\n## T${ti} ${t.name}`);
+    t.items.forEach((it, ii) => {
+      const age = it.date ? Math.round((Date.now() - it.date) / 36e5) + "h" : "?";
+      lines.push(`T${ti}.${ii} | ${it.title} | ${it.source || ""} | ${age}${it.image ? " | pic" : ""}${it.desc ? " | " + it.desc.slice(0, 160) : ""}`);
+    });
+  });
+
+  const prompt = `You are the editor of a personal news feed for a car enthusiast and creator interested in these topics.
+Below are candidate headlines grouped by topic (id | title | source | age | pic = has picture | snippet).
+
+For EACH topic pick up to ${keep} stories, best first:
+- prefer real news, reviews, releases and announcements from proper publications;
+- drop clickbait, hashtag spam, "secret locations / where to find" farming, low-effort video reposts, off-topic items and duplicates (same story from several outlets: keep the best one);
+- slightly prefer stories marked "pic" for the first spot;
+- write a one-sentence summary (max 20 words) in ${language} for every story you keep.
+
+Then write a "briefing": the 3-5 most important or interesting stories across ALL topics, each as a short headline (max 10 words) and one sentence (max 25 words) in ${language}, with the id of the story.
+
+Reply with JSON only, no comments:
+{"topics":{"T0":[{"id":"T0.3","summary":"..."}]},"briefing":[{"id":"T2.0","headline":"...","text":"..."}]}
+
+Candidates:${lines.join("\n")}`;
+
+  const models = [...PREFERRED, ...(await freeModels())].filter((m, i, a) => a.indexOf(m) === i).slice(0, 5);
+  if (!models.length) { console.log("[editor] no free models available"); return null; }
+
+  for (const model of models) {
+    try {
+      console.log(`[editor] asking ${model}`);
+      const out = extractJson(await ask(model, prompt));
+      const result = applyEdits(topics, out, keep);
+      if (!result) throw new Error("answer didn't match the candidates");
+      console.log(`[editor] done with ${model}`);
+      return { ...result, model };
+    } catch (e) {
+      console.warn(`[editor] ${model} failed: ${e.message}`);
+    }
+  }
+  return null;
+}
+
+function applyEdits(topics, out, keep) {
+  const byId = id => { const m = /^T(\d+)\.(\d+)$/.exec(String(id).trim()); return m ? topics[+m[1]]?.items[+m[2]] : null; };
+  let touched = 0;
+  const edited = topics.map((t, ti) => {
+    const picks = Array.isArray(out.topics?.[`T${ti}`]) ? out.topics[`T${ti}`] : null;
+    if (!picks) return t;
+    const chosen = [];
+    for (const p of picks) {
+      const it = byId(p.id);
+      if (it && it === t.items[Number(String(p.id).split(".")[1])] && !chosen.includes(it)) {
+        chosen.push({ ...it, summary: String(p.summary || "").slice(0, 220) });
+      }
+    }
+    if (chosen.length < 2) return t;   // too few picks: keep the unedited list
+    touched++;
+    return { ...t, items: chosen.slice(0, keep), edited: true };
+  });
+  if (!touched) return null;
+  const briefing = (Array.isArray(out.briefing) ? out.briefing : []).map(b => {
+    const it = byId(b.id);
+    if (!it) return null;
+    const topic = topics[+String(b.id).match(/^T(\d+)/)[1]].name;
+    return { headline: String(b.headline || it.title).slice(0, 120), text: String(b.text || "").slice(0, 260), link: it.link, image: it.image || "", topic, source: it.source || "" };
+  }).filter(Boolean).slice(0, 5);
+  return { topics: edited, briefing };
+}

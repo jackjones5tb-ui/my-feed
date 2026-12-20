@@ -80,6 +80,22 @@ button:disabled{opacity:.4;cursor:default}
 @media (hover:hover){.row-link:hover .t,.list .lead:hover .t{opacity:.7}}
 .err{color:var(--muted);font-size:14px;padding:4px 18px 16px}
 
+/* AI briefing + summaries */
+.brief{background:var(--w);border-radius:var(--r);padding:16px 18px 6px;margin-bottom:14px}
+.brief .bh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.brief .bh .by{font-size:11px;color:var(--muted)}
+.brief a{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.brief a:first-of-type{border-top:0}
+.brief .n{flex:none;width:22px;font-weight:700;color:var(--muted);font-size:15px;line-height:1.3}
+.brief .bt{flex:1;min-width:0}
+.brief .bt b{display:block;font-size:15.5px;line-height:1.25;font-weight:600}
+.brief .bt span{display:block;font-size:13.5px;line-height:1.3;color:var(--muted);margin-top:3px}
+.brief .bt i{display:block;font-style:normal;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.brief .thumb{width:64px;height:64px}
+@media (hover:hover){.brief a:hover b{opacity:.7}}
+.sum{display:block;font-size:13px;line-height:1.3;color:var(--muted);margin-top:3px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.pop .psum{display:block;font-size:12px;font-weight:400;opacity:.75;margin-top:2px;line-height:1.25}
+
 /* редактор тем */
 .panel{display:none;background:var(--w);border-radius:var(--r);padding:18px;margin-bottom:16px}
 .panel.open{display:block}
@@ -121,6 +137,7 @@ footer{margin-top:24px;color:var(--muted);font-size:12px;text-align:center}
   </div>
 
   <div class="status" id="status"></div>
+  <div id="brief"></div>
   <div class="grid" id="grid"></div>
   <footer>Bing News · Google News · images via Microlink · refreshes every 2 hours</footer>
 </div>
@@ -309,7 +326,7 @@ function coverBlock(t,items,fallback){
     pop.append(x);
     items.slice(0,6).forEach(it=>{
       const a=el("a");linkify(a,it);
-      a.append(el("span","pt",it.title),el("span","pm",metaText(it)));
+      a.append(el("span","pt",it.title));if(it.summary)a.append(el("span","psum",it.summary));a.append(el("span","pm",metaText(it)));
       pop.append(a);
     });
     cw.append(pop);
@@ -327,12 +344,29 @@ function coverBlock(t,items,fallback){
 document.addEventListener("click",e=>{
   if(!e.target.closest(".cw")){document.querySelectorAll(".cw.open").forEach(o=>o.classList.remove("open"));openTopic=null}
 });
+function renderBrief(list,model){
+  const box=$("#brief");box.replaceChildren();
+  list=(list||[]).filter(b=>safeUrl(b.link));
+  if(!list.length) return;
+  const w=el("div","brief"),h=el("div","bh");
+  h.append(el("div","cap","Today's briefing"));
+  if(model) h.append(el("span","by","AI editor · "+String(model).split("/").pop().replace(":free","")));
+  w.append(h);
+  list.forEach((b,i)=>{
+    const a=el("a");linkify(a,b);
+    const t=el("div","bt");t.append(el("b",null,b.headline));if(b.text)t.append(el("span",null,b.text));t.append(el("i",null,[b.topic,b.source].filter(Boolean).join(" · ")));
+    a.append(el("div","n",String(i+1)),t);
+    if(safeUrl(b.image)) a.append(img("thumb",b.image));
+    w.append(a);
+  });
+  box.append(w);
+}
 function linkRows(items){
   const ul=el("ul","links");
   items.forEach(it=>{
     const li=el("li"),a=el("a","row-link");linkify(a,it);
     const box=el("div");box.style.flex="1";box.style.minWidth="0";
-    box.append(el("div","t clamp",it.title),el("span","s",metaText(it)));
+    box.append(el("div","t clamp",it.title));if(it.summary)box.append(el("span","sum",it.summary));box.append(el("span","s",metaText(it)));
     a.append(box);
     if(it.image) a.append(img("thumb",it.image));
     li.append(a);ul.append(li);
@@ -355,7 +389,7 @@ function widget(t,i){
   if(!top){w.append(el("div","err",fallback));return w}
   const lead=el("a","lead");linkify(lead,top);
   const box=el("div","t clamp");box.append(document.createTextNode(top.title));
-  const wrap=el("div");wrap.style.flex="1";wrap.style.minWidth="0";wrap.append(box,el("div","meta",metaText(top)));
+  const wrap=el("div");wrap.style.flex="1";wrap.style.minWidth="0";wrap.append(box);if(top.summary)wrap.append(el("span","sum",top.summary));wrap.append(el("div","meta",metaText(top)));
   lead.append(wrap);
   if(top.image) lead.append(img("thumb",top.image));
   w.append(lead);
@@ -397,7 +431,7 @@ async function loadHosted(){
     hosted=true;$("#btnEdit").style.display="none";
     topics=d.topics.map(t=>({name:t.name,query:t.query,layout:t.layout}));
     d.topics.forEach(t=>{cache[keyOf(t)]={items:(t.items||[]).filter(i=>safeUrl(i.link)).map(i=>({...i,image:safeUrl(i.image)?i.image:""})),at:d.updated}});
-    render();
+    render();renderBrief(d.briefing||[],d.editor);
     $("#status").textContent="Updated "+ago(d.updated);
     return true;
   }catch(e){return false}

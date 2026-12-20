@@ -1,9 +1,11 @@
 // Collects news for every topic in topics.json and writes data.json.
 // Runs on GitHub Actions (Node 20+), no packages needed, no AI.
 import { readFile, writeFile } from "node:fs/promises";
+import { edit } from "./editor.mjs";
 
 const FRESH_DAYS = 14;
 const PER_TOPIC = 6;
+const CANDIDATES = 12;   // collected per topic; the AI editor (if on) picks the best PER_TOPIC
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
 
 const topics = JSON.parse(await readFile("topics.json", "utf8"));
@@ -138,7 +140,7 @@ async function collectTrends(t) {
 const isRss = q => /^https?:\/\//i.test(q);
 const bingUrl = (q, newest) => "https://www.bing.com/news/search?format=rss&setlang=en-US&mkt=en-US&q=" + encodeURIComponent(q) + (newest ? "&qft=" + encodeURIComponent('sortbydate="1"') : "");
 // Bing handles "A OR B" badly, so every part is searched on its own
-const parts = q => q.split(/\s+OR\s+/i).map(x => x.trim()).filter(Boolean);
+const parts = q => q.split(/\s+OR\s+|\s*,\s*/i).map(x => x.trim()).filter(Boolean);
 // keep only results that actually mention the topic
 function relevant(item, q) {
   const text = (item.title + " " + (item.desc || "")).toLowerCase();
@@ -180,19 +182,23 @@ async function collect(t) {
   }
   // newest first, but stories with a picture win over picture-less ones from the same day
   items.sort((a, b) => (b.date + (b.image ? 864e5 : 0)) - (a.date + (a.image ? 864e5 : 0)));
-  items = dedupe(items).slice(0, PER_TOPIC);
-  // a real picture from the article page beats a small search thumbnail
-  await Promise.all(items.map(async (it, i) => {
-    const og = await ogImage(it.link);
-    if (og) it.image = og;
-  }));
-  // prefer articles that have a picture for the main spot
-  const firstWithImg = items.findIndex(i => i.image);
-  if (firstWithImg > 0 && items[0].date - items[firstWithImg].date < 2 * 864e5) items.unshift(items.splice(firstWithImg, 1)[0]);
-  console.log(`[${t.name}] ${items.length} items, ${items.filter(i => i.image).length} with pictures`);
-  return { name: t.name, query: t.query, items: items.map(({ desc, ...rest }) => rest) };
+  items = dedupe(items).slice(0, CANDIDATES);
+  console.log(`[${t.name}] ${items.length} candidates`);
+  return { name: t.name, query: t.query, items, news: true };
 }
 
+// final touches for a news topic: trim, real article pictures, picture-first
+async function finalize(r) {
+  let items = r.items.slice(0, PER_TOPIC);
+  await Promise.all(items.map(async it => { const og = await ogImage(it.link); if (og) it.image = og; }));
+  if (!r.edited) {
+    const firstWithImg = items.findIndex(i => i.image);
+    if (firstWithImg > 0 && items[0].date - items[firstWithImg].date < 2 * 864e5) items.unshift(items.splice(firstWithImg, 1)[0]);
+  }
+  console.log(`[${r.name}] ${items.length} items, ${items.filter(i => i.image).length} with pictures${r.edited ? ", edited" : ""}`);
+  const { news, edited, ...rest } = r;
+  return { ...rest, items: items.map(({ desc, ...it }) => it) };
+}
 const results = [];
 for (const t of topics) {   // one topic at a time: polite to the sites
   try {
@@ -205,6 +211,21 @@ for (const t of topics) {   // one topic at a time: polite to the sites
   }
 }
 
+// AI editor (free OpenRouter model) — optional, the feed works without it
+const newsIdx = results.map((r, i) => r.news && r.items.length ? i : -1).filter(i => i >= 0);
+let briefing = [], editorModel = null;
+try {
+  const ed = await edit(newsIdx.map(i => results[i]), { language: "English", keep: PER_TOPIC });
+  if (ed) {
+    ed.topics.forEach((t, k) => { results[newsIdx[k]] = t; });
+    briefing = ed.briefing; editorModel = ed.model;
+  }
+} catch (e) { console.warn(`[editor] skipped: ${e.message}`); }
+for (let i = 0; i < results.length; i++) if (results[i].news) results[i] = await finalize(results[i]);
+// briefing pictures come from the finalized items
+const allItems = results.flatMap(r => r.items);
+briefing = briefing.map(b => ({ ...b, image: allItems.find(i => i.link === b.link)?.image || b.image }));
+
 // if a topic came back empty this time, keep what we had before
 for (const r of results) {
   if (!r.items.length) {
@@ -212,5 +233,5 @@ for (const r of results) {
     if (old) r.items = old.items;
   }
 }
-await writeFile("data.json", JSON.stringify({ updated: Date.now(), topics: results }, null, 1));
+await writeFile("data.json", JSON.stringify({ updated: Date.now(), editor: editorModel, briefing, topics: results }, null, 1));
 console.log("data.json written");
