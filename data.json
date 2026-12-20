@@ -1,23 +1,23 @@
 {
- "updated": 1797760461458,
+ "updated": 1797764683743,
  "topics": [
   {
    "name": "BMW",
    "query": "BMW",
    "items": [
     {
-     "title": "Two mods that make the BMW M3 Touring drive like an M3 CS",
-     "link": "https://www.msn.com/en-gb/news/other/two-mods-that-make-the-bmw-m3-touring-drive-like-an-m3-cs/vi-AA2jY7MP",
-     "source": "YouTube on MSN",
-     "date": 1797724857000,
-     "image": "https://www.bing.com/th?id=ONUT.LzqYLxI2GnJ-wchB6qqOgw&pid=News&w=800&h=450&c=7"
-    },
-    {
      "title": "BMW i5 M60 xDrive sprints from 0–60 mph in 3.61 seconds",
      "link": "https://www.msn.com/en-gb/news/other/bmw-i5-m60-xdrive-sprints-from-0-60-mph-in-361-seconds/vi-AA2jXCZm",
      "source": "YouTube on MSN",
      "date": 1797721258000,
      "image": "https://www.bing.com/th?id=ONUT.pPMt8yfXNbREJ-6a-x0vJQ&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "My 2026 BMW M2 CS order and configuration",
+     "link": "https://www.msn.com/en-us/autos/performance-cars/my-2026-bmw-m2-cs-order-and-configuration/vi-AA2hcTur",
+     "source": "YouTube on MSN",
+     "date": 1797698403000,
+     "image": "https://www.bing.com/th?id=ONUT.m2LytkWPqMQnH3JuB_DRtQ&pid=News&w=800&h=450&c=7"
     },
     {
      "title": "12 Used BMW 3 Series Cars in Bangalore",
@@ -27,6 +27,13 @@
      "image": "https://stimg.cardekho.com/pwa/img/Desktop-logo.svg"
     },
     {
+     "title": "How performance has changed over 6 generations of the BMW M3",
+     "link": "https://www.msn.com/en-us/autos/performance-cars/how-performance-has-changed-over-6-generations-of-the-bmw-m3/ar-AA2jWxpM",
+     "source": "Jalopnik on MSN",
+     "date": 1797685500000,
+     "image": "https://www.bing.com/th?id=ONUT.PoK1UqY8UhSOBbGe1dfGiw&pid=News&w=800&h=450&c=7"
+    },
+    {
      "title": "Pickup Truck Hauls Three BMW Race Cars on a Trailer That Appears To Be Folding in Half",
      "link": "https://guessingheadlights.com/pickup-truck-hauls-three-bmw-race-cars-on-a-trailer-that-appears-to-be-folding-in-half/",
      "source": "guessingheadlights.com",
@@ -34,18 +41,59 @@
      "image": "https://guessingheadlights.com/wp-content/uploads/2026/12/1280-5-1.png"
     },
     {
-     "title": "BMW’s fix failed, so hundreds of thousands of owners face a fire risk even while parked",
-     "link": "https://www.msn.com/en-us/autos/general/bmw-s-fix-failed-so-hundreds-of-thousands-of-owners-face-a-fire-risk-even-while-parked/ar-AA2jVyr3",
-     "source": "Morning Overview on MSN",
-     "date": 1797651600000,
-     "image": "https://www.bing.com/th?id=ONUT.V8SFUmFYsAEPjrjEX61AQw&pid=News&w=800&h=450&c=7"
-    },
-    {
      "title": "2027 BMW iX5",
      "link": "https://www.msn.com/en-us/news/other/2027-bmw-ix5/ar-AA2jUWFQ",
      "source": "Autoblog on MSN",
      "date": 1797646320000,
      "image": "https://www.bing.com/th?id=ORMS.c11397e5bff0f87c8a9ccd9719afbd42&pid=News&w=800&h=450&c=14"
+    }
+   ]
+  },
+  {
+   "name": "Mercedes",
+   "query": "Mercedes",
+   "items": [
+    {
+     "title": "Why Mercedes’ title-winning advantage could vanish under F1 2027 rules",
+     "link": "https://www.planetf1.com/news/mercedes-f1-2027-advantage-rules",
+     "source": "PlanetF1",
+     "date": 1797730260000,
+     "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F19134103%2Fmercedes-f1-2027-challenge.jpg"
+    },
+    {
+     "title": "Wallace tests a Renntech Mercedes-AMG GTS on country roads",
+     "link": "https://www.msn.com/en-ca/news/other/wallace-tests-a-renntech-mercedes-amg-gts-on-country-roads/vi-AA2iN7mL",
+     "source": "SOL - Supercars of London on MSN",
+     "date": 1797729971000,
+     "image": "https://www.bing.com/th?id=ONUT.45mkMGASl2ZgAuwJroPyeQ&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "‘Such materialistic world’: Man says teenagers chose father after parents’ divorce because he owns Mercedes",
+     "link": "https://www.moneycontrol.com/news/trends/such-materialistic-world-man-says-teenagers-chose-father-after-parents-divorce-because-he-owns-mercedes-14107778.html",
+     "source": "Moneycontrol",
+     "date": 1797718200000,
+     "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261220060920_Tense-Family-Scene.png"
+    },
+    {
+     "title": "2025 Mercedes-AMG CLE 53 Cabriolet POV night drive",
+     "link": "https://www.msn.com/en-us/autos/general/2025-mercedes-amg-cle-53-cabriolet-pov-night-drive/vi-AA2hoz9Q",
+     "source": "YouTube on MSN",
+     "date": 1797698403000,
+     "image": "https://www.bing.com/th?id=ONUT.ab59f7K5nC4I7QOEJ0bp-g&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Mercedes Mone Beats Starlight Kid, Retains AEW Women's World Title At Worlds End 2026",
+     "link": "https://www.wrestlinginc.com/2351536/aew-worlds-end-2026-mercedes-mone-starlight-kid-womens-title-retain/",
+     "source": "Wrestling Inc.",
+     "date": 1797696000000,
+     "image": "https://www.wrestlinginc.com/img/gallery/mercedes-mone-beats-starlight-kid-retains-aew-womens-world-title-at-worlds-end-2026/l-intro-1797741056.jpg"
+    },
+    {
+     "title": "VinFast Is Moving Way Closer To The US Thanks To Mercedes And Nissan",
+     "link": "https://carbuzz.com/vinfast-moving-way-closer-us-december-2026/",
+     "source": "CarBuzz",
+     "date": 1797663600000,
+     "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/10/vinfast.jpeg?w=1600&h=900&fit=crop"
     }
    ]
   },
@@ -150,46 +198,46 @@
    "query": "\"GTA 6\" OR \"GTA VI\"",
    "items": [
     {
-     "title": "Iran bans sale of GTA 6 over violence and nudity",
-     "link": "https://www.msn.com/en-xl/news/other/iran-bans-sale-of-gta-6-over-violence-and-nudity/ar-AA2jYRgc",
-     "source": "BBC on MSN",
-     "date": 1797730628000,
-     "image": "https://www.bing.com/th?id=ONUT.P08lAjjg9rOgGiG-O9v0_Q&pid=News&w=800&h=450&c=7"
+     "title": "What We Know About Iran’s Ban on GTA VI Over Violence and Nudity",
+     "link": "https://aroundprague.cz/en/news/technology/what-we-know-about-irans-ban-on-gta-vi-over-violence-and-nudity",
+     "source": "Around Prague",
+     "date": 1797734760000,
+     "image": "https://www.bing.com/th?id=ONUT.1-fjj9C-eGfHtFOsD5e34Q&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "GTA VI: Iran bans video game over violence, sexual content",
-     "link": "https://thesun.ng/gta-vi-iran-bans-video-game-over-violence-sexual-content/",
-     "source": "thesun.ng",
-     "date": 1797728820000,
-     "image": "https://www.bing.com/th?id=ONUT.4g1ADrSDgtuWpG1E0B3pFA&pid=News&w=800&h=450&c=7"
+     "title": "Iran Bans GTA VI Over Violence, Nudity Despite Game's Massive Popularity, Doubts Remain Over Enforcement",
+     "link": "https://www.thedailyjagran.com/world/news/iran-bans-gta-vi-over-violence-nudity-despite-game-massive-popularity-doubts-remain-over-enforcement-10340634",
+     "source": "thedailyjagran.com",
+     "date": 1797734580000,
+     "image": "https://images.thedailyjagran.com/images/2026/12/20/template/image/Gtavi-1797762492467.webp"
     },
     {
-     "title": "Islamic Country Prohibits Release and Sale of GTA VI",
-     "link": "https://www.techjuice.pk/islamic-country-prohibits-release-and-sale-of-gta-vi/",
-     "source": "TechJuice",
-     "date": 1797728520000,
-     "image": "https://www.techjuice.pk/wp-content/uploads/2026/12/auto-draft-techjuice-268156.jpg"
+     "title": "Who Won The Game Awards 2026? GTA VI Takes Game of the Year With Eight Wins",
+     "link": "https://aroundprague.cz/en/news/us/who-won-the-game-awards-2026-gta-vi-takes-game-of-the-year-with-eight-wins",
+     "source": "Around Prague",
+     "date": 1797734580000,
+     "image": "https://www.bing.com/th?id=ONUT.bHE9fIa8R5rAkl4a3YVdJQ&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "GTA 6 on PC: The 12 mods I want for Rockstar's open world",
-     "link": "https://www.pcgames.de/GTA-6-Spiel-55239/Specials/PC-Version-Mods-1562928/",
-     "source": "PC Games",
-     "date": 1797728400000,
-     "image": "https://www.pcgames.de/screenshots/original/2026/11/GTA-6-auf-dem-PC-pcgh_artwork81.jpg"
+     "title": "Video games: Iran bans GTA VI due to violence and nudity",
+     "link": "https://www.seneweb.com/en/news/International/jeux-video-liran-interdit-gta-vi-au-motif-de-sa-violence-et-scenes-de-nudite_n_999006934.html",
+     "source": "Seneweb",
+     "date": 1797732840000,
+     "image": "https://image.seneweb.com/content/news/2026-51-20/thumb_1260x800_6b27aaf116156_QOBDQ9xZU1.jpg"
     },
     {
-     "title": "Iran bans GTA VI video game over violence, nudity",
-     "link": "https://punchng.com/iran-bans-gta-vi-video-game-over-violence-nudity/",
-     "source": "The Punch",
-     "date": 1797726120000,
-     "image": "https://cdn.punchng.com/wp-content/uploads/2026/11/18193044/2026-11-18T165235Z_1430372606_RC2FQOA1A7DR_RTRMADP_3_GAMING-GTA-VI-USA-1200x800_1795026644-1200x630.webp"
+     "title": "GTA 6 live: PC release plans revealed by Sony marketing",
+     "link": "https://www.msn.com/en-us/gaming/rockstar-games/gta-6-live-pc-release-plans-revealed-by-sony-marketing/ar-AA2jYdNH",
+     "source": "Indy100 on MSN",
+     "date": 1797731395000,
+     "image": "https://www.bing.com/th?id=ONUT.ge-rHLcLZm2Uwb8tn1_96Q&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "Iran Bans GTA VI Over Violence Nudity Says Gaming Regulator",
-     "link": "https://www.etvbharat.com/en/international/iran-bans-gta-vi-over-violence-nudity-says-gaming-regulator-enn26122002409",
-     "source": "ETV Bharat",
-     "date": 1797724740000,
-     "image": "https://imgs.etvbharat.com/etvbharat/prod-images/20-12-2026/1200-675-28392986-607-28392986-1797753473582.jpg"
+     "title": "GTA VI gets up to 120 FPS on PS5 Pro with open-source frame generation mod",
+     "link": "https://videocardz.com/newz/gta-vi-gets-up-to-120-fps-on-ps5-pro-with-open-source-frame-generation-mod",
+     "source": "VideoCardz.com",
+     "date": 1797730740000,
+     "image": "https://cdn.videocardz.com/1/2026/12/GTA6-FGNG-4.webp"
     }
    ]
   },
@@ -198,11 +246,18 @@
    "query": "\"AI agents\" OR Anthropic OR OpenAI",
    "items": [
     {
-     "title": "Critics compare Anthropic AI curbs to India's caste system, AI godfather says time to declaude",
-     "link": "https://www.indiatoday.in/technology/news/story/critics-compare-anthropic-ai-curbs-to-indias-caste-system-ai-godfather-says-time-to-declaude-3065272-2026-12-20",
-     "source": "India Today",
-     "date": 1797727620000,
-     "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/john-ennis-204631241-16x9_0.png?VersionId=2vuaiOz4f_g_5ehBnsw3CGh2wmrgfwXt"
+     "title": "ServiceNow president warns AI agents will \"break anything\" to get the job done",
+     "link": "https://www.calcalistech.com/ctechnews/article/rc0f8xk17",
+     "source": "CTech",
+     "date": 1797733740000,
+     "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/04/27/ryf8MP36Wx/ryf8MP36Wx_509_123_1388_781_0_large.jpg"
+    },
+    {
+     "title": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
+     "link": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556",
+     "source": "Gizmodo",
+     "date": 1797732000000,
+     "image": "https://www.bing.com/th?id=ONUT.7Zc6_CZuVMZQFgcaxsHtXg&pid=News&w=800&h=450&c=7"
     },
     {
      "title": "Jensen Huang opposes AI restrictions as Anthropic faces backlash over Claude limits",
@@ -220,7 +275,7 @@
     },
     {
      "title": "I gave $1,000 to AI agents and let them invest it: Here’s how it went",
-     "link": "https://www.msn.com/en-us/technology/artificial-intelligence/i-gave-1-000-to-ai-agents-and-let-them-invest-it-here-s-how-it-went/vi-AA2jXmal",
+     "link": "https://www.msn.com/en-us/money/general/i-gave-1-000-to-ai-agents-and-let-them-invest-it-here-s-how-it-went/vi-AA2jXmal",
      "source": "The Wall Street Journal on MSN",
      "date": 1797696000000,
      "image": "https://www.bing.com/th?id=ONUT.9WcNIpebNSRAsbKXbGP3hg&pid=News&w=800&h=450&c=7"
@@ -231,13 +286,6 @@
      "source": "coinpaper.com",
      "date": 1797696000000,
      "image": "https://imagecodex.com/v1/coinpaper/media/9eefa70a-9479-4dc0-88df-ce3ef63321ab.png"
-    },
-    {
-     "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
-     "link": "https://www.msn.com/en-us/news/other/better-ai-stock-for-2027-nvidia-vs-anthropic/ar-AA2jXofz",
-     "source": "The Motley Fool on MSN",
-     "date": 1797695101000,
-     "image": "https://www.bing.com/th?id=ONUT.grlTaCDNYalV0fkJiGSgSw&pid=News&w=800&h=450&c=7"
     }
    ]
   },
@@ -245,6 +293,13 @@
    "name": "Netherlands",
    "query": "Netherlands",
    "items": [
+    {
+     "title": "Netherlands plans to take on maintenance of Ukrainian F-16s amid delays in Belgium",
+     "link": "https://www.msn.com/en-us/news/other/netherlands-plans-to-take-on-maintenance-of-ukrainian-f-16s-amid-delays-in-belgium/ar-AA2jYHJn",
+     "source": "Ukrainska Pravda on MSN",
+     "date": 1797730980000,
+     "image": "https://www.bing.com/th?id=ONUT.gngTqx6f2Q2DISUyTEMe5g&pid=News&w=800&h=450&c=7"
+    },
     {
      "title": "Escaped German inmate caught in Bonn after reports he might head to the Netherlands",
      "link": "https://nltimes.nl/2026/12/20/escaped-german-inmate-caught-bonn-reports-might-head-netherlands",
@@ -254,10 +309,17 @@
     },
     {
      "title": "Streetgasm supercars accelerating in the Netherlands",
-     "link": "https://www.msn.com/en-us/news/other/streetgasm-supercars-accelerating-in-the-netherlands/vi-AA2jXXDX",
+     "link": "https://www.msn.com/en-us/autos/performance-cars/streetgasm-supercars-accelerating-in-the-netherlands/vi-AA2jXXDX",
      "source": "CarSpotterQVS on MSN",
      "date": 1797728150000,
      "image": "https://www.bing.com/th?id=ONUT.uxclVfZNG15NqSKHaoPeNg&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Dutch warned not to approach escaped German inmate who may have fled to the Netherlands",
+     "link": "https://nltimes.nl/2026/12/19/dutch-warned-approach-escaped-german-inmate-may-fled-netherlands",
+     "source": "NL Times",
+     "date": 1797669300000,
+     "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-12/Bild1.jpg?h=b01e9e5c"
     },
     {
      "title": "Netherlands Explores Domestic Maintenance for Ukrainian F-16 Fleet",
@@ -272,20 +334,6 @@
      "source": "The Defense Post",
      "date": 1797652860000,
      "image": "https://thedefensepost.com/wp-content/uploads/2026/12/netherlands-armed-amphibious-boats.jpg"
-    },
-    {
-     "title": "Netherlands Accelerates Saab GlobalEye Intelligence Aircraft Deal for NATO Air Surveillance.",
-     "link": "https://www.armyrecognition.com/news/aerospace-news/2026/netherlands-accelerates-saab-globaleye-intelligence-aircraft-deal-for-nato-air-surveillance",
-     "source": "Army Recognition",
-     "date": 1797609600000,
-     "image": "https://www.armyrecognition.com/images/stories/news/2026/december/Netherlands_Accelerates_Saab_GlobalEye_Intelligence_Aircraft_Deal_for_NATO_Air_Surveillance_1920_001.jpg"
-    },
-    {
-     "title": "Netherlands Flags 22 Nigerian States With High Violence Risk Ahead of 2027 Elections",
-     "link": "https://www.legit.ng/world/1747427-netherlands-flags-22-nigerian-states-high-violence-risk-2027-elections/",
-     "source": "Legit.ng",
-     "date": 1797564660000,
-     "image": "https://cdn.legit.ng/images/1200x675/230bcb939cf9002a.jpeg?v=1"
     }
    ]
   },
@@ -293,6 +341,13 @@
    "name": "RC 4x4",
    "query": "RC crawler OR Traxxas OR Axial RC",
    "items": [
+    {
+     "title": "Is the Traxxas Slash BL-2S a better buy than the VXL?",
+     "link": "https://www.msn.com/en-ca/news/other/is-the-traxxas-slash-bl-2s-a-better-buy-than-the-vxl/vi-AA2jWBlZ",
+     "source": "kpopRC on MSN",
+     "date": 1797677475000,
+     "image": "https://www.bing.com/th?id=ONUT.yyF3TFVZmmqidanmt6U0yw&pid=News&w=800&h=450&c=7"
+    },
     {
      "title": "Can a $1 RC Rock Crawler Keep Up With a $2,000 One? Kevin Talbot Found Out",
      "link": "https://www.motorbiscuit.com/can-a-1-rc-rock-crawler-keep-up-with-a-2000-one-kevin-talbot-found-out/",
@@ -306,13 +361,6 @@
      "source": "RC Test Fight on MSN",
      "date": 1797189518000,
      "image": "https://www.bing.com/th?id=ONUT.UpJGC4vOpwsuN66jTLSQ-Q&pid=News&w=800&h=450&c=14"
-    },
-    {
-     "title": "Traxxas Maxx Slash: Built for tough RC performance",
-     "link": "https://www.msn.com/en-ca/news/other/traxxas-maxx-slash-built-for-tough-rc-performance/vi-AA2jpr6P",
-     "source": "kpopRC on MSN",
-     "date": 1797061223000,
-     "image": "https://www.bing.com/th?id=ONUT.2bMKJFXXfihk8H0_8CkPkA&pid=News&w=800&h=450&c=7"
     },
     {
      "title": "Traxxas Maxx Slash vs. ARRMA Mojave: RC racing showdown",
@@ -441,6 +489,34 @@
    "layout": "list",
    "items": [
     {
+     "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+     "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+     "source": "🔥 israel iran war · 200+ searches · Al Jazeera",
+     "date": 1797763200000,
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZnaVcTAtzKL5gmbeEONpuNlOQxuW48uMrm1TPOMdGYAW_7hPkKV7qVuf4-O4"
+    },
+    {
+     "title": "Kevin Feige Teases “Streamlined....Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
+     "link": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
+     "source": "🔥 upcoming marvel movies · 100+ searches · The Playlist",
+     "date": 1797761400000,
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDthJnT86pIC9SsX0-sBdnNsa2lXtmicQaTns9k8uk_In_XDRxCkQHQTlJAA"
+    },
+    {
+     "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
+     "link": "https://www.foxnews.com/entertainment/heather-locklear-says-she-hid-closet-avoid-being-caught-lying-tom-cruise",
+     "source": "🔥 heather locklear · 1000+ searches · Fox News",
+     "date": 1797760200000,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSXxJLrauX8kIAWiCYZ2vJq0fLw4wS0TXps1y7vJT1JsMdQA9Nhvf1159xPek"
+    },
+    {
+     "title": "Bigg Boss 20 Winner LIVE Updates: Qazi Touqeer, Scout OP, Yung DSA, Gullu, Arishfa fight for trophy; Salman Khan to announce winner tonight",
+     "link": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-winner-live-updates-vote-results-salman-khan-11011677/",
+     "source": "🔥 bigg boss 20 winner · 100+ searches · The Indian Express",
+     "date": 1797759600000,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbWd5WxhE57WI5z4b5yk7fi6w7ym2f6QTOhOkEYqAYTVr5lyXipXGadptYRpw"
+    },
+    {
      "title": "'Guardians of the Galaxy' Star Makes Historic Jump To Star Wars",
      "link": "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
      "source": "🔥 guardians of the galaxy · 100+ searches · The Direct",
@@ -448,53 +524,25 @@
      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcD1lk_DqrTRmmkcrJvFgiwudinoFfu45bFw0R1vj-OKzqdTL05BZWUJgA4Vs"
     },
     {
-     "title": "Atlanta Dream Facing Problem Ahead of Angel Reese Decision",
-     "link": "https://athlonsports.com/wnba/atlanta-dream/angel-reese-atlanta-dream-max-extension-salary-cap-shortfall",
-     "source": "🔥 angel · 100+ searches · Athlon Sports",
-     "date": 1797759000000,
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwdUeiyEP7FIOzbIxOmvgrM379h-F20d6FxhnmibvMy1auDoy6NzzeX9FWwYM"
+     "title": "MLB, in memo to teams, says Pride Night uniforms no longer allowed",
+     "link": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+     "source": "🔥 to · 500+ searches · ESPN",
+     "date": 1797759600000,
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrEJzvpF0Jfb3L7fFogXgeNHRMtqEofeP5HiUbOCIO-G3I8bECcka6_usiMjo"
     },
     {
      "title": "Jääkiekkoyhteisö suree Antti Niemen poismenoa",
      "link": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
-     "source": "🔥 antti niemi hockey · 200+ searches · Kiekko-Vantaa",
-     "date": 1797758400000,
+     "source": "🔥 antti niemi · 1000+ searches · Kiekko-Vantaa",
+     "date": 1797759000000,
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgRJNPddP_MfWVVojf1W4N2-F_rT8PPvN3zhtlmCGchbrlIsXMptNHqHU-r4"
     },
     {
-     "title": "Shang-Chi Sequel Could Finally Answer These 3 Burning Questions Avengers: Doomsday Left Unanswered",
-     "link": "https://www.koimoi.com/hollywood-news/shang-chi-sequel-could-finally-answer-these-3-burning-questions-avengers-doomsday-left-unanswered/",
-     "source": "🔥 did shang chi die in doomsday · 100+ searches · Koimoi",
-     "date": 1797757800000,
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR37-d_2oB3yowFhZykbaSLe46Z7Qr0W6O5eFnB6WfC4AK_-Bs3OoWBO8IiU2c"
-    },
-    {
-     "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
-     "link": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d",
-     "source": "🔥 marvel · 100+ searches · WSJ",
-     "date": 1797755400000,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJf58UsPdxE4syRKFJuH8G38Js-15ek8dUwqI8JGpHGv0vniU2cn_VBXnE7ws"
-    },
-    {
-     "title": "Harrison Ford Movies and TV Shows: Shrinking to Star Wars",
-     "link": "https://adigitalboom.com/culture/harrison-ford-movies-and-tv-shows/",
-     "source": "🔥 harrison ford · 100+ searches · Digital Boom",
-     "date": 1797755400000,
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeMn06yH46-slY60Sztu4_CRkJIovbRkculOopWo6kEvMco0Fp1XdYVozBVbo"
-    },
-    {
-     "title": "Carole Ann Boone: Ted Bundy's courtroom marriage",
-     "link": "https://www.crimeandinvestigation.co.uk/articles/carole-ann-boone-ted-bundys-courtroom-marriage",
-     "source": "🔥 ted bundy · 100+ searches · Crime+Investigation UK",
-     "date": 1797754800000,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhfhWlxe95lyqb3z4GhV_6SXVblMfmB1I4x-U1-VdqL1r7-m13PcL5HPaZZ0w"
-    },
-    {
-     "title": "Danny Boyle Says Sony Wants To Wait To Make '28 Years Later III'",
-     "link": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
-     "source": "🔥 cillian murphy · 100+ searches · Deadline",
-     "date": 1797754800000,
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA-oOk1DTd8oetwUvj9i76oDIH_sHhfqqSzqpz6Org7_NAifKUhDiO7PbPdoI"
+     "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+     "source": "🔥 starship · 2000+ searches · Space",
+     "date": 1797759000000,
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc_bDI6O8qPlKY4V3WKmSutwSOQUEQkCZC1SXzsZr6g7UUpwDYgX7ISwv9Dzw"
     }
    ]
   }
