@@ -1,101 +1,202 @@
 {
- "updated": 1797764683743,
+ "updated": 1797765051490,
  "topics": [
   {
-   "name": "BMW",
-   "query": "BMW",
+   "name": "Cars",
+   "query": "Cars",
    "items": [
     {
-     "title": "BMW i5 M60 xDrive sprints from 0–60 mph in 3.61 seconds",
-     "link": "https://www.msn.com/en-gb/news/other/bmw-i5-m60-xdrive-sprints-from-0-60-mph-in-361-seconds/vi-AA2jXCZm",
-     "source": "YouTube on MSN",
-     "date": 1797721258000,
-     "image": "https://www.bing.com/th?id=ONUT.pPMt8yfXNbREJ-6a-x0vJQ&pid=News&w=800&h=450&c=7"
+     "title": "Cars drive under a lake while boats pass overhead",
+     "link": "https://www.msn.com/en-us/news/other/cars-drive-under-a-lake-while-boats-pass-overhead/vi-AA2jMwFT",
+     "source": "Ali-A on MSN",
+     "date": 1797733685000,
+     "image": "https://www.bing.com/th?id=ONUT.8L_bfRCCVUZeNLusnWVhEQ&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "My 2026 BMW M2 CS order and configuration",
-     "link": "https://www.msn.com/en-us/autos/performance-cars/my-2026-bmw-m2-cs-order-and-configuration/vi-AA2hcTur",
-     "source": "YouTube on MSN",
-     "date": 1797698403000,
-     "image": "https://www.bing.com/th?id=ONUT.m2LytkWPqMQnH3JuB_DRtQ&pid=News&w=800&h=450&c=7"
+     "title": "In the UAE, giant jeeps and rare cars anchor a big collection",
+     "link": "https://www.msn.com/en-ph/autos/general/in-the-uae-giant-jeeps-and-rare-cars-anchor-a-big-collection/ar-AA2jZ1CF",
+     "source": "The Manila Times on MSN",
+     "date": 1797730800000,
+     "image": "https://www.bing.com/th?id=ONUT.z5rn1V0bfFu9iDdUWihJsw&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "12 Used BMW 3 Series Cars in Bangalore",
-     "link": "https://www.cardekho.com/used-bmw-3-series+cars+in+bangalore",
+     "title": "5 Criminally Underrated Movie Cars From The '80s",
+     "link": "https://www.aol.com/articles/5-criminally-underrated-movie-cars-083500000.html",
+     "source": "AOL",
+     "date": 1797726960000,
+     "image": "https://hermes.media.static.aol.com/media/2026/12/20/a8470864-6ea3-3ec0-93ab-f5526b904e53/c095a68f-704f-4262-b438-c3e52597b076.jpg"
+    },
+    {
+     "title": "You Can Now Enable Android Auto in Windows CE Cars (if You're Lucky)",
+     "link": "https://www.autoevolution.com/news/you-can-now-enable-android-auto-in-windows-ce-cars-if-you-re-lucky-280160.html",
+     "source": "autoevolution",
+     "date": 1797725880000,
+     "image": "https://s1.cdn.autoevolution.com/images/news/you-can-now-enable-android-auto-in-windows-ce-cars-if-you-re-lucky-280160_1.jpg"
+    },
+    {
+     "title": "Lagos gas explosion destroys 42 cars",
+     "link": "https://punchng.com/lagos-gas-explosion-destroys-42-cars/",
+     "source": "The Punch",
+     "date": 1797718500000,
+     "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/20005936/images-27_1797724776-1200x630.webp"
+    },
+    {
+     "title": "1164+ Used Manual Cars in Chennai",
+     "link": "https://www.cardekho.com/used-discounted+manual+cars+in+chennai",
      "source": "CarDekho",
      "date": 1797696000000,
      "image": "https://stimg.cardekho.com/pwa/img/Desktop-logo.svg"
-    },
-    {
-     "title": "How performance has changed over 6 generations of the BMW M3",
-     "link": "https://www.msn.com/en-us/autos/performance-cars/how-performance-has-changed-over-6-generations-of-the-bmw-m3/ar-AA2jWxpM",
-     "source": "Jalopnik on MSN",
-     "date": 1797685500000,
-     "image": "https://www.bing.com/th?id=ONUT.PoK1UqY8UhSOBbGe1dfGiw&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "Pickup Truck Hauls Three BMW Race Cars on a Trailer That Appears To Be Folding in Half",
-     "link": "https://guessingheadlights.com/pickup-truck-hauls-three-bmw-race-cars-on-a-trailer-that-appears-to-be-folding-in-half/",
-     "source": "guessingheadlights.com",
-     "date": 1797679560000,
-     "image": "https://guessingheadlights.com/wp-content/uploads/2026/12/1280-5-1.png"
-    },
-    {
-     "title": "2027 BMW iX5",
-     "link": "https://www.msn.com/en-us/news/other/2027-bmw-ix5/ar-AA2jUWFQ",
-     "source": "Autoblog on MSN",
-     "date": 1797646320000,
-     "image": "https://www.bing.com/th?id=ORMS.c11397e5bff0f87c8a9ccd9719afbd42&pid=News&w=800&h=450&c=14"
     }
    ]
   },
   {
-   "name": "Mercedes",
-   "query": "Mercedes",
+   "name": "Tech",
+   "query": "Tech",
    "items": [
     {
-     "title": "Why Mercedes’ title-winning advantage could vanish under F1 2027 rules",
-     "link": "https://www.planetf1.com/news/mercedes-f1-2027-advantage-rules",
-     "source": "PlanetF1",
-     "date": 1797730260000,
-     "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F19134103%2Fmercedes-f1-2027-challenge.jpg"
+     "title": "Miami football’s Malachi Toney breaks his own Hurricanes record in CFP epic vs. Texas Tech",
+     "link": "https://sports.yahoo.com/college-football/articles/miami-football-malachi-toney-breaks-105434027.html",
+     "source": "Yahoo Sports",
+     "date": 1797735240000,
+     "image": "https://s.yimg.com/lo/mysterio/api/7089b6b22d276741a796c319958933dd508bd08148cc52daa371b09aa3a5506a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fdaafe93082156461c135b64521837e93.jpg_up.jpg"
     },
     {
-     "title": "Wallace tests a Renntech Mercedes-AMG GTS on country roads",
-     "link": "https://www.msn.com/en-ca/news/other/wallace-tests-a-renntech-mercedes-amg-gts-on-country-roads/vi-AA2iN7mL",
-     "source": "SOL - Supercars of London on MSN",
-     "date": 1797729971000,
-     "image": "https://www.bing.com/th?id=ONUT.45mkMGASl2ZgAuwJroPyeQ&pid=News&w=800&h=450&c=7"
+     "title": "No. 6 Duke Blue Devils take on the No. 17 Texas Tech Red Raiders",
+     "link": "https://apnews.com/article/duke-blue-devils-mens-college-basketball-texas-tech-red-raiders-patrick-ngongba-texas-1a017576811d4125b4e322d085ef013e",
+     "source": "Associated Press News",
+     "date": 1797732180000,
+     "image": "https://www.bing.com/th?id=ONUT.0bGOZYxTzUn0DaByHyjQLA&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "‘Such materialistic world’: Man says teenagers chose father after parents’ divorce because he owns Mercedes",
-     "link": "https://www.moneycontrol.com/news/trends/such-materialistic-world-man-says-teenagers-chose-father-after-parents-divorce-because-he-owns-mercedes-14107778.html",
-     "source": "Moneycontrol",
-     "date": 1797718200000,
-     "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261220060920_Tense-Family-Scene.png"
+     "title": "Miami overcomes controversial calls and late deficits to defeat Texas Tech in College Football Playoff",
+     "link": "https://www.msn.com/en-us/sports/college-sports/miami-overcomes-controversial-calls-and-late-deficits-to-defeat-texas-tech-in-college-football-playoff/ar-AA2jXK1b",
+     "source": "CNN on MSN",
+     "date": 1797716211000,
+     "image": "https://www.bing.com/th?id=ONUT.mr3sQ96ht8K92-MdAUT2vA&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "2025 Mercedes-AMG CLE 53 Cabriolet POV night drive",
-     "link": "https://www.msn.com/en-us/autos/general/2025-mercedes-amg-cle-53-cabriolet-pov-night-drive/vi-AA2hoz9Q",
-     "source": "YouTube on MSN",
-     "date": 1797698403000,
-     "image": "https://www.bing.com/th?id=ONUT.ab59f7K5nC4I7QOEJ0bp-g&pid=News&w=800&h=450&c=7"
+     "title": "College Football Playoff First Round Top Moments, Results: Miami Outlasts Texas Tech",
+     "link": "https://www.foxsports.com/live-blog/college-football/college-football-playoff-first-round-top-moments-results-byu-indiana",
+     "source": "FOX Sports",
+     "date": 1797715920000,
+     "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1408/814/16x9-7.jpg?ve=1&tl=1"
     },
     {
-     "title": "Mercedes Mone Beats Starlight Kid, Retains AEW Women's World Title At Worlds End 2026",
-     "link": "https://www.wrestlinginc.com/2351536/aew-worlds-end-2026-mercedes-mone-starlight-kid-womens-title-retain/",
-     "source": "Wrestling Inc.",
-     "date": 1797696000000,
-     "image": "https://www.wrestlinginc.com/img/gallery/mercedes-mone-beats-starlight-kid-retains-aew-womens-world-title-at-worlds-end-2026/l-intro-1797741056.jpg"
+     "title": "Miami overcomes Texas Tech, controversy to survive wild CFP first-round game",
+     "link": "https://www.usatoday.com/story/sports/ncaaf/college-football-playoffs/2026/12/19/miami-texas-tech-football-live-score-updates-cfp-first-round--live/93289337007/",
+     "source": "USA TODAY",
+     "date": 1797701400000,
+     "image": "https://www.bing.com/th?id=ONUT.KIIBzH_EyV19E9YCN_j9WA&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "VinFast Is Moving Way Closer To The US Thanks To Mercedes And Nissan",
-     "link": "https://carbuzz.com/vinfast-moving-way-closer-us-december-2026/",
-     "source": "CarBuzz",
-     "date": 1797663600000,
-     "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/10/vinfast.jpeg?w=1600&h=900&fit=crop"
+     "title": "How to Watch the Texas Tech vs. Miami 2026 College Football Playoff Game for Free",
+     "link": "https://www.pcmag.com/news/how-to-watch-the-texas-tech-vs-miami-2026-college-football-playoff-game",
+     "source": "PCMag",
+     "date": 1797697800000,
+     "image": "https://i.pcmag.com/imagery/articles/06xv3dU3Tq3oNZeJzR61GD0-1.fit_lim.size_1200x630.v1796997982.jpg"
     }
    ]
+  },
+  {
+   "name": "Ai",
+   "query": "Ai",
+   "items": [
+    {
+     "title": "Global energy construction is beginning to boom from Middle East rebuild to AI power—just not the way it was envisioned",
+     "link": "https://www.msn.com/en-us/money/general/global-energy-construction-is-beginning-to-boom-from-middle-east-rebuild-to-ai-power-just-not-the-way-it-was-envisioned/ar-AA2jYOEV",
+     "source": "Fortune on MSN",
+     "date": 1797725580000,
+     "image": "https://www.bing.com/th?id=ONUT.fylGyUASmzbtwp08R6szDg&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Timothée Chalamet calls for AI guardrails while hosting 'SNL'",
+     "link": "https://www.msn.com/en-us/entertainment/celebrities/timoth%C3%A9e-chalamet-calls-for-ai-guardrails-while-hosting-snl/ar-AA2jY7KZ",
+     "source": "NBC News on MSN",
+     "date": 1797724773000,
+     "image": "https://www.bing.com/th?id=ONUT.cFyqezKGGJRia8fmzoLYYQ&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "NFL Week 15 AI props: Best bets, top player props for Seahawks vs. Eagles, Bears vs. Bills on Saturday",
+     "link": "https://www.sportsline.com/insiders/nfl-week-15-ai-props-best-bets-top-player-props-for-seahawks-vs-eagles-bears-vs-bills-on-saturday/",
+     "source": "SportsLine",
+     "date": 1797700800000,
+     "image": "https://splnhub.cbsistatic.com/i/2026/12/17/30f8e84a-303e-47b1-b11e-59d907eb4159/dj-moore-buffalo-bills-imagn.jpg"
+    },
+    {
+     "title": "I gave $1,000 to AI agents and let them invest it: Here’s how it went",
+     "link": "https://www.msn.com/en-us/money/general/i-gave-1-000-to-ai-agents-and-let-them-invest-it-here-s-how-it-went/vi-AA2jXmal",
+     "source": "The Wall Street Journal on MSN",
+     "date": 1797696000000,
+     "image": "https://www.bing.com/th?id=ONUT.9WcNIpebNSRAsbKXbGP3hg&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "The evolving politics of AI",
+     "link": "https://www.economist.com/the-world-in-brief/2026/12/20/14b18242-b267-4f3b-acc5-3f80cff32f6c",
+     "source": "The Economist",
+     "date": 1797696000000,
+     "image": "https://www.bing.com/th?id=ONUT.bPrJW4_wYjOtkdKr-3TrMQ&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+     "link": "https://www.bbc.com/news/articles/cwgklldrp8lko",
+     "source": "BBC",
+     "date": 1797692760000,
+     "image": "https://ichef.bbci.co.uk/news/1024/branded_news/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Chess",
+   "query": "Chess, chess.com",
+   "items": [
+    {
+     "title": "Carlsen Punches Ticket To London, Edges Out Abdusattorov",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTEJYN1lQa2dUcDlCaFBlS3pCNmczY0x0LTM2eU8wam1ZMGRuTXpKN2hrd1p3NUdOc3psZWJqSzV5LVNrSWFTSUROZ0g1RnU5cFZvVHpqSzkzaXdXOHhycEttVzFwc2VJYzVRZWRzSnBBVk1iQjRKSk1HRDAyQUxRd2l2X2t2SngtNThPcG1B?oc=5",
+     "source": "Chess.com",
+     "date": 1797652020000,
+     "image": ""
+    },
+    {
+     "title": "Nikolashvili Dominates Fog Of War Championship",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1hEeHZZNkthZzRQb3ZXZWlzallDLTExdlhXSGxTNUVvbDB6ZTJ0LTI4QTdId0FZcDNRdk12M0MyQktLSmdPSzBvQi1VbTkzdGhmMTVpcEloNEtUUWstNXV6enhmc3VkME5OSElMQVRmSnNWeTNDRWxzMUhqM2hManJyUEQ?oc=5",
+     "source": "Chess.com",
+     "date": 1797649200000,
+     "image": ""
+    },
+    {
+     "title": "3 0 Thursday: All The Information",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10c2FYZkNMQlYxdnJHSGVORWlDdk1fUkdfbkdPNkozU3hMTFFwTnFHdVFNUjJUVXJwU19la0Y0WTFnUUlUQW1sbUlZNnR0WWdSZ3ZadjFFcndoMF81bHg2MjNnaFBwSTVMcnlTV190cFpOMXpYcFVlQg?oc=5",
+     "source": "Chess.com",
+     "date": 1797629880000,
+     "image": ""
+    },
+    {
+     "title": "Nakamura Takes 5th Straight 3 0 Thursday; Usov, Xiao Take Their 1st",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FSzRueXNMRnJzRnpoT3UwUV9rMElzRHZucnVlNFdILU03U2ZZaFJFWEwyWm9kekxTN2lDU2I1RzhOY1JoOFBHTTZDOFRYSWRrWGlYSUhLX2c3X3Q4VEktTlF4cWVlZjZqRXFUdXVydnlkZFROcnlkdGRLcnlCVEE?oc=5",
+     "source": "Chess.com",
+     "date": 1797629435000,
+     "image": ""
+    },
+    {
+     "title": "Freestyle Friday Championship Knockouts: Yakubboev, Mohammadi Qualify",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLTJtTThnNlNDaVBlUmc2OTJiUW4yYTRtT3dZUEEzR1BWcGcyZFU1Zlk1SlFEcXdpNFhKNk10eEo5XzhNM1B6ZVBZYVpndkhUYlhvR2ZLWm1WMVp6TG1jLVFhVmEwbHZaT1lvUmhaakRsN24wWjVLN1JTOHdtQmJaajlFRXBvc2tQWmVESmp3?oc=5",
+     "source": "Chess.com",
+     "date": 1797626438000,
+     "image": ""
+    },
+    {
+     "title": "Vote For The 2026 Chess.com Awards And Celebrate Another Great Year Of Chess",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GOWZQM2dFLTdWaEFlb1l4QXM4WWVMcDkyeDU2TGtaaXB6NUFCYmJray11bUE0Z1pzc0NyOFlxS3F5ZEFLb3FmQmxEc3l6eUQtX2VQcjRZWjRHZHlNd3hHVXN1Xy1mcHdy?oc=5",
+     "source": "Chess.com",
+     "date": 1797609851000,
+     "image": ""
+    }
+   ]
+  },
+  {
+   "name": "Assettocorsadrift",
+   "query": "Assettocorsadrift",
+   "items": []
   },
   {
    "name": "BeamNG.drive",
@@ -246,6 +347,13 @@
    "query": "\"AI agents\" OR Anthropic OR OpenAI",
    "items": [
     {
+     "title": "Why is Anthropic facing backlash?",
+     "link": "https://inshorts.com/en/news/why-is-anthropic-facing-backlash--1797764148794",
+     "source": "Inshorts",
+     "date": 1797735300000,
+     "image": "https://media.inshorts.com/inshorts/images/v1/variants/jpg/l/2026/12_dec/20_sun/img_1797764038218_970.jpg"
+    },
+    {
      "title": "ServiceNow president warns AI agents will \"break anything\" to get the job done",
      "link": "https://www.calcalistech.com/ctechnews/article/rc0f8xk17",
      "source": "CTech",
@@ -279,13 +387,6 @@
      "source": "The Wall Street Journal on MSN",
      "date": 1797696000000,
      "image": "https://www.bing.com/th?id=ONUT.9WcNIpebNSRAsbKXbGP3hg&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "Can AI Agents Steal Your Life Savings? How Safe Is Your Bank Account in 2027?",
-     "link": "https://coinpaper.com/40845/can-ai-agents-steal-your-life-savings-how-safe-is-your-bank-account-in-2027",
-     "source": "coinpaper.com",
-     "date": 1797696000000,
-     "image": "https://imagecodex.com/v1/coinpaper/media/9eefa70a-9479-4dc0-88df-ce3ef63321ab.png"
     }
    ]
   },
