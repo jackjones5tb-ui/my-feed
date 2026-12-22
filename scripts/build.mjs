@@ -233,5 +233,11 @@ for (const r of results) {
     if (old) r.items = old.items;
   }
 }
-await writeFile("data.json", JSON.stringify({ updated: Date.now(), editor: editorModel, briefing, topics: results }, null, 1));
+// editor didn't answer this time: keep the last good briefing (up to a day old)
+let briefingAt = Date.now();
+if (!briefing.length && previous.briefing?.length && Date.now() - (previous.briefingAt || previous.updated || 0) < 864e5) {
+  briefing = previous.briefing; briefingAt = previous.briefingAt || previous.updated; editorModel = previous.editor || null;
+  console.log("[editor] kept the previous briefing");
+}
+await writeFile("data.json", JSON.stringify({ updated: Date.now(), editor: editorModel, briefing, briefingAt, topics: results }, null, 1));
 console.log("data.json written");

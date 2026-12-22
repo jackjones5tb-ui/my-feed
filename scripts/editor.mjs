@@ -26,12 +26,30 @@ async function freeModels() {
   } catch { return []; }
 }
 
+// finds the JSON object in the reply; if the model was cut off mid-way,
+// closes the open brackets so the finished part can still be used
 function extractJson(text) {
-  const t = text.replace(/```(?:json)?/g, "");
-  const a = t.indexOf("{"), b = t.lastIndexOf("}");
-  if (a < 0 || b <= a) throw new Error("no JSON in reply");
-  return JSON.parse(t.slice(a, b + 1));
+  const t = String(text || "").replace(/```(?:json)?/g, "");
+  const a = t.indexOf("{");
+  if (a < 0) throw new Error("no JSON in reply");
+  const body = t.slice(a);
+  try { return JSON.parse(body.slice(0, body.lastIndexOf("}") + 1)); } catch {}
+  for (let end = body.length; end > 0; end = body.lastIndexOf("}", end - 1)) {
+    const piece = body.slice(0, end + 1);
+    const stack = []; let inStr = false, esc = false;
+    for (const c of piece) {
+      if (inStr) { if (esc) esc = false; else if (c === "\\") esc = true; else if (c === '"') inStr = false; continue; }
+      if (c === '"') inStr = true; else if (c === "{" || c === "[") stack.push(c); else if (c === "}" || c === "]") stack.pop();
+    }
+    if (inStr) continue;
+    const closed = piece.replace(/,\s*$/, "") + stack.reverse().map(c => c === "{" ? "}" : "]").join("");
+    try { return JSON.parse(closed); } catch {}
+    if (end <= 0) break;
+  }
+  throw new Error("broken JSON in reply");
 }
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function ask(model, prompt) {
   const ctl = new AbortController();
@@ -46,11 +64,24 @@ async function ask(model, prompt) {
         "HTTP-Referer": "https://jackjones5tb-ui.github.io/my-feed/",
         "X-Title": "My Feed"
       },
-      body: JSON.stringify({ model, temperature: 0.2, max_tokens: 8000, reasoning: { effort: "low", exclude: true }, messages: [{ role: "user", content: prompt }] })
+      body: JSON.stringify({
+        model, temperature: 0.2, max_tokens: 16000,
+        reasoning: { effort: "low", exclude: true },
+        response_format: { type: "json_object" },
+        messages: [{ role: "user", content: prompt }]
+      })
     });
-    const j = await r.json();
-    if (!r.ok || j.error) throw new Error(j.error?.message || `HTTP ${r.status}`);
-    return j.choices?.[0]?.message?.content || "";
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || j.error) {
+      const raw = j.error?.metadata?.raw ? " — " + String(j.error.metadata.raw).slice(0, 160) : "";
+      const err = new Error(`${j.error?.message || "HTTP " + r.status}${raw}`);
+      err.retry = r.status === 429 || r.status >= 500 || /provider returned error|rate/i.test(j.error?.message || "");
+      throw err;
+    }
+    const msg = j.choices?.[0]?.message || {};
+    const text = msg.content || msg.reasoning || "";
+    if (!text) throw new Error(`empty reply (finish: ${j.choices?.[0]?.finish_reason || "?"})`);
+    return text;
   } finally { clearTimeout(timer); }
 }
 
@@ -87,16 +118,22 @@ Candidates:${lines.join("\n")}`;
   const models = [...PREFERRED, ...DEFAULTS, ...(await freeModels())].filter((m, i, a) => a.indexOf(m) === i).slice(0, 3);   // max 3 tries: saves the free daily limit
   if (!models.length) { console.log("[editor] no free models available"); return null; }
 
+  let calls = 0;
   for (const model of models) {
-    try {
-      console.log(`[editor] asking ${model}`);
-      const out = extractJson(await ask(model, prompt));
-      const result = applyEdits(topics, out, keep);
-      if (!result) throw new Error("answer didn't match the candidates");
-      console.log(`[editor] done with ${model}`);
-      return { ...result, model };
-    } catch (e) {
-      console.warn(`[editor] ${model} failed: ${e.message}`);
+    for (let attempt = 1; attempt <= 2 && calls < 5; attempt++) {   // at most 5 calls per update
+      calls++;
+      try {
+        console.log(`[editor] asking ${model}${attempt > 1 ? " (retry)" : ""}`);
+        const out = extractJson(await ask(model, prompt));
+        const result = applyEdits(topics, out, keep);
+        if (!result) throw new Error("answer didn't match the candidates");
+        console.log(`[editor] done with ${model}`);
+        return { ...result, model };
+      } catch (e) {
+        console.warn(`[editor] ${model} failed: ${e.message}`);
+        if (!e.retry) break;          // only busy-server errors are worth a second try
+        await sleep(20000);
+      }
     }
   }
   return null;
