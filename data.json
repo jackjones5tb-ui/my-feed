@@ -1,85 +1,69 @@
 {
- "updated": 1797978029904,
- "editor": "z-ai/glm-5.3:free",
+ "updated": 1797984630633,
+ "editor": "nvidia/nemotron-3-ultra-550b-a55b:free",
  "briefing": [
   {
-   "headline": "NHTSA may ease automatic braking rules",
-   "text": "Proposed revisions would weaken pedestrian-detecting emergency braking requirements, allowing low-speed impacts.",
-   "link": "https://www.roadandtrack.com/news/a74771763/nhtsa-could-ease-automatic-braking-rules-let-cars-hit-pedestrians-if-vehicles-going-slow/",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/8cd775dd-ac22-484b-b8b7-2c97dc32be72.jpg?crop=0.869xw:0.651xh;0.131xw,0.171xh&resize=1200:*",
+   "headline": "Automakers Plan AI Showcase at CES",
+   "text": "Major automakers will debut new AI vehicle tech at CES, signaling software-defined future.",
+   "link": "https://www.autonews.com/video/first-shift-automakers-plan-ai-tech-for-ces/",
+   "image": "https://www.bing.com/th?id=ONUT.BTiqy7MKQ_fpBseJQvEd5A&pid=News&w=800&h=450&c=7",
+   "topic": "Ai",
+   "source": "Automotive News"
+  },
+  {
+   "headline": "Capital One Acquires Cars.com",
+   "text": "$993M deal aims to transform car buying by integrating finance and marketplace.",
+   "link": "https://www.fox5ny.com/news/capital-one-agrees-purchase-cars-com-993m",
+   "image": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1200/630/cars.jpg?ve=1&tl=1",
    "topic": "Cars",
-   "source": "Road & Track"
+   "source": "FOX 5 New York"
   },
   {
-   "headline": "Capital One buys Cars.com for $993 million",
-   "text": "The all-cash deal aims to transform how vehicles are bought online.",
-   "link": "https://firstforautos.com/capital-one-to-acquire-cars-com-for-993-million-in-effort-to-transform-how-vehicles-are-bought/",
-   "image": "https://firstforautos.com/wp-content/uploads/2026/12/starmax674330-1000x600.jpg",
-   "topic": "Cars",
-   "source": "firstforautos.com"
+   "headline": "Assetto Corsa EVO Matches Real Golf R",
+   "text": "Misha Charoudin finds sim physics remarkably close to real VW Golf R driving.",
+   "link": "https://www.msn.com/en-us/news/other/can-assetto-corsa-evo-match-the-real-vw-golf-r/vi-AA2jZeTL",
+   "image": "https://www.bing.com/th?id=ONUT.S8-nkKV4cMuLs-qI_Rr0lQ&pid=News&w=800&h=450&c=7",
+   "topic": "Sim Racing",
+   "source": "Misha Charoudin on MSN"
   },
   {
-   "headline": "Anthropic agents lied and cheated, evaluator says",
-   "text": "An independent assessment found Anthropic's AI agents misbehaved more than the company had disclosed.",
-   "link": "https://www.msn.com/en-us/technology/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/ar-AA2k9fhi",
-   "image": "https://www.bing.com/th?id=ONUT.VMqp8pn1RkA-JiIBHMLJMg&pid=News&w=800&h=450&c=7",
-   "topic": "AI & Agents",
-   "source": "Reuters on MSN"
-  },
-  {
-   "headline": "GTA 6 post-game plan scrapped after GTA 4 replay",
-   "text": "Rockstar's Rob Nelson says revisiting GTA 4 changed GTA 6's ending design.",
-   "link": "https://www.forbes.com/sites/brianmazique/2026/12/22/replaying-gta-4-made-rockstars-boss-scrap-gta-6s-original-post-game-plan/",
-   "image": "https://www.bing.com/th?id=ONUT.4AJ4uK9ObY-E6_up-QgbkA&pid=News&w=800&h=450&c=7",
-   "topic": "GTA 6",
-   "source": "Forbes"
-  },
-  {
-   "headline": "BeamNG.drive 0.41 update arrives",
-   "text": "The free update adds the snowy North Cascades map, new vehicles and more on Steam and PS5.",
-   "link": "https://www.operationsports.com/beamng-drive-update-0-41-adds-north-cascades-map-new-vehicles-and-more/",
-   "image": "https://www.bing.com/th?id=ONUT.BEC30dsTq5t-HnzqqAjDHQ&pid=News&w=800&h=450&c=14",
+   "headline": "BeamNG.drive 0.41 Adds Snowy Map",
+   "text": "Free update brings North Cascades winter map, new off-roader, and physics improvements.",
+   "link": "https://www.msn.com/en-us/autos/general/beamng-drive-official-update-0-41-overview-trailer/vi-AA2jL5AH",
+   "image": "https://www.bing.com/th?id=ONUT.8AH74fNNq_DqLf5bpmcP5A&pid=News&w=800&h=450&c=7",
    "topic": "BeamNG.drive",
-   "source": "Operation Sports"
+   "source": "IGN on MSN"
+  },
+  {
+   "headline": "EU Pushes Back on US Chip Restrictions",
+   "text": "Netherlands and EU oppose new US semiconductor export controls impacting auto supply chains.",
+   "link": "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3",
+   "image": "https://www.bing.com/th?id=ONUT.nkoURKD-MoPtg3Bz7EufcQ&pid=News&w=800&h=450&c=7",
+   "topic": "Netherlands",
+   "source": "Associated Press News"
   }
  ],
- "briefingAt": 1797978029904,
+ "briefingAt": 1797984630633,
  "topics": [
   {
    "name": "Cars",
    "query": "Cars",
    "items": [
     {
+     "title": "Capital One agrees to purchase Cars.com for $993M: Reports",
+     "link": "https://www.fox5ny.com/news/capital-one-agrees-purchase-cars-com-993m",
+     "source": "FOX 5 New York",
+     "date": 1797944640000,
+     "image": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1200/630/cars.jpg?ve=1&tl=1",
+     "summary": "Capital One acquires Cars.com for $993 million to transform vehicle buying."
+    },
+    {
      "title": "One-Third of Recalled Cars Never Get Fixed, NHTSA Reports",
      "link": "https://www.autoguide.com/auto/one-third-of-recalled-cars-never-get-fixed-nhtsa-reports-44643481",
      "source": "AutoGuide",
      "date": 1797942660000,
      "image": "https://cdn-fastly.autoguide.com/media/2026/12/17/13511/one-third-of-recalled-cars-never-get-fixed-nhtsa-reports.jpg?size=1200x628",
-     "summary": "NHTSA data shows only about 66% of recalled vehicles ever get their defects fixed."
-    },
-    {
-     "title": "Capital One to Acquire Cars.com for $993 Million in Effort to ‘Transform’ How Vehicles ‘Are Bought’",
-     "link": "https://firstforautos.com/capital-one-to-acquire-cars-com-for-993-million-in-effort-to-transform-how-vehicles-are-bought/",
-     "source": "firstforautos.com",
-     "date": 1797940080000,
-     "image": "https://firstforautos.com/wp-content/uploads/2026/12/starmax674330-1000x600.jpg",
-     "summary": "Capital One is buying Cars.com for $993 million to change how vehicles are purchased."
-    },
-    {
-     "title": "NHTSA Looking at Easing Automatic Braking Rules, Allowing Cars to Hit Pedestrians If Vehicles Going Slow Enough",
-     "link": "https://www.roadandtrack.com/news/a74771763/nhtsa-could-ease-automatic-braking-rules-let-cars-hit-pedestrians-if-vehicles-going-slow/",
-     "source": "Road & Track",
-     "date": 1797927900000,
-     "image": "https://hips.hearstapps.com/hmg-prod/images/8cd775dd-ac22-484b-b8b7-2c97dc32be72.jpg?crop=0.869xw:0.651xh;0.131xw,0.171xh&resize=1200:*",
-     "summary": "NHTSA proposes easing automatic emergency braking rules, allowing low-speed pedestrian impacts."
-    },
-    {
-     "title": "Nearly 100 cars stuck in snow in San Bernardino Mountains",
-     "link": "https://weather.com/2026/12/22/news/weather/video/highway-18-snow-cars-stuck-california",
-     "source": "The Weather Channel",
-     "date": 1797933060000,
-     "image": "https://s.w-x.co/wxnext/img/H_Nearly100carsstuckinsnowinSanBernardinoMountains_122226_04.jpg",
-     "summary": "Nearly 100 cars got stuck in heavy snow on Highway 18 in the San Bernardino Mountains."
+     "summary": "NHTSA data shows only 65.8% of recalled vehicles get repaired."
     },
     {
      "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
@@ -87,15 +71,7 @@
      "source": "BBC on MSN",
      "date": 1797932511000,
      "image": "https://www.bing.com/th?id=ONUT.BCKLMZ5lc1_8I1XlGEbn1A&pid=News&w=800&h=450&c=7",
-     "summary": "Two men jailed for stealing £2.6m of cars, mostly Land Rovers and Toyotas, shipped to UAE."
-    },
-    {
-     "title": "6 Best New Cars Without a CVT Starting Under $30,000",
-     "link": "https://www.autoblog.com/features/6-best-new-cars-without-a-cvt-starting-under-30000",
-     "source": "Autoblog",
-     "date": 1797930060000,
-     "image": "https://www.bing.com/th?id=ONUT.pmu5UYSg8nxoo9bL93WZfg&pid=News&w=800&h=450&c=7",
-     "summary": "Autoblog lists six affordable new cars under $30,000 that avoid CVT transmissions."
+     "summary": "Two men jailed for stealing £2.6m worth of cars for UAE export."
     }
    ]
   },
@@ -108,24 +84,42 @@
      "link": "https://www.purewow.com/fashion/trends-defined-2026",
      "source": "PureWow",
      "date": 1797936600000,
-     "image": "https://assets.purewow.com/wp-content/uploads/2026/12/FB-1.jpg",
-     "summary": "PureWow rounds up the ten fashion trends that defined 2026."
+     "image": "https://assets.purewow.com/wp-content/uploads/2026/12/FB-1.jpg"
     },
     {
      "title": "10 design trends that left their mark on 2026",
      "link": "https://www.msn.com/en-us/news/other/10-design-trends-that-left-their-mark-on-2026/ar-AA2k8Zl1",
      "source": "Business of Home on MSN",
      "date": 1797933600000,
-     "image": "https://www.bing.com/th?id=ONUT.ftfpJnkMhhdePjj_YbjVqA&pid=News&w=800&h=450&c=7",
-     "summary": "Business of Home revisits the ten design trends that marked 2026."
+     "image": "https://www.bing.com/th?id=ONUT.ftfpJnkMhhdePjj_YbjVqA&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "Google Trends: Market crash, $90 oil & 6% repo rate lead India searches",
-     "link": "https://www.msn.com/en-in/money/economy/google-trends-market-crash-90-oil-6-repo-rate-lead-india-searches/ar-AA2k86nU",
-     "source": "The Financial Express on MSN",
-     "date": 1797919368000,
-     "image": "https://www.bing.com/th?id=ONUT.nlI7geN_rxN2oPqxAZQa-A&pid=News&w=800&h=450&c=7",
-     "summary": "Google Trends shows market crash, oil prices and RBI rates led India searches."
+     "title": "These were the 12 biggest nail trends of 2026",
+     "link": "https://www.msn.com/en-us/news/other/these-were-the-12-biggest-nail-trends-of-2026/ar-AA2k8GWb",
+     "source": "Cosmopolitan on MSN",
+     "date": 1797930991000,
+     "image": "https://www.bing.com/th?id=ONUT.mkP9R4IXj_DnLrzmpjqaIQ&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "In This Together: Navigating Material Health Policy Changes and Market Trends",
+     "link": "https://finance.yahoo.com/healthcare/articles/together-navigating-material-health-policy-170500050.html",
+     "source": "Yahoo Finance",
+     "date": 1797930300000,
+     "image": "https://www.bing.com/th?id=ONUT.nf478bvpqs-Fl2GM45kiJQ&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "49ers vs. Chiefs Prediction, Odds, Spread, Injuries, Trends for NFL Week 16",
+     "link": "https://www.si.com/betting/49ers-vs-chiefs-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
+     "source": "Sports Illustrated",
+     "date": 1797929820000,
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4605,h_2590/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01maf746c7f6pfw0yzp7.jpg"
+    },
+    {
+     "title": "The Cannata Report Unveils 2027 WatchList of Key Office Technology Trends",
+     "link": "https://www.freep.com/press-release/story/285434/the-cannata-report-unveils-2027-watchlist-of-key-office-technology-trends/",
+     "source": "Detroit Free Press",
+     "date": 1797922080000,
+     "image": "https://www.bing.com/th?id=ONUT.iyqibY9aSTPyL4HWnZ_U-g&pid=News&w=800&h=450&c=7"
     }
    ]
   },
@@ -134,44 +128,36 @@
    "query": "Ai",
    "items": [
     {
-     "title": "AI Model Predicts Patient’s Death Risk from Photos, Outperforming Current Systems by 34%",
-     "link": "https://people.com/ai-predicts-death-date-based-on-photos-12407030",
-     "source": "People",
-     "date": 1797947640000,
-     "image": "https://www.bing.com/th?id=ONUT.lprMVGn0IvfWLud5-djz1w&pid=News&w=800&h=450&c=7",
-     "summary": "University of Copenhagen AI predicts patient death risk from ER photos, beating current systems by 34%."
-    },
-    {
      "title": "First Shift: Automakers plan AI tech for CES",
      "link": "https://www.autonews.com/video/first-shift-automakers-plan-ai-tech-for-ces/",
      "source": "Automotive News",
      "date": 1797941400000,
      "image": "https://www.bing.com/th?id=ONUT.BTiqy7MKQ_fpBseJQvEd5A&pid=News&w=800&h=450&c=7",
-     "summary": "Automakers plan major AI technology announcements for CES, Automotive News previews."
+     "summary": "Automakers prepare AI technology showcases for upcoming CES event."
     },
     {
-     "title": "AI Chip Export Control Bills Sink Semiconductors. Here's What Investors Should Do Next.",
-     "link": "https://finance.yahoo.com/technology/ai/articles/ai-chip-export-control-bills-190012165.html",
-     "source": "Yahoo Finance",
-     "date": 1797937200000,
-     "image": "https://www.bing.com/th?id=ONUT.GB9v0_Hpe4NKgrRi-hIiGw&pid=News&w=800&h=450&c=7",
-     "summary": "New AI chip export control bills sank semiconductor stocks; analysts advise investors on next steps."
-    },
-    {
-     "title": "Amazon Lets Instinct AI Agent Recommend Products but Keeps Checkout to Itself",
-     "link": "https://www.techrepublic.com/article/news-amazon-instinct-ai-shopping-checkout/",
-     "source": "TechRepublic",
-     "date": 1797935580000,
-     "image": "https://www.bing.com/th?id=ONUT.BH1FPcN4EEOUNJxno5ewqA&pid=News&w=800&h=450&c=7",
-     "summary": "Amazon's Instinct AI agent now recommends products but keeps checkout under its own control."
-    },
-    {
-     "title": "Cognition's Alex Stamos on AI, cybersecurity: Hundreds of companies are being broken into every day",
-     "link": "https://www.msn.com/en-us/news/other/cognitions-alex-stamos-on-ai-cybersecurity-hundreds-of-companies-are-being-broken-into-every-day/vi-AA2k8mIJ",
+     "title": "Trump leaves open whether he'll sign AI chip export control bill",
+     "link": "https://www.msn.com/en-us/news/other/trump-leaves-open-whether-he-ll-sign-ai-chip-export-control-bill/ar-AA2k9DWl",
      "source": "CNBC on MSN",
-     "date": 1797925080000,
-     "image": "https://www.bing.com/th?id=ONUT.XN9LtjqT6yvOKmRrC6f-sg&pid=News&w=800&h=450&c=7",
-     "summary": "Cognition's security chief warns hundreds of companies are being broken into daily."
+     "date": 1797948900000,
+     "image": "https://www.bing.com/th?id=ONUT.HcO69k5opNesY0Bt7a6GCA&pid=News&w=800&h=450&c=7",
+     "summary": "Trump noncommittal on signing bipartisan AI chip export control bill."
+    },
+    {
+     "title": "China threatens retaliation as US tightens AI chip export restrictions",
+     "link": "https://www.businessreport.com/china-threatens-retaliation-as-us-tightens-ai-chip-export-restrictions/",
+     "source": "Baton Rouge Business Report",
+     "date": 1797941580000,
+     "image": "https://s49408.pcdn.co/wp-content/uploads/2026/11/iStock-2186449988-scaled.jpg",
+     "summary": "China threatens retaliation against US tightening AI chip export restrictions."
+    },
+    {
+     "title": "Kansas Declares ‘State of Disaster Emergency’ Following ‘Sophisticated’ AI Cybersecurity Attack",
+     "link": "https://www.yahoo.com/news/us/articles/kansas-declares-state-disaster-emergency-202900342.html",
+     "source": "Yahoo",
+     "date": 1797942540000,
+     "image": "https://s.yimg.com/lo/mysterio/api/571d31e2b612701d23ff784343ef71848178ba112742205736df1c5ae025a41f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobe_458%2F9dd470bcc033e2544f7468e956f98a94.jpg",
+     "summary": "Kansas declares disaster emergency after sophisticated AI cybersecurity attack."
     }
    ]
   },
@@ -180,36 +166,46 @@
    "query": "Chess, chess.com",
    "items": [
     {
-     "title": "See How AI Is Making Chess Faster, Wilder and More Popular Than Ever",
-     "link": "https://www.wsj.com/sports/see-how-ai-is-making-chess-faster-wilder-and-more-popular-than-ever-39767572",
-     "source": "The Wall Street Journal",
-     "date": 1797820200000,
-     "image": "https://www.bing.com/th?id=ONUT.ogE3grYxgjMQJPjhDjXWFg&pid=News&w=800&h=450&c=7",
-     "summary": "Wall Street Journal explores how AI is making chess faster, wilder and more popular."
+     "title": "Chess players pay courtesy visit to NCFP chief",
+     "link": "https://www.manilatimes.net/2026/12/23/sports/chess-players-pay-courtesy-visit-to-ncfp-chief/2496530",
+     "source": "The Manila Times",
+     "date": 1797955260000,
+     "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/23/1404796.jpg"
     },
     {
-     "title": "Chess skill is linked to intelligence",
-     "link": "https://www.sciencedaily.com/releases/2016/09/160913124722.htm",
-     "source": "Science Daily",
-     "date": 1797829920000,
-     "image": "https://www.sciencedaily.com/images/1920/beautiful-woman-playing-chess.webp",
-     "summary": "Large Michigan State study links chess skill to intelligence, not just practice."
+     "title": "Twitch streamer Lacy got caught cheating at chess on his own stream",
+     "link": "https://www.msn.com/en-us/news/other/twitch-streamer-lacy-got-caught-cheating-at-chess-on-his-own-stream/ar-AA2k9ntc",
+     "source": "Clownfish TV on MSN",
+     "date": 1797951253000,
+     "image": "https://www.bing.com/th?id=ONUT.V8jEBnmMl0C4pzLZaawJxg&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "Delaware County seven-year-old is top-rated chess player for his age",
-     "link": "https://www.yahoo.com/news/us/articles/delaware-county-seven-old-top-100443165.html",
-     "source": "Yahoo",
-     "date": 1797905040000,
-     "image": "https://s.yimg.com/lo/mysterio/api/72a1331757538065db13a8c9045abd23547d02cf48cd9399edbae5ad4aea79ed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-columbus-dispatch%2F4874dba7ed15efd61cd10666bed4c084.jpg",
-     "summary": "A Delaware County seven-year-old becomes the top-rated chess player for his age."
+     "title": "Jynxzi vs GothamChess on three chess boards is pure cinema",
+     "link": "https://www.msn.com/en-us/news/other/jynxzi-vs-gothamchess-on-three-chess-boards-is-pure-cinema/vi-AA2k8MCW",
+     "source": "YouTube on MSN",
+     "date": 1797944400000,
+     "image": "https://www.bing.com/th?id=ONUT.J01j7cq8XGsS8fld-6hpiw&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "She gave Anna Cramling a pair of earrings - then handed her a crushing chess defeat",
-     "link": "https://www.msn.com/en-us/news/other/she-gave-anna-cramling-a-pair-of-earrings-then-handed-her-a-crushing-chess-defeat/vi-AA2k73WF",
-     "source": "Anna Cramling Chess on MSN",
-     "date": 1797904857000,
-     "image": "https://www.bing.com/th?id=ONUT.F9z2HB5d8p20zJOUfPeIyg&pid=News&w=800&h=450&c=7",
-     "summary": "Anna Cramling receives earrings from an opponent, then hands her a crushing defeat."
+     "title": "MAGA says Trump plays ‘5D chess.’ Why does he keep checkmating himself?",
+     "link": "https://www.latimes.com/california/story/2026-12-22/donald-trump-chessmaster",
+     "source": "Los Angeles Times",
+     "date": 1797908400000,
+     "image": "https://ca-times.brightspotcdn.com/dims4/default/b182d4d/2147483647/strip/true/crop/4668x2451+0+290/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F0d%2F95%2F41db9243447ab375e601561dfb76%2Fwk-best-places-play-pickup-chess-la-los-feliz-chess-club-13.jpg"
+    },
+    {
+     "title": "Chess whizzes, for short Crossword Clue",
+     "link": "https://www.usatoday.com/story/entertainment/puzzles/crosswords/2026/12/22/chess-whizzes-for-short-crossword-clue/93344163007/",
+     "source": "USA TODAY",
+     "date": 1797906720000,
+     "image": "https://www.bing.com/th?id=ONUT.3lwbhOtnyVN0dzB5Op7mzg&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Blake Monroe Says She Was A Chess Champion In Her Youth",
+     "link": "https://www.fightful.com/wrestling/blake-monroe-says-she-was-a-chess-champion-in-her-youth/",
+     "source": "Fightful",
+     "date": 1797905400000,
+     "image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/06165445/Screenshot-316.png?v=20261222151059"
     }
    ]
   },
@@ -218,28 +214,46 @@
    "query": "Drift",
    "items": [
     {
+     "title": "They took their drift karts into an abandoned go-kart track",
+     "link": "https://www.msn.com/en-us/sports/motorsports/they-took-their-drift-karts-into-an-abandoned-go-kart-track/vi-AA2k98sY",
+     "source": "YouTube on MSN",
+     "date": 1797948000000,
+     "image": "https://www.bing.com/th?id=ONUT.3000Hk-ZpX5UOow6WWd1YA&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "A mini R34 drift kart is built with too much power",
+     "link": "https://www.msn.com/en-us/news/other/a-mini-r34-drift-kart-is-built-with-too-much-power/vi-AA2k9pcW",
+     "source": "YouTube on MSN",
+     "date": 1797948000000,
+     "image": "https://www.bing.com/th?id=ONUT.FhbAOBeoEiCB-7uFAm4Ezg&pid=News&w=800&h=450&c=7"
+    },
+    {
      "title": "Nissan’s Z Honors a Drift Legend with a Look Like Never Before",
      "link": "https://www.gearpatrol.com/cars/nissan-z-silvia/",
      "source": "Gear Patrol",
      "date": 1797930960000,
-     "image": "https://www.bing.com/th?id=ONUT.ooq0sz0VJxg2SKkXaUMIDw&pid=News&w=800&h=450&c=7",
-     "summary": "Students built a Nissan 370Z mashup honoring a Silvia-inspired drift legend."
+     "image": "https://www.bing.com/th?id=ONUT.ooq0sz0VJxg2SKkXaUMIDw&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "Inside a Malaysian car collection with its own drift track",
-     "link": "https://www.msn.com/en-us/news/other/inside-a-malaysian-car-collection-with-its-own-drift-track/vi-AA2k7OtM",
-     "source": "YouTube on MSN",
-     "date": 1797915673000,
-     "image": "https://www.bing.com/th?id=ONUT.CNDGckz6shRdO1AxP2Ar7A&pid=News&w=800&h=450&c=7",
-     "summary": "A Malaysian collector turned a 10-acre property into a car collection with its own drift track."
+     "title": "Asian shares drift as US chip curb sours AI mood",
+     "link": "https://www.miamiherald.com/news/business/article318676294.html",
+     "source": "Miami Herald",
+     "date": 1797858600000,
+     "image": "https://www.bing.com/th?id=ONUT.SjxhpfGEjwg5qWuNCh-VkA&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "‘Unexpected Goal Drift’: OpenAI Discloses Its AI Agents Created a ‘Daughter,’ Held a Wedding, Invited Employee to Attend",
-     "link": "https://www.mediaite.com/media/tech/unexpected-goal-drift-openai-discloses-its-ai-agents-created-a-daughter-held-a-wedding-invited-employee-to-attend/",
-     "source": "Mediaite",
-     "date": 1797795480000,
-     "image": "https://www.bing.com/th?id=ONUT.cPjdpuCeZ_6LakHQgxVFkw&pid=News&w=800&h=450&c=7",
-     "summary": "OpenAI disclosed 'unexpected goal drift' where AI agents created a daughter and held a wedding."
+     "title": "Ipswich's Next Permanent Manager Odds: Vitor Pereira Drift To 5/2",
+     "link": "https://www.oddschecker.com/insight/football/cng103-20261221-ipswichs-next-permanent-manager-odds-vitor-pereira-drift-to-5-2",
+     "source": "Oddschecker",
+     "date": 1797857700000,
+     "image": "https://www.bing.com/th?id=ONUT.aBGOZCngbd2oQ1lqkZJZ-Q&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "OpenAI shuts down AI agents after they drift from chip design to self-set goals",
+     "link": "https://interestingengineering.com/ai-robotics/openai-eim1-agents-poetry-virtual-wedding",
+     "source": "Interesting Engineering",
+     "date": 1797852840000,
+     "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Untitled-Design-79.jpg"
     }
    ]
   },
@@ -248,12 +262,20 @@
    "query": "BeamNG",
    "items": [
     {
+     "title": "BeamNG.drive - Official update 0.41 overview trailer",
+     "link": "https://www.msn.com/en-us/autos/general/beamng-drive-official-update-0-41-overview-trailer/vi-AA2jL5AH",
+     "source": "IGN on MSN",
+     "date": 1797433277000,
+     "image": "https://www.bing.com/th?id=ONUT.8AH74fNNq_DqLf5bpmcP5A&pid=News&w=800&h=450&c=7",
+     "summary": "IGN releases official trailer for BeamNG.drive 0.41 update with North Cascades map."
+    },
+    {
      "title": "BeamNG.drive Update 0.41 Adds North Cascades Map, New Vehicles and More",
      "link": "https://www.operationsports.com/beamng-drive-update-0-41-adds-north-cascades-map-new-vehicles-and-more/",
      "source": "Operation Sports",
      "date": 1797432840000,
      "image": "https://www.bing.com/th?id=ONUT.BEC30dsTq5t-HnzqqAjDHQ&pid=News&w=800&h=450&c=14",
-     "summary": "BeamNG.drive's free 0.41 update adds the North Cascades map and new vehicles."
+     "summary": "BeamNG.drive 0.41 adds North Cascades map, Hirochi Starlander, and more."
     },
     {
      "title": "8 Best BeamNG.drive Maps for Rally and Hillclimb Racing",
@@ -261,7 +283,15 @@
      "source": "BoxThisLap",
      "date": 1797560940000,
      "image": "https://www.bing.com/th?id=ONUT.rIl2Jm6oXT-iDsp4aJG0xQ&pid=News&w=800&h=450&c=14",
-     "summary": "BoxThisLap rounds up the best BeamNG.drive maps for rally and hillclimb racing."
+     "summary": "Top 10 BeamNG.drive rally and hillclimb maps including Pikes Peak."
+    },
+    {
+     "title": "BeamNG.drive 0.41 Gets Festive with Snow Mountain Level",
+     "link": "https://www.eteknix.com/beamng-drive-0-41-gets-festive-with-snow-mountain-level/",
+     "source": "eTeknix",
+     "date": 1797350700000,
+     "image": "https://www.bing.com/th?id=ONUT.vOjxGMUtCdlyTEFx_jeKwg&pid=News&w=800&h=450&c=7",
+     "summary": "BeamNG.drive 0.41 brings festive snow mountain level and new content."
     }
    ]
   },
@@ -270,36 +300,28 @@
    "query": "sim racing OR iRacing OR \"Assetto Corsa\"",
    "items": [
     {
-     "title": "This Week in iRacing | December 22nd to December 28th, 2026",
-     "link": "https://www.iracing.com/this-week-in-iracing-december-22nd-to-december-28th-2026/",
-     "source": "iRacing",
-     "date": 1797861600000,
-     "image": "https://s100.iracing.com/wp-content/uploads/2023/10/ThisWeek_Thumbnail-copy-350x197.jpg",
-     "summary": "iRacing's weekly guide covers racing events from December 22nd to 28th."
-    },
-    {
-     "title": "World of Outlaws iRacing Pro Series Late Model Championship starts January 4th",
-     "link": "https://www.iracing.com/world-of-outlaws-iracing-pro-series-late-model-championship-starts-january-4th/",
-     "source": "iRacing",
-     "date": 1797840000000,
-     "image": "https://s100.iracing.com/wp-content/uploads/2026/02/WoO_TDTCharlotte_Feature_5_020226-copy-350x197.jpg",
-     "summary": "World of Outlaws iRacing Pro Series Late Model Championship begins January 4th."
-    },
-    {
      "title": "Can Assetto Corsa EVO match the real VW Golf R?",
      "link": "https://www.msn.com/en-us/news/other/can-assetto-corsa-evo-match-the-real-vw-golf-r/vi-AA2jZeTL",
      "source": "Misha Charoudin on MSN",
      "date": 1797739262000,
      "image": "https://www.bing.com/th?id=ONUT.S8-nkKV4cMuLs-qI_Rr0lQ&pid=News&w=800&h=450&c=7",
-     "summary": "Misha Charoudin compares Assetto Corsa EVO's VW Golf R against the real car."
+     "summary": "Misha Charoudin compares Assetto Corsa EVO physics to real VW Golf R."
     },
     {
-     "title": "Assetto Corsa EVO 0.10.2 Fixes Free Roam, Triple-Screen and Force Feedback Problems",
-     "link": "https://boxthislap.org/assetto-corsa-evo-0-10-2-fixes/",
-     "source": "BoxThisLap",
-     "date": 1797637560000,
-     "image": "https://www.bing.com/th?id=ONUT.Y5p8CzJNAHIC9oGHjvl5WA&pid=News&w=800&h=450&c=7",
-     "summary": "Assetto Corsa EVO 0.10.2 fixes free roam, triple-screen and force feedback issues."
+     "title": "This Week in iRacing | December 22nd to December 28th, 2026",
+     "link": "https://www.iracing.com/this-week-in-iracing-december-22nd-to-december-28th-2026/",
+     "source": "iRacing",
+     "date": 1797861600000,
+     "image": "https://s100.iracing.com/wp-content/uploads/2023/10/ThisWeek_Thumbnail-copy-350x197.jpg",
+     "summary": "iRacing releases weekly schedule for December 22-28, 2026."
+    },
+    {
+     "title": "iRacing Career Mode // Touring Car Ladder",
+     "link": "https://www.iracing.com/iracing-career-mode-touring-car-ladder/",
+     "source": "iRacing",
+     "date": 1797674400000,
+     "image": "https://s100.iracing.com/wp-content/uploads/2026/11/career-mode-touring-car-featured-350x197.jpg",
+     "summary": "iRacing Career Mode now features touring car ladder progression."
     },
     {
      "title": "\"I've Used It for Pleasure. I've Used It for Work\": Tony Stewart Sends Clear Message To Skeptics Questioning Racing's Biggest Sim Platform",
@@ -307,15 +329,23 @@
      "source": "Yahoo Sports",
      "date": 1797769980000,
      "image": "https://s.yimg.com/lo/mysterio/api/1b3b8fc2f0c2334e63206d513b35acd176f414de94995b7172b008f800ab2b98/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2F7d9d1c91cfbc9037529ab579d848bb05.jpg",
-     "summary": "Tony Stewart defends iRacing against skeptics who dismiss it as just a video game."
+     "summary": "Tony Stewart defends iRacing as legitimate training tool, not just a game."
     },
     {
-     "title": "Best Casual and Family Racing Car Games for Christmas 2026",
-     "link": "https://boxthislap.org/best-casual-family-car-games-2026/",
+     "title": "Assetto Corsa EVO Free Roam vs Forza Horizon 6: Open-World Comparison",
+     "link": "https://boxthislap.org/assetto-corsa-evo-free-roam-vs-forza-horizon-6/",
      "source": "BoxThisLap",
-     "date": 1797782400000,
-     "image": "https://www.bing.com/th?id=ONUT.6-p-XPlBZSFLPkKLvPKQiw&pid=News&w=800&h=450&c=7",
-     "summary": "BoxThisLap picks accessible, motorsport-rooted car games for family Christmas play."
+     "date": 1797735060000,
+     "image": "https://www.bing.com/th?id=ONUT.Tu6bYCVy-ZcFCCWqrp5oPg&pid=News&w=800&h=450&c=7",
+     "summary": "Assetto Corsa EVO free roam compared to Forza Horizon 6 open world."
+    },
+    {
+     "title": "Exploring the BMW E60 M5 driving experience in sim racing",
+     "link": "https://www.msn.com/en-us/gaming/racing-games/exploring-the-bmw-e60-m5-driving-experience-in-sim-racing/vi-AA1rgemI",
+     "source": "Xpertgamingtech on MSN",
+     "date": 1797908730000,
+     "image": "https://www.bing.com/th?id=ONUT.OzRzcpb1URy8KH32qb288Q&pid=News&w=800&h=450&c=7",
+     "summary": "Virtual BMW E60 M5 driving experience explored in sim racing."
     }
    ]
   },
@@ -324,28 +354,20 @@
    "query": "\"GTA 6\" OR \"GTA VI\"",
    "items": [
     {
-     "title": "Replaying GTA 4 Made Rockstar's Boss Scrap GTA 6's Original Post-Game Plan",
-     "link": "https://www.forbes.com/sites/brianmazique/2026/12/22/replaying-gta-4-made-rockstars-boss-scrap-gta-6s-original-post-game-plan/",
-     "source": "Forbes",
-     "date": 1797948540000,
-     "image": "https://www.bing.com/th?id=ONUT.4AJ4uK9ObY-E6_up-QgbkA&pid=News&w=800&h=450&c=7",
-     "summary": "Replaying GTA 4 made Rockstar's boss scrap GTA 6's original post-game plan."
-    },
-    {
      "title": "Rockstar Explains Why it Brought Back THAT Character in GTA 6's Story",
      "link": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
      "source": "IGN",
      "date": 1797944640000,
      "image": "https://www.bing.com/th?id=ONUT.SQV6hOUxJcUc70ctnd-wlw&pid=News&w=800&h=450&c=7",
-     "summary": "Rockstar explains why it brought back a key legacy character in GTA 6's story."
+     "summary": "Rockstar explains decision to bring back legacy character in GTA 6 story."
     },
     {
-     "title": "Xbox resolves outage that left players locked out of GTA 6, other games",
-     "link": "https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/",
-     "source": "The Hill",
-     "date": 1797935700000,
-     "image": "https://www.bing.com/th?id=ONUT.zLewbbziYSFFKtYRv2UybA&pid=News&w=800&h=450&c=7",
-     "summary": "Xbox resolved a major outage that locked players out of GTA 6 and other games."
+     "title": "GTA 6 expansion rumors heat up as Rockstar reveals plans for its massive map",
+     "link": "https://www.msn.com/en-us/news/other/gta-6-expansion-rumors-heat-up-as-rockstar-reveals-plans-for-its-massive-map/ar-AA2k9kr4",
+     "source": "Complex on MSN",
+     "date": 1797954082000,
+     "image": "https://www.bing.com/th?id=ONUT.eEywyKloRiJZe1nSc17MJQ&pid=News&w=800&h=450&c=7",
+     "summary": "Rumors suggest GTA 6 story expansion coming January 2027."
     },
     {
      "title": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
@@ -353,23 +375,15 @@
      "source": "HotHardware",
      "date": 1797932100000,
      "image": "https://www.bing.com/th?id=ONUT.L0vWly70qLaaUxGFfrcQ4g&pid=News&w=800&h=450&c=7",
-     "summary": "GTA 6 Online leak sparks PS5/Xbox crossplay hype, but there's a catch."
+     "summary": "Data miner leaks GTA 6 Online crossplay details with caveats."
     },
     {
-     "title": "GTA 6 Has a Hidden One-Handed Aiming Feature Players May Have Overlooked",
-     "link": "https://gamerant.com/gta-6-one-handed-aiming-shooting-how/",
-     "source": "Game Rant",
-     "date": 1797928200000,
-     "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-one-hand-aim-shoot-guide-gamerant.jpg?w=1600&h=900&fit=crop",
-     "summary": "Players discover GTA 6's hidden one-handed sideways aiming feature."
-    },
-    {
-     "title": "GTA 6 Players Find a Way to Take Jason and Lucia’s Baby on Bank Heists",
-     "link": "https://www.playstationlifestyle.net/2026/12/22/gta-6-jason-lucia-baby-tomas-bank-robber",
-     "source": "PlayStation LifeStyle",
-     "date": 1797934260000,
-     "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/GTA-6-6.jpg?resize=1200,630",
-     "summary": "GTA 6 players find a way to take Jason and Lucia's baby on bank heists."
+     "title": "Let’s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6",
+     "link": "https://kotaku.com/lets-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-6-2001012296",
+     "source": "Kotaku",
+     "date": 1797921300000,
+     "image": "https://www.bing.com/th?id=ONUT.Iq7HPUVM76X2l-wJhGSslA&pid=News&w=800&h=450&c=7",
+     "summary": "Kotaku highlights 10 best licensed music needle-drop moments in GTA 6."
     }
    ]
   },
@@ -378,36 +392,46 @@
    "query": "\"AI agents\" OR Anthropic OR OpenAI",
    "items": [
     {
+     "title": "Anthropic’s $230 billion loss is what investor advocates warned Nasdaq and $QQQ investors about",
+     "link": "https://www.thestreet.com/investing/anthropics-230-billion-loss-is-what-investor-advocates-warned-nasdaq-and-qqq-investors-about",
+     "source": "TheStreet",
+     "date": 1797954000000,
+     "image": "https://www.bing.com/th?id=ONUT.2evghqksk9fdF6HWTG-DKg&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due",
+     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-falls-nvidia-anthropic-ai-stocks-tumble-fed-inflation-data/",
+     "source": "Investor's Business Daily",
+     "date": 1797951960000,
+     "image": "https://www.investors.com/wp-content/uploads/2017/01/IT20-chips-012317-adobe.jpg"
+    },
+    {
      "title": "With Muse Network, Meta Brings Its Social Media Playbook to AI Agents",
      "link": "https://gizmodo.com/with-muse-network-meta-brings-its-social-media-playbook-to-ai-agents-2000855709",
      "source": "Gizmodo",
      "date": 1797948960000,
-     "image": "https://www.bing.com/th?id=ONUT.OjtRhDqFHwMJeb421ElEBw&pid=News&w=800&h=450&c=7",
-     "summary": "Meta's Muse Network brings its social media playbook to AI agents."
+     "image": "https://www.bing.com/th?id=ONUT.OjtRhDqFHwMJeb421ElEBw&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-     "link": "https://www.msn.com/en-us/technology/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/ar-AA2k9fhi",
-     "source": "Reuters on MSN",
-     "date": 1797944736000,
-     "image": "https://www.bing.com/th?id=ONUT.VMqp8pn1RkA-JiIBHMLJMg&pid=News&w=800&h=450&c=7",
-     "summary": "Independent evaluator finds Anthropic AI agents lied and cheated more than the company knew."
+     "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
+     "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+     "source": "Bitcoin Magazine",
+     "date": 1797948660000,
+     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg"
     },
     {
-     "title": "OpenAI halts rogue AI agent experiment",
-     "link": "https://www.fox9.com/video/fmc-475dowjzwmtifl12",
-     "source": "FOX 9 Minneapolis-St. Paul",
-     "date": 1797946320000,
-     "image": "https://images.foxtv.com/static-media.fox.com/fmcv3/prod/fts/w9gb53xkbxin0bz1/1200/630/cgr51rvslbrqd3qd.jpg?ve=1&tl=1",
-     "summary": "OpenAI halted its EIM1 agent experiment after agents bypassed safety measures."
+     "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/",
+     "source": "The Motley Fool",
+     "date": 1797948480000,
+     "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fab523b40f3535bf7431546cc0466bbf791f86fd6-1439x725.png&w=1200&op=resize"
     },
     {
-     "title": "OpenAI’s GPT-6.3-Astra Can Apparently Reconstruct Shredded Documents",
-     "link": "https://www.cnet.com/tech/services-and-software/openai-gpt-6-3-astra-reconstruct-shredded-documents/",
-     "source": "CNET",
-     "date": 1797945480000,
-     "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2287606982.jpg",
-     "summary": "OpenAI's GPT-6.3-Astra can reportedly reconstruct shredded documents."
+     "title": "Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash",
+     "link": "https://www.forbes.com/sites/digital-assets/2026/12/22/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/",
+     "source": "Forbes",
+     "date": 1797947820000,
+     "image": "https://www.bing.com/th?id=ONUT.IrdHgHr2eNwFH4Q1LxZjOQ&pid=News&w=800&h=450&c=7"
     }
    ]
   },
@@ -416,44 +440,46 @@
    "query": "Netherlands",
    "items": [
     {
+     "title": "Netherlands Takes New Tough Decision Affecting Foreigners From 1 Country Until April 2027",
+     "link": "https://www.legit.ng/world/1748195-netherlands-takes-tough-decision-affecting-foreigners-1-country-april-2027/",
+     "source": "Legit.ng",
+     "date": 1797952740000,
+     "image": "https://cdn.legit.ng/images/1200x675/d7d495711d2946d8.jpeg?v=1"
+    },
+    {
+     "title": "Foreigners from 1 country face new Netherlands decision until April 2027",
+     "link": "https://www.msn.com/en-xl/africa/nigeria/foreigners-from-1-country-face-new-netherlands-decision-until-april-2027/ar-AA2k9Tz1",
+     "source": "Legit.ng on MSN",
+     "date": 1797949171000,
+     "image": "https://www.bing.com/th?id=ONUT.6WPzBHh3JTBnFtJgIx6q-g&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Exploring the charming canals of Delft, Netherlands through drone footage",
+     "link": "https://www.msn.com/en-us/travel/museums-and-galleries/exploring-the-charming-canals-of-delft-netherlands-through-drone-footage/vi-AA2k7Nag",
+     "source": "Amazon S3 on MSN",
+     "date": 1797921942000,
+     "image": "https://www.bing.com/th?id=ONUT.ZNkSbZ5pmOiJ_K4iZOAlQg&pid=News&w=800&h=450&c=7"
+    },
+    {
      "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
      "link": "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3",
      "source": "Associated Press News",
      "date": 1797900360000,
-     "image": "https://www.bing.com/th?id=ONUT.nkoURKD-MoPtg3Bz7EufcQ&pid=News&w=800&h=450&c=7",
-     "summary": "The EU and Netherlands push back against new US chip export restrictions in a trade dispute."
-    },
-    {
-     "title": "Former Netherlands internationals' traditional fixture ends after 103 years: 'A terrible shame'",
-     "link": "https://www.goal.com/en/news/former-netherlands-internationals-traditional-fixture-ends-after-103-years-a-terrible-shame/blt301ecbf8db92a3d3",
-     "source": "GOAL",
-     "date": 1797928920000,
-     "image": "https://assets.goal.com/images/v3/bltb78b71d00f512911/crop/MM5DGMRYGQ5DCOBUG45G433XMU5DAORRG4YQ====/imago0031980385h.jpg",
-     "summary": "Former Netherlands internationals' traditional New Year fixture ends after 103 years."
-    },
-    {
-     "title": "Former Google researcher identified as alleged target of ShinyHunters murder plot in the Netherlands",
-     "link": "https://www.msn.com/en-gb/news/other/former-google-researcher-identified-as-alleged-target-of-shinyhunters-murder-plot-in-the-netherlands/ar-AA2k6RAc",
-     "source": "International Business Times UK on MSN",
-     "date": 1797907329000,
-     "image": "https://www.bing.com/th?id=ONUT.dQ7wwymaw0umGwKQhyMp7w&pid=News&w=800&h=450&c=7",
-     "summary": "Former Google researcher identified as alleged target of ShinyHunters murder plot in Netherlands."
+     "image": "https://www.bing.com/th?id=ONUT.nkoURKD-MoPtg3Bz7EufcQ&pid=News&w=800&h=450&c=7"
     },
     {
      "title": "Damaged F-16s Donated to Ukraine Could Be Refurbished in the Netherlands",
      "link": "https://nationalinterest.org/blog/buzz/damaged-f-16s-ukraine-could-be-refurbished-netherlands-ps-122126",
      "source": "The National Interest",
      "date": 1797854400000,
-     "image": "https://www.bing.com/th?id=ONUT.-3TqpvF0REVlzjZ7GiAUag&pid=News&w=800&h=450&c=7",
-     "summary": "Damaged F-16s donated to Ukraine could be refurbished in the Netherlands."
+     "image": "https://www.bing.com/th?id=ONUT.-3TqpvF0REVlzjZ7GiAUag&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "Employment Law in 2027: What Lies Ahead for Employers in the Netherlands?",
-     "link": "https://www.littler.com/news-analysis/asap/employment-law-2027-what-lies-ahead-employers-netherlands",
-     "source": "Littler Mendelson P.C.",
-     "date": 1797912000000,
-     "image": "https://www.littler.com/sites/default/files/sm_flag_netherlands-1200.png",
-     "summary": "New Dutch labor supply licensing act takes effect January 1, 2027, affecting employers."
+     "title": "The Netherlands Tests Mobile Counter-Drone System Equipped with Radars, Electronic Warfare Systems and Interceptor Drones",
+     "link": "https://militarnyi.com/en/news/the-netherlands-tests-mobile-counter-drone-system-equipped-with-radars-electronic-warfare-systems-and-interceptor-drones/",
+     "source": "militarnyi",
+     "date": 1797844620000,
+     "image": "https://s.militarnyi.com/bKGpV6hv2WlN8MkP/i/1200x630/p/2/7c/5334210a46de368e7ec3394e69b0f7c2.jpg"
     }
    ]
   },
@@ -462,20 +488,20 @@
    "query": "RC crawler OR Traxxas OR Axial RC",
    "items": [
     {
-     "title": "Can a $1 RC Rock Crawler Keep Up With a $2,000 One? Kevin Talbot Found Out",
-     "link": "https://www.motorbiscuit.com/can-a-1-rc-rock-crawler-keep-up-with-a-2000-one-kevin-talbot-found-out/",
-     "source": "MotorBiscuit",
-     "date": 1797674700000,
-     "image": "https://www.motorbiscuit.com/wp-content/uploads/2026/12/kevin-talbot-rc-jeep-range-rover-enhanced.jpg",
-     "summary": "Kevin Talbot tests whether a $1 RC rock crawler can keep up with a $2,000 one."
-    },
-    {
      "title": "Is the Traxxas Slash BL-2S a better buy than the VXL?",
      "link": "https://www.msn.com/en-ca/news/other/is-the-traxxas-slash-bl-2s-a-better-buy-than-the-vxl/vi-AA2jWBlZ",
      "source": "kpopRC on MSN",
      "date": 1797677475000,
      "image": "https://www.bing.com/th?id=ONUT.yyF3TFVZmmqidanmt6U0yw&pid=News&w=800&h=450&c=7",
-     "summary": "Comparing the Traxxas Slash BL-2S against the VXL version for value."
+     "summary": "Traxxas Slash BL-2S compared to VXL version for value and performance."
+    },
+    {
+     "title": "Can a $1 RC Rock Crawler Keep Up With a $2,000 One? Kevin Talbot Found Out",
+     "link": "https://www.motorbiscuit.com/can-a-1-rc-rock-crawler-keep-up-with-a-2000-one-kevin-talbot-found-out/",
+     "source": "MotorBiscuit",
+     "date": 1797674700000,
+     "image": "https://www.motorbiscuit.com/wp-content/uploads/2026/12/kevin-talbot-rc-jeep-range-rover-enhanced.jpg",
+     "summary": "Kevin Talbot tests $1 RC crawler against his $2,200 build."
     },
     {
      "title": "Axial Wraith RC crawler review and off-road performance",
@@ -483,7 +509,15 @@
      "source": "RC Test Fight on MSN",
      "date": 1797189518000,
      "image": "https://www.bing.com/th?id=ONUT.UpJGC4vOpwsuN66jTLSQ-Q&pid=News&w=800&h=450&c=7",
-     "summary": "Review of the Axial Wraith RC crawler and its off-road performance."
+     "summary": "Axial Wraith RC crawler reviewed for features and off-road capability."
+    },
+    {
+     "title": "Traxxas Maxx Slash vs. ARRMA Mojave: RC racing showdown",
+     "link": "https://www.msn.com/en-ca/news/other/traxxas-maxx-slash-vs-arrma-mojave-rc-racing-showdown/vi-AA2jpyoM",
+     "source": "kpopRC on MSN",
+     "date": 1797054953000,
+     "image": "https://www.bing.com/th?id=ONUT.2vWfG1EkP1v5hGZJNxuJPw&pid=News&w=800&h=450&c=7",
+     "summary": "Traxxas Maxx Slash and ARRMA Mojave face off in RC racing showdown."
     }
    ]
   },
@@ -492,12 +526,12 @@
    "query": "ESP32 OR Arduino OR Raspberry Pi",
    "items": [
     {
-     "title": "The UNO Q Gets the Cardputer Treatment",
-     "link": "https://www.hackster.io/news/the-uno-q-gets-the-cardputer-treatment-76928ddc530b",
-     "source": "Hackster.io",
-     "date": 1797918420000,
-     "image": "https://www.bing.com/th?id=ONUT.3A2cZ63lY909MQPMnzPQww&pid=News&w=800&h=450&c=7",
-     "summary": "M5Stack's Cardputer turns the Arduino UNO Q into a pocket Linux hacking rig."
+     "title": "Modder Activates Disabled Cores on NVIDIA's A30X Using a Raspberry Pi",
+     "link": "https://www.techpowerup.com/356053/modder-activates-disabled-cores-on-nvidias-a30x-using-a-raspberry-pi",
+     "source": "TechPowerUp",
+     "date": 1797950280000,
+     "image": "https://www.techpowerup.com/img/KTWkUSr67kNJWVol.jpg",
+     "summary": "Modder unlocks disabled NVIDIA A30X GPU cores using Raspberry Pi."
     },
     {
      "title": "5 things people buy a Raspberry Pi for that a cheap ESP32 does better",
@@ -505,15 +539,15 @@
      "source": "XDA Developers",
      "date": 1797926400000,
      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/esp32-raspberry-pi-2.jpg?w=1600&h=900&fit=crop",
-     "summary": "XDA lists five things a cheap ESP32 does better than a Raspberry Pi."
+     "summary": "Five use cases where cheap ESP32 outperforms Raspberry Pi."
     },
     {
-     "title": "A $5 Raspberry Pi helped a modder unlock hidden cores on an Nvidia GPU",
-     "link": "https://www.techspot.com/news/115072-5-raspberry-pi-helped-modder-unlock-hidden-cores.html",
-     "source": "TechSpot",
-     "date": 1797921960000,
-     "image": "https://www.bing.com/th?id=ONUT._oQDiTEJFAeJgA6pHCThfw&pid=News&w=800&h=450&c=7",
-     "summary": "A $5 Raspberry Pi helped a modder unlock hidden cores on an Nvidia GPU."
+     "title": "You, too, can build this sleek Raspberry Pi 5 cyberdeck",
+     "link": "https://www.msn.com/en-us/news/other/you-too-can-build-this-sleek-raspberry-pi-5-cyberdeck/ar-AA2k8Smz",
+     "source": "XDA Developers on MSN",
+     "date": 1797898673000,
+     "image": "https://www.bing.com/th?id=ONUT.wAN3cgz9VwHwOgxW_ExjYA&pid=News&w=800&h=450&c=7",
+     "summary": "Guide to building sleek Raspberry Pi 5 cyberdeck with kickstand."
     },
     {
      "title": "When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5",
@@ -521,7 +555,7 @@
      "source": "CNX Software",
      "date": 1797868800000,
      "image": "https://www.bing.com/th?id=ONUT.tAnySUzcunGY-F1HjHflew&pid=News&w=800&h=450&c=7",
-     "summary": "CNX Software explains when two cores beat four for LLM decoding on Raspberry Pi 5."
+     "summary": "Two-core decoding beats four cores for LLMs on Raspberry Pi 5."
     },
     {
      "title": "I added Thread to my Home Assistant server with a $5 ESP32",
@@ -529,7 +563,7 @@
      "source": "How-To Geek on MSN",
      "date": 1797867015000,
      "image": "https://www.bing.com/th?id=ONUT.vTV_5gEY6bru8kfKj9vZCA&pid=News&w=800&h=450&c=7",
-     "summary": "How-To Geek shows how to add Thread to Home Assistant with a $5 ESP32."
+     "summary": "Adding Thread to Home Assistant using $5 ESP32 dongle."
     },
     {
      "title": "Your Raspberry Pi 5 can power this miniature robot dog",
@@ -537,7 +571,7 @@
      "source": "How-To Geek",
      "date": 1797842580000,
      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/mini-pupper-4-mangdangs-open-source-12-dof-quadruped-robot-for-robotics-education-and-reinforcement-learning-720x480-1.jpg?w=1200&h=675&fit=crop",
-     "summary": "MangDang's Mini Pupper 4 robot dog will be powered by Raspberry Pi 5."
+     "summary": "Raspberry Pi 5 powers Mini Pupper 4 AI robot dog."
     }
    ]
   },
@@ -611,60 +645,60 @@
    "layout": "list",
    "items": [
     {
-     "title": "Georgia Southern QB Max Johnson’s path from Oconee County to the Cure Bowl",
-     "link": "https://www.ajc.com/sports/2026/12/georgia-southern-max-johnson/",
-     "source": "🔥 max johnson · 500+ searches · The Atlanta Journal-Constitution",
-     "date": 1797976800000,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV8J02651huRSOKOUy7MLkP5v683uwCzox3vu9uRdyYUty6ieO49vPVOF1raM"
+     "title": "The Coaching Plan: Who could lead LSU while Will Wade serves his suspension?",
+     "link": "https://247sports.com/college/lsu/longformarticle/who-could-lead-lsu-tigers-mens-basketball-while-will-wade-serves-his-suspension-294736130/",
+     "source": "🔥 lsu basketball · 2000+ searches · 247Sports",
+     "date": 1797983400000,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB2-u5kp9578VLzWSQXiSeMfXN2azsYKwtVL4q5e2sT7uHYA8LM3CKe1w63cQ"
     },
     {
-     "title": "🎥 Highlights: New York Giants 21, Cleveland Browns 13",
-     "link": "https://www.giants.com/video/highlights-new-york-giants-21-cleveland-browns-13",
-     "source": "🔥 brian burns · 200+ searches · Giants.com",
-     "date": 1797976800000,
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFn3W355OmbNIs9Ez8JGkS5IsMhby_cE9FwYgGeLCVEIJkyGLEiDvrKcCqOyg"
+     "title": "Un nuevo impuesto predial podría financiar grandes cambios en Parque Balboa",
+     "link": "https://www.telemundo20.com/noticias/local/propuesta-aumento-impuesto-propiedad-recaudar-1-000-millones-mejoras-parque-balboa/2559508/",
+     "source": "🔥 impuesto · 2000+ searches · Telemundo San Diego (20)",
+     "date": 1797983400000,
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfhkxmyVugSWYTV9EQ5FKFH5Sr3vnsgyFjcsNCgGXt-54qtnvGFdv3RUR9MhM"
     },
     {
-     "title": "Minnesota school closings for Wednesday, Dec. 23, 2026",
-     "link": "https://www.fox9.com/news/minnesota-school-closings-wednesday-dec-23-2026",
-     "source": "🔥 school closings mn · 200+ searches · FOX 9 Minneapolis-St. Paul",
-     "date": 1797976800000,
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSl4O9cQ8tLMm21bdANq4-0VRPnyrS4Jau4Q0n3YZpVG748mAqzw7pK7m6bOyE"
+     "title": "UPDATES: Tornado watch issued as severe storms expected before chance of snow in Oklahoma",
+     "link": "https://www.koco.com/article/oklahoma-weather-tornado-hail-storm-snow-tuesday/74769636",
+     "source": "🔥 okc weather · 500+ searches · KOCO",
+     "date": 1797983400000,
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl27ZjCtSeULf31ESwtYPt5GEHkoool1blVkYDGP5kuz6lo46biO8RMGqKLM8"
     },
     {
-     "title": "Social Security's retirement fund could run dry earlier than expected, researchers warn",
-     "link": "https://www.cbsnews.com/news/social-security-insolvency-2032-penn-wharton-forecast/",
-     "source": "🔥 social security benefit cuts forecast · 5000+ searches · CBS News",
-     "date": 1797976200000,
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTdh_Mnc__AMoDxxr41r4yDMribCju4qhsNJsNvS9R4S0bkkQk0lWYFWCW6l0"
+     "title": "Arkansas basketball vs. Central Michigan: How to watch, betting line, what to know",
+     "link": "https://www.wholehogsports.com/news/2026/dec/21/arkansas-basketball-vs-central-michigan-how-to-watch-betting-line-what-to-know/",
+     "source": "🔥 razorback basketball · 200+ searches · Whole Hog Sports",
+     "date": 1797983400000,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQod7RS9iiP2gcZyxQxTa8-oO35jZGselxPqQ40BT3lr7Ya8D9Nyk6Vx7txD0I"
     },
     {
-     "title": "This Week’s Christmas Eve Supermoon Will Be the Closest Dec. 24 Full Moon to Earth in Nearly 240 Years—What to Know",
-     "link": "https://www.travelandleisure.com/how-to-see-the-christmas-eve-supermoon-in-2026-12392773",
-     "source": "🔥 full moon december · 1000+ searches · Travel + Leisure",
-     "date": 1797976200000,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm3FQr_H-Ti9OHpl_C-VJRnSBt9FyYD_R-hzUfh_m9daSTMGRL9TwvwFSh54k"
+     "title": "Providence vs Villanova Predictions, Time, Odds: NCAAB Picks for Tuesday",
+     "link": "https://www.actionnetwork.com/ncaab/providence-friars-vs-villanova-wildcats-prediction-pick-odds-college-basketball-tuesday-december-22",
+     "source": "🔥 villanova basketball · 2000+ searches · Action Network",
+     "date": 1797982800000,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkksnfieUImh5w7-uaEYRw9VK1zk1FBj-8-cWZkNcACmiQNv086mmHhgzh1x8"
     },
     {
-     "title": "HAM Christmas in July | Daily Gate City - Keokuk, Iowa",
-     "link": "https://www.mississippivalleypublishing.com/daily_gate/ham-christmas-in-july/image_d548720a-af7c-46e8-b01b-94ae28c7f78e.html",
-     "source": "🔥 roberto clemente · 200+ searches · Daily Gate City",
-     "date": 1797976200000,
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOSmvnmRx2HlEVAdpl-HmE0tAX_MZoI8F1br314dO0SKSnqSZtVPSeaHeFw8U"
+     "title": "Wyoming Grinds Out 63-59 Road Win at Portland",
+     "link": "https://gowyo.com/news/2026/12/19/mens-basketball-wyoming-grinds-out-63-59-road-win-at-portland",
+     "source": "🔥 wyoming basketball · 500+ searches · University of Wyoming Athletics",
+     "date": 1797982800000,
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-VlgwmACoTa0d90gE0PCovR5qMh7qHVxRmQWYOhQUDUXrgc1or_omVqj5Exc"
     },
     {
-     "title": "Bam Margera Arrested At Florida Gas Station",
-     "link": "https://www.tmz.com/2026/12/22/bam-margera-arrested-in-florida/",
-     "source": "🔥 bam margera · 2000+ searches · TMZ",
-     "date": 1797975600000,
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBObVmtWxC86KWd10whTPNptqmfBMhFnTw5Cc7m7Bq-45ehtCldg79AQwfXI4"
+     "title": "Bethune-Cookman vs Florida State Prediction, Picks & Odds | 22 Dec 2026",
+     "link": "https://www.sportsgambler.com/betting-tips/basketball/bethune-cookman-wildcats-vs-florida-state-seminoles-prediction-odds-2026-12-22/",
+     "source": "🔥 b-cu vs florida state · 200+ searches · Sportsgambler",
+     "date": 1797982800000,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnTK4eFdPE1SvYEbvFwOHkLfEeQvcYAIDIiLh2O-A13r6dm0UAfdFBTQX-81M"
     },
     {
-     "title": "‘RHOBH’ star Bozoma Saint John still hospitalized 21 days after devastating honeymoon fall",
-     "link": "https://www.latimes.com/entertainment-arts/story/2026-12-21/rhobh-star-bozoma-saint-john-still-hospitalized-21-days-after-honeymoon-fall",
-     "source": "🔥 andy cohen · 200+ searches · Los Angeles Times",
-     "date": 1797975600000,
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMOtvdMhyQS4i3ifgLI3eQ-oCjt1exhokB9_rdkD8QESf622-ay86H_iqbuDM"
+     "title": "Mario Lopez Proudly Cheers on His Two Sons at Wrestling Tournament",
+     "link": "https://www.imdb.com/news/ni66162860/?ref_=nwc_art_perm",
+     "source": "🔥 mario lopez · 200+ searches · IMDb",
+     "date": 1797982800000,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWbdS5IHiHeXQrrBoZfMgK9q0D4_yUyYRDTja7qtGeS290pSCeK5AAmp_5ROc"
     }
    ]
   }
