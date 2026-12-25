@@ -1,95 +1,93 @@
 {
- "updated": 1798227507846,
+ "updated": 1798242158622,
  "editor": "openrouter/free",
  "briefing": [
   {
-   "headline": "OpenAI CEO Urges Federal AI Oversight",
-   "text": "OpenAI CEO Sam Altman calls for stronger federal oversight as AI reaches a critical turning point.",
-   "link": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
-   "image": "https://www.bing.com/th?id=ONUT.s7Zd4El5ZYvkMjqCnpKbcg&pid=News&w=800&h=450&c=7",
-   "topic": "Ai",
-   "source": "Associated Press News"
+   "headline": "EVs outsell all powertrains in Europe for first time",
+   "text": "Electric cars outsold every other powertrain in Europe for the first time, a historic milestone for the market.",
+   "link": "https://www.msn.com/en-us/autos/electric-cars/electric-cars-outsold-every-other-powertrain-in-europe-for-the-first-time/ar-AA2kl4KV",
+   "image": "https://www.bing.com/th?id=ONUT.vX0sJMzoGuQXLYXakbmyjg&pid=News&w=800&h=450&c=7",
+   "topic": "Cars",
+   "source": "Morning Overview on MSN"
   },
   {
-   "headline": "iRacing Launches Sports Car Career Mode",
-   "text": "iRacing's new Career Mode introduces a Sports Car Ladder for simulated racing progression.",
-   "link": "https://www.iracing.com/iracing-career-mode-sports-car-ladder/",
-   "image": "https://s100.iracing.com/wp-content/uploads/2026/11/career-mode-sports-car-featured-350x197.jpg",
-   "topic": "Sim Racing",
-   "source": "iRacing"
-  },
-  {
-   "headline": "Dodge Durango Stars in GTA VI",
-   "text": "The Drive names the Dodge Durango as a favorite vehicle featured in Grand Theft Auto VI.",
-   "link": "https://www.thedrive.com/news/my-favorite-car-in-gta-vi-is-the-dodge-durango-i-grew-up-in",
-   "image": "https://www.thedrive.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261222183519_.jpg?quality=85&w=1200",
-   "topic": "GTA 6",
-   "source": "The Drive"
-  },
-  {
-   "headline": "Dutch Court Bans Meta Smart Glasses",
-   "text": "A Dutch court ordered Meta to halt smart glasses sales nationwide due to privacy and covert recording concerns.",
+   "headline": "Dutch court bans Meta smart glasses sales",
+   "text": "A Dutch court ordered Meta to immediately halt sales of its smart glasses in the Netherlands over privacy concerns.",
    "link": "https://www.msn.com/en-us/technology/tech-companies/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands/ar-AA2kh2Sp",
    "image": "https://www.bing.com/th?id=ONUT.Ou7coAI-AD9P9jPHP08qaw&pid=News&w=800&h=450&c=7",
    "topic": "Netherlands",
    "source": "Reuters on MSN"
   },
   {
-   "headline": "Study Finds New Self-Driving Car Safety Risk",
-   "text": "Researchers warn that self-driving cars may face new safety concerns as human drivers adapt to them.",
-   "link": "https://guessingheadlights.com/self-driving-cars-were-supposed-to-make-roads-safer-but-researchers-found-a-new-concern/",
-   "image": "https://guessingheadlights.com/wp-content/uploads/2026/12/GH-Images-6.png",
-   "topic": "Cars",
-   "source": "guessingheadlights.com"
+   "headline": "Altman urges federal oversight as AI hits turning point",
+   "text": "OpenAI CEO Sam Altman warns AI has reached a turning point and urges stronger federal oversight of the industry.",
+   "link": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
+   "image": "https://www.bing.com/th?id=ONUT.s7Zd4El5ZYvkMjqCnpKbcg&pid=News&w=800&h=450&c=7",
+   "topic": "Ai",
+   "source": "Associated Press News"
+  },
+  {
+   "headline": "Chess's biggest sponsor signs deal on Christmas Eve",
+   "text": "Chess elected its biggest sponsor president, and on Christmas Eve he signed the sponsorship for world chess.",
+   "link": "https://worldchess.com/news/turlov-freedom-fide-sponsorship-2027",
+   "image": "https://cdn.sanity.io/images/dwrtw5oz/production/4b1b53d1f04ce4bdc4417eff180b9003146bcf6b-1024x683.jpg?rect=0,54,1024,576&w=720&h=405",
+   "topic": "Chess",
+   "source": "worldchess"
+  },
+  {
+   "headline": "BeamNG.drive 0.41 adds North Cascades map",
+   "text": "BeamNG.drive's free 0.41 update adds the North Cascades map, new vehicles and more on Steam and PS5.",
+   "link": "https://www.operationsports.com/beamng-drive-update-0-41-adds-north-cascades-map-new-vehicles-and-more/",
+   "image": "https://www.bing.com/th?id=ONUT.BEC30dsTq5t-HnzqqAjDHQ&pid=News&w=800&h=450&c=7",
+   "topic": "BeamNG.drive",
+   "source": "Operation Sports"
   }
  ],
- "briefingAt": 1798172915380,
+ "briefingAt": 1798242158622,
  "topics": [
   {
    "name": "Cars",
    "query": "Cars",
    "items": [
     {
-     "title": "John Ficarra praises Merritt Island project cars",
-     "link": "https://www.msn.com/en-us/sports/general/john-ficarra-praises-merritt-island-project-cars/vi-AA2kkTDO",
-     "source": "VINwiki on MSN",
-     "date": 1798185791000,
-     "image": "https://www.bing.com/th?id=ONUT.7rnDo0BZv4L-LKoU0JiLLQ&pid=News&w=800&h=450&c=7"
+     "title": "Electric cars outsold every other powertrain in Europe for the first time",
+     "link": "https://www.msn.com/en-us/autos/electric-cars/electric-cars-outsold-every-other-powertrain-in-europe-for-the-first-time/ar-AA2kl4KV",
+     "source": "Morning Overview on MSN",
+     "date": 1798201800000,
+     "image": "https://www.bing.com/th?id=ONUT.vX0sJMzoGuQXLYXakbmyjg&pid=News&w=800&h=450&c=7",
+     "summary": "Electric cars outsold every other powertrain in Europe for the first time, a historic shift for the market."
+    },
+    {
+     "title": "These are the used electric cars actually rising in value",
+     "link": "https://www.msn.com/en-gb/news/other/these-are-the-used-electric-cars-actually-rising-in-value/ar-AA2kjvBe",
+     "source": "Stuff on MSN",
+     "date": 1798207920000,
+     "image": "https://www.bing.com/th?id=ORMS.83dceeee92d8df798d4a6867df86db76&pid=News&w=800&h=450&c=7",
+     "summary": "Depreciation hammered most EVs, but a handful of used electric models are now rising in value."
     },
     {
      "title": "Car and Driver’s Editors Share the New Cars That They’re Most Excited to Drive in 2027",
      "link": "https://www.msn.com/en-us/autos/news/car-and-driver-s-editors-share-the-new-cars-that-they-re-most-excited-to-drive-in-2027/ar-AA2kk501",
      "source": "Car and Driver on MSN",
      "date": 1798185600000,
-     "image": "https://www.bing.com/th?id=ORMS.c99afa8352e8b58456cd47700f5a44cf&pid=News&w=800&h=450&c=7"
+     "image": "https://www.bing.com/th?id=ORMS.c99afa8352e8b58456cd47700f5a44cf&pid=News&w=800&h=450&c=7",
+     "summary": "Car and Driver editors reveal the new and refreshed cars they're most excited to drive in 2027."
     },
     {
-     "title": "These Are the New Cars We’re Most Excited to Drive in 2027",
-     "link": "https://www.caranddriver.com/news/a74656221/cars-we-cant-wait-to-drive-2027/",
-     "source": "Car and Driver",
-     "date": 1798185600000,
-     "image": "https://hips.hearstapps.com/hmg-prod/images/13e9f7ab-d982-4973-b503-90c21c5d93dc.jpg?crop=1xw:0.5xh;0xw,0.309xh&resize=1200:*"
-    },
-    {
-     "title": "Does Japan Really Make The Most Reliable Cars?",
-     "link": "https://www.aol.com/articles/does-japan-really-most-reliable-151500000.html",
-     "source": "AOL",
-     "date": 1798182840000,
-     "image": "https://hermes.media.static.aol.com/media/2026/12/25/49adebad-1c35-32fe-82a6-4a5ba1f7f737/e591c329-f212-45ae-868c-81090d0c8edc.jpg"
+     "title": "2027 Kia Cars and Minivans: What’s New for K4, K5, and Carnival",
+     "link": "https://www.motortrend.com/features/2027-kia-cars-lineup-update-changes",
+     "source": "MotorTrend",
+     "date": 1798182000000,
+     "image": "https://hips.hearstapps.com/mtg-prod/6837744962ff4700089b14f6/013-2025-kia-k4.jpg?crop=1xw:0.889xh;0xw,0.086xh&resize=1200:*",
+     "summary": "MotorTrend rounds up what's new for 2027 Kia K4, K5, and Carnival as SUVs dominate lineups."
     },
     {
      "title": "Ford Says Former Dealer Sold 120 Cars Without Paying Off Loans",
      "link": "https://finance.yahoo.com/markets/stocks/articles/ford-says-former-dealer-sold-130000250.html",
      "source": "Yahoo Finance",
      "date": 1798174800000,
-     "image": "https://www.bing.com/th?id=ONUT.HRQVwJugg0aLFoGOWBJ3QQ&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "10 Unreliable Cars That Could Cost You Thousands in Repairs",
-     "link": "https://financebuzz.com/worst-cars-buy-maintenance-2",
-     "source": "FinanceBuzz",
-     "date": 1798174800000,
-     "image": "https://cdn.financebuzz.com/images/2021/11/22/man-buying-car.jpg"
+     "image": "https://www.bing.com/th?id=ONUT.HRQVwJugg0aLFoGOWBJ3QQ&pid=News&w=800&h=450&c=7",
+     "summary": "Ford Credit claims a former dealership sold 120 financed vehicles without repaying its loans."
     }
    ]
   },
@@ -98,46 +96,46 @@
    "query": "Trends",
    "items": [
     {
-     "title": "Top food trends of 2027: What Kolkata chefs are predicting",
-     "link": "https://www.msn.com/en-in/money/general/top-food-trends-of-2027-what-kolkata-chefs-are-predicting/ar-AA2kl4iE",
-     "source": "Indulgexpress on MSN",
-     "date": 1798194073000,
-     "image": "https://www.bing.com/th?id=ONUT.jR2ZFjNXYXQ5A_qtB2NrjA&pid=News&w=800&h=450&c=7"
+     "title": "Chiefs Get Holiday Boost as Creed Humphrey Trends Up Ahead of 49ers",
+     "link": "https://www.si.com/nfl/chiefs/onsi/chiefs-get-holiday-boost-as-creed-humphrey-trends-up-ahead-of-49ers-01maqn5errxk",
+     "source": "Sports Illustrated",
+     "date": 1798210260000,
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_95,w_4824,h_2713/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/arrowhead_report/01maqnc1n6917kpcxqcg.jpg"
     },
     {
-     "title": "Birmingham, Alabama, and Block Island, Rhode Island, make Priceline’s 2027 travel trends list",
-     "link": "https://www.cbs19news.com/news/health/birmingham-alabama-and-block-island-rhode-island-make-priceline-s-2027-travel-trends-list/article_d8bde33b-a77d-5097-9317-412a282dd6a0.html",
-     "source": "CBS19 News",
-     "date": 1798181100000,
-     "image": "https://bloximages.chicago2.vip.townnews.com/cbs19news.com/content/tncms/custom/image/ee346db2-ba0d-11ee-9099-9ffc4dd1ed7d.png?resize=600%2C315"
+     "title": "5 retirement trends that could reshape your life in 2027",
+     "link": "https://www.thestreet.com/retirement/5-retirement-trends-reshape-life-2027-bob-laura",
+     "source": "TheStreet",
+     "date": 1798207380000,
+     "image": "https://www.bing.com/th?id=ONUT.dJSZCPCaQha2WVGanSw1ww&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "Top 12 Business Trends To Watch For In 2027",
-     "link": "https://www.forbes.com/sites/sarwantsingh/2026/12/25/top-12-business-trends-to-watch-for-in-2027/",
-     "source": "Forbes",
-     "date": 1798179120000,
-     "image": "https://www.bing.com/th?id=ONUT.6nJGEsTaE9awQxURLkH0wA&pid=News&w=800&h=450&c=7"
+     "title": "2027 wellness trends: Pressure to keep up or freedom to live?",
+     "link": "https://www.msn.com/en-ph/health/mindandbody/2027-wellness-trends-pressure-to-keep-up-or-freedom-to-live/ar-AA2klvXe",
+     "source": "Lifestyle.INQ on MSN",
+     "date": 1798204500000,
+     "image": "https://www.bing.com/th?id=ONUT.znKQJdI_KskKT85x9ZKPeg&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "11 modern furniture trends you'll be seeing everywhere in 2027",
-     "link": "https://www.msn.com/en-us/news/other/11-modern-furniture-trends-you-ll-be-seeing-everywhere-in-2027/ar-AA2kkLx2",
-     "source": "House Digest on MSN",
-     "date": 1798176000000,
-     "image": "https://www.bing.com/th?id=ONUT.AOxos3ijkb5pQ66fbXVdPQ&pid=News&w=800&h=450&c=7"
+     "title": "BookTok Breeds Bestsellers, Classics Find New Fans and More Predictions for 2027 Reading Trends",
+     "link": "https://people.com/2027-reading-trends-predictions-12410013",
+     "source": "People",
+     "date": 1798203660000,
+     "image": "https://www.bing.com/th?id=ONUT.mafnn49pgq1lJahcu8vzVw&pid=News&w=800&h=450&c=7"
+    },
+    {
+     "title": "Goodbye Jaxon, hello Lainey: A deeper look at Ontario baby name trends",
+     "link": "https://www.orilliamatters.com/local-news/goodbye-jaxon-hello-lainey-a-deeper-look-at-ontario-baby-name-trends-13169666",
+     "source": "OrilliaMatters",
+     "date": 1798189140000,
+     "image": "https://www.vmcdn.ca/f/files/torontotoday/images/arts-and-culture/5c50bba25241473fa72fe982.jpg;w=1200;h=900;mode=crop"
     },
     {
      "title": "8 Fashion Trends From the 2010s That Suddenly Feel So 2027",
-     "link": "https://www.instyle.com/2010-fashion-trends-comeback-12409763",
-     "source": "InStyle",
-     "date": 1798169400000,
-     "image": "https://www.bing.com/th?id=ONUT.LX6nRGf5XS4DfJ0IYD8hmg&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "These Dated Bag Trends Are Out for 2027—Here’s What a Stylist Recommends Shopping Instead",
-     "link": "https://www.instyle.com/dated-2027-bag-trends-replacements-12390677",
-     "source": "InStyle",
-     "date": 1798153200000,
-     "image": "https://www.bing.com/th?id=ONUT.jpO1iuVRnGBt6GWifzF_Kg&pid=News&w=800&h=450&c=7"
+     "link": "https://www.aol.com/articles/8-fashion-trends-2010s-suddenly-163000000.html",
+     "source": "AOL",
+     "date": 1798187400000,
+     "image": "https://hermes.media.static.aol.com/media/2026/12/25/cd271494-fd86-3403-b18e-0b86df8d102e/2646dd4c-d582-4352-9140-cb949642e518.jpg"
     }
    ]
   },
@@ -146,46 +144,44 @@
    "query": "Ai",
    "items": [
     {
-     "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
-     "link": "https://www.msn.com/en-us/news/other/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/ar-AA2kkERi",
-     "source": "Los Angeles Times on MSN",
-     "date": 1798191685000,
-     "image": "https://www.bing.com/th?id=ONUT.qJPInRKgMqddDdTYn4qeAg&pid=News&w=800&h=450&c=7"
+     "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "link": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
+     "source": "Associated Press News",
+     "date": 1798133400000,
+     "image": "https://www.bing.com/th?id=ONUT.s7Zd4El5ZYvkMjqCnpKbcg&pid=News&w=800&h=450&c=7",
+     "summary": "OpenAI CEO Sam Altman warns AI has reached a turning point and urges stronger federal oversight."
     },
     {
-     "title": "Thunder vs Timberwolves AI Picks & Score Prediction: Christmas Day Projections",
-     "link": "https://www.covers.com/nba/thunder-vs-timberwolves-ai-picks-score-prediction-christmas-day-2026",
-     "source": "Covers.com",
-     "date": 1798185600000,
-     "image": "https://img.covers.com/cms/covers/99233f5b-fe1e-4f2a-8797-61564110ac57.webp"
-    },
-    {
-     "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-     "link": "https://www.yahoo.com/news/world/articles/britains-queen-camilla-miss-christmas-101341968.html",
-     "source": "Yahoo",
-     "date": 1798184460000,
-     "image": "https://s.yimg.com/lo/mysterio/api/f8b8cf75b2dcffd7d66666fc259a4ac5c30fcd2218d0a98db4330e045da74ffb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fb60b40b091e30706fa824143ca7d33ce.jpg_up.jpg"
+     "title": "King Charles says AI shouldn't eclipse humanity in Christmas address",
+     "link": "https://www.msn.com/en-us/news/other/king-charles-says-ai-shouldn-t-eclipse-humanity-in-christmas-address/ar-AA2kkxy6",
+     "source": "Insider on MSN",
+     "date": 1798201881000,
+     "image": "https://www.bing.com/th?id=ONUT._1hV8Tnvpbgl__p32ZKBkQ&pid=News&w=800&h=450&c=7",
+     "summary": "King Charles used his Christmas address to warn that AI shouldn't eclipse humanity."
     },
     {
      "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
      "link": "https://www.msn.com/en-us/news/other/pope-leo-s-christmas-message-wake-up-call-needed-on-ai/ar-AA2kkiBP",
      "source": "CNN on MSN",
-     "date": 1798184372000,
-     "image": "https://www.bing.com/th?id=ONUT.kYti_0axtc0p4Gu3UVgxLw&pid=News&w=800&h=450&c=7"
+     "date": 1798201452000,
+     "image": "https://www.bing.com/th?id=ONUT.kYti_0axtc0p4Gu3UVgxLw&pid=News&w=800&h=450&c=7",
+     "summary": "Pope Leo says the world needs a 'wake-up call' about advancing technology and disregard for human dignity."
     },
     {
-     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-     "link": "https://www.msn.com/en-us/technology/artificial-intelligence/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation/ar-AA2kkgRa",
-     "source": "Reuters on MSN",
-     "date": 1798172969000,
-     "image": "https://www.bing.com/th?id=ONUT.3Rg1V09WxyK2xbgQn0Krzw&pid=News&w=800&h=450&c=7"
+     "title": "Sen. Angela Paxton wants Texas to follow other states and ban legal personhood for AI",
+     "link": "https://www.yahoo.com/news/politics/articles/sen-angela-paxton-wants-texas-201844840.html",
+     "source": "Yahoo",
+     "date": 1798201080000,
+     "image": "https://s.yimg.com/lo/mysterio/api/53d4931abcbf3fa86d6564afcbe8955e6f856dc0ec6cec73c8054a5a6da21712/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsan_antonio_express_news_hearst_574%2Fe9e5761b19176ae3d0e1eb02edfab053.jpg",
+     "summary": "Texas Sen. Angela Paxton filed legislation to deny artificial intelligence systems legal personhood."
     },
     {
-     "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-     "link": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-     "source": "Insider",
-     "date": 1798168980000,
-     "image": "https://i.insider.com/6b2e30e33b3f4da208658551?width=1200&format=jpeg"
+     "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
+     "source": "The Motley Fool",
+     "date": 1798121040000,
+     "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
+     "summary": "Nvidia stock climbs as SpaceX reportedly plans $250 billion in AI chip spending."
     }
    ]
   },
@@ -198,42 +194,40 @@
      "link": "https://worldchess.com/news/turlov-freedom-fide-sponsorship-2027",
      "source": "worldchess",
      "date": 1798194600000,
-     "image": "https://cdn.sanity.io/images/dwrtw5oz/production/4b1b53d1f04ce4bdc4417eff180b9003146bcf6b-1024x683.jpg?rect=0,54,1024,576&w=720&h=405"
+     "image": "https://cdn.sanity.io/images/dwrtw5oz/production/4b1b53d1f04ce4bdc4417eff180b9003146bcf6b-1024x683.jpg?rect=0,54,1024,576&w=720&h=405",
+     "summary": "Chess elected its biggest sponsor president, and he signed the sponsorship on Christmas Eve."
     },
     {
-     "title": "India's Chess Stars Eye Year-End Glory At World Rapid & Blitz Championships",
-     "link": "https://www.news18.com/sports/chess/indias-chess-stars-eye-year-end-glory-at-world-rapid-blitz-championships-ws-l-10483632.html",
-     "source": "News18",
-     "date": 1798194540000,
-     "image": "https://www.bing.com/th?id=ONUT.ijw4_T6VUTbR5Z78v4dMhA&pid=News&w=800&h=450&c=7"
+     "title": "Uzbekistan's president honours world chess champion Sindarov and sets €430bn GDP target in annual address",
+     "link": "https://www.msn.com/en-xl/news/other/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-annual-address/ar-AA2kjA8g",
+     "source": "Euronews on MSN",
+     "date": 1798180935000,
+     "image": "https://www.bing.com/th?id=ONUT.zqGtFJcoC6kyo_SPwZR4Cg&pid=News&w=800&h=450&c=7",
+     "summary": "Uzbekistan's president honoured world chess champion Javokhir Sindarov in his annual address."
     },
     {
-     "title": "Chess Is a Spectator Sport. You Stand, You Keep Quiet and You Don't Know Who's Winning.",
-     "link": "https://worldchess.com/news/how-to-watch-chess-live",
-     "source": "worldchess",
-     "date": 1798192140000,
-     "image": "https://cdn.sanity.io/images/dwrtw5oz/production/03631e328fc09e2419998f859a4189baba631940-1024x683.jpg?rect=0,54,1024,576&w=720&h=405"
+     "title": "Who is Ramachandran Balagurunada Ramesh? Turkey's new Indian chess coach with strong R Praggnanandhaa connection",
+     "link": "https://www.msn.com/en-in/sports/general/who-is-ramachandran-balagurunada-ramesh-turkey-s-new-indian-chess-coach-with-strong-r-praggnanandhaa-connection/ar-AA2kkFUq",
+     "source": "Mint on MSN",
+     "date": 1798175158000,
+     "image": "https://www.bing.com/th?id=ONUT.fhO6CTI8ygM3HTM7mNUaNg&pid=News&w=800&h=450&c=7",
+     "summary": "Turkey's new Indian chess coach RB Ramesh has strong ties to R Praggnanandhaa and India's top players."
     },
     {
-     "title": "The Sovol M1D prints black and white chess pieces together in copy mode",
-     "link": "https://www.msn.com/en-us/news/other/the-sovol-m1d-prints-black-and-white-chess-pieces-together-in-copy-mode/vi-AA2kkHif",
-     "source": "YouTube on MSN",
-     "date": 1798189200000,
-     "image": "https://www.bing.com/th?id=ONUT.25UimE4jaUbShpficmkn8Q&pid=News&w=800&h=450&c=7"
+     "title": "FIDE World Rapid and Blitz Chess Championship: Arjun Erigaisi’s time has come; what about Nihal Sarin and Praggnanandhaa?",
+     "link": "https://timesofindia.indiatimes.com/sports/chess/fide-world-rapid-and-blitz-chess-championship-arjun-erigaisis-time-has-come-what-about-nihal-sarin-and-praggnanandhaa/articleshow/137038442.cms",
+     "source": "The Times of India",
+     "date": 1798167180000,
+     "image": "https://www.bing.com/th?id=ONUT.7H8UoS5yKPsMRVVLwAKY0A&pid=News&w=800&h=450&c=7",
+     "summary": "A preview of Indian hopes at the FIDE World Rapid and Blitz in Istanbul, led by Arjun Erigaisi."
     },
     {
-     "title": "Video. Uzbekistan honours chess champion Sindarov and sets €430bn GDP target",
-     "link": "https://www.euronews.com/video/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a",
-     "source": "Euronews",
-     "date": 1798184580000,
-     "image": "https://images.euronews.com/articles/stories/10/04/79/91/1200x675_cmsv2_38fa35ec-aba7-5dac-be51-e29594e55b62-10047991.jpg"
-    },
-    {
-     "title": "Türkiye turns to Indian chess grandmaster Ramesh in pursuit of international medals",
-     "link": "https://www.turkiyetoday.com/sports/turkiye-turns-to-indian-chess-grandmaster-ramesh-in-pursuit-of-international-medals-3235235",
-     "source": "Türkiye Today",
-     "date": 1798182840000,
-     "image": "https://img.turkiyetoday.com/images/2026/12/25/turkiye-turns-to-indian-chess-grandmaster-ramesh-in-pursuit-of-international-medals-3235235_20261225150045.jpg"
+     "title": "Will Magnus Carlsen lose his world No. 1 ranking? Five bold chess predictions for 2027",
+     "link": "https://www.dazn.com/en-US/news/chess/magnus-carlsen-world-number-one-five-bold-chess-predictions-2027-t3r/kv5z8ee9m71q1f3xmo1xcmn2g",
+     "source": "DAZN",
+     "date": 1798075980000,
+     "image": "https://www.bing.com/th?id=ONUT.l1jf_4Rrc-gxECivRFKRdg&pid=News&w=800&h=450&c=7",
+     "summary": "Five bold chess predictions for 2027, from Magnus Carlsen's No. 1 ranking to Gukesh's resurgence."
     }
    ]
   },
@@ -249,18 +243,18 @@
      "image": "https://www.bing.com/th?id=ONUT.GTOwGwGeju4xeOAW6NWDnw&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "Supercars drift at a Lelystad track",
-     "link": "https://www.msn.com/en-us/news/other/supercars-drift-at-a-lelystad-track/vi-AA2kkBfv",
-     "source": "CarSpotterQVS on MSN",
-     "date": 1798178631000,
-     "image": "https://www.bing.com/th?id=ONUT.1BkLel1pOIxv-b-WoNRAug&pid=News&w=800&h=450&c=7"
-    },
-    {
      "title": "Sick of watching plastic trash drift from their streets toward Florida’s coast, Orlando neighbors are building a movement to stop the flood before it starts",
      "link": "https://www.ecoportal.net/en/orlando-plastic-pollution-movement/50950/",
      "source": "EcoPortal.net",
      "date": 1798170900000,
      "image": "https://www.ecoportal.net/en/wp-content/uploads/2026/12/Sick-of-watching-plastic-trash-drift-from-their-streets-toward-Florida_s-coast-Orlando-neighbors-are-building-a-movement-to-stop-the-flood-before-it-starts.jpg"
+    },
+    {
+     "title": "Choosing a color for a 2026 drift car",
+     "link": "https://www.msn.com/en-us/autos/performance-cars/choosing-a-color-for-a-2026-drift-car/vi-AA2kl89W",
+     "source": "Evan Shanks on MSN",
+     "date": 1798164000000,
+     "image": "https://www.bing.com/th?id=ONUT.j9UADFAEXyuLwl27TmNEiA&pid=News&w=800&h=450&c=7"
     },
     {
      "title": "Levante To Be Relegated From The Spanish La Liga Primera Odds Drift To +104",
@@ -290,46 +284,28 @@
    "query": "BeamNG",
    "items": [
     {
-     "title": "BeamNG.drive \"Sternberg E-Series 2015-2020\"",
-     "link": "https://www.playground.ru/beamng_drive/file/beamng_drive_sternberg_e_series_2015_2020-1903029",
-     "source": "PlayGround.ru",
-     "date": 1798159020000,
-     "image": "https://i.playground.ru/e/r8_3HL8mtkBB17MqQq-5Yw.jpeg"
-    },
-    {
-     "title": "BeamNG.drive \"Gill-Rowe Kingsway 1948-1955\"",
-     "link": "https://www.playground.ru/beamng_drive/file/beamng_drive_gill_rowe_kingsway_1948_1955-1903023",
-     "source": "PlayGround.ru",
-     "date": 1798158600000,
-     "image": "https://i.playground.ru/e/rvgMG_hr6CeempEKxGTcaA.jpeg"
-    },
-    {
-     "title": "BeamNG.drive official update overview trailer",
-     "link": "https://www.msn.com/en-us/gaming/general/beamng-drive-official-update-overview-trailer/vi-AA2kgdX8",
-     "source": "Amazon S3 on MSN",
-     "date": 1798084600000,
-     "image": "https://www.bing.com/th?id=ONUT.eDOdlUXE1tQcfGecHZa5VQ&pid=News&w=800&h=450&c=7"
+     "title": "BeamNG.drive Update 0.41 Adds North Cascades Map, New Vehicles and More",
+     "link": "https://www.operationsports.com/beamng-drive-update-0-41-adds-north-cascades-map-new-vehicles-and-more/",
+     "source": "Operation Sports",
+     "date": 1797432840000,
+     "image": "https://www.bing.com/th?id=ONUT.BEC30dsTq5t-HnzqqAjDHQ&pid=News&w=800&h=450&c=7",
+     "summary": "BeamNG.drive's free 0.41 update adds the North Cascades map, new vehicles and more on Steam and PS5."
     },
     {
      "title": "BeamNG.drive Alone Beats Every Circuit and Rally Sim on Steam Combined",
      "link": "https://boxthislap.org/beamng-drive-steam-players-circuit-sims/",
      "source": "BoxThisLap",
      "date": 1798021860000,
-     "image": "https://www.bing.com/th?id=ONUT.s8KQrSRH6QQFimx4eXcqTw&pid=News&w=800&h=450&c=7"
+     "image": "https://www.bing.com/th?id=ONUT.s8KQrSRH6QQFimx4eXcqTw&pid=News&w=800&h=450&c=7",
+     "summary": "Live Steam numbers show BeamNG.drive outnumbering all dedicated circuit and rally sims combined."
     },
     {
      "title": "BeamNG.drive como simulador de rally: puntos fuertes, límites y cómo disfrutarlo",
      "link": "https://simracer.es/beamng-drive-como-simulador-de-rally-puntos-fuertes-limites-y-como-disfrutarlo/",
      "source": "simracer",
      "date": 1797955260000,
-     "image": "https://i0.wp.com/simracer.es/app/uploads/2026/12/beamngdrive-como-simulador-de-rally-puntos-fuertes-limites-y-como-disfrutarlo_01.webp?fit=1920%2C1080&ssl=1"
-    },
-    {
-     "title": "A Heavy Truck, Black Ice and No Winter Tires! This BeamNG.drive Mission Has It All!",
-     "link": "https://simulatoren-news.com/article/31756-a-heavy-truck-black-ice-and-no-winter-tires-this-beamng-drive-mission-has-it-all/",
-     "source": "simulatoren-news",
-     "date": 1798027200000,
-     "image": "https://simulatoren-news.com/media/4801-roads2-png/?thumbnail=large"
+     "image": "https://i0.wp.com/simracer.es/app/uploads/2026/12/beamngdrive-como-simulador-de-rally-puntos-fuertes-limites-y-como-disfrutarlo_01.webp?fit=1920%2C1080&ssl=1",
+     "summary": "A Spanish review weighs BeamNG.drive's strengths and limits as a rally simulator."
     }
    ]
   },
@@ -342,42 +318,32 @@
      "link": "https://boxthislap.org/assetto-corsa-evo-2026-year-in-review/",
      "source": "BoxThisLap",
      "date": 1798162260000,
-     "image": "https://www.bing.com/th?id=ONUT.-WdMf1UzQ6sBhRmRqNwdHw&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "“I Genuinely Was Apprehensive” – Tony Stewart Reveals What Finally Changed His Mind About Sim Racing",
-     "link": "https://sports.yahoo.com/nascar/articles/genuinely-apprehensive-tony-stewart-reveals-040814912.html",
-     "source": "Yahoo Sports",
-     "date": 1798142880000,
-     "image": "https://s.yimg.com/lo/mysterio/api/aac2697c20fefd739bed170e61fb5c29b61d254b3ceadfdcdbb0288b34d1c3c2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2F5d1c640a622a33576b6c659aa24bd590.jpg"
+     "image": "https://www.bing.com/th?id=ONUT.-WdMf1UzQ6sBhRmRqNwdHw&pid=News&w=800&h=450&c=7",
+     "summary": "A complete review of Assetto Corsa EVO in 2026 covers updates, free roam, mega servers and modding."
     },
     {
      "title": "iRacing Career Mode // Sports Car Ladder",
      "link": "https://www.iracing.com/iracing-career-mode-sports-car-ladder/",
      "source": "iRacing",
      "date": 1798106400000,
-     "image": "https://s100.iracing.com/wp-content/uploads/2026/11/career-mode-sports-car-featured-350x197.jpg"
+     "image": "https://s100.iracing.com/wp-content/uploads/2026/11/career-mode-sports-car-featured-350x197.jpg",
+     "summary": "iRacing's Career Mode Sports Car Ladder is available now, featuring multiple racing disciplines."
     },
     {
-     "title": "iRacing Weekly Tune-in | eSports & Community Events | December 24th to December 31st, 2026",
-     "link": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-24th-to-december-31st-2026/",
-     "source": "iRacing",
-     "date": 1798034400000,
-     "image": "https://s100.iracing.com/wp-content/uploads/2025/06/iR_WeeklyTuneIn_Thumbnail-350x197.jpg"
+     "title": "“I Genuinely Was Apprehensive” – Tony Stewart Reveals What Finally Changed His Mind About Sim Racing",
+     "link": "https://sports.yahoo.com/nascar/articles/genuinely-apprehensive-tony-stewart-reveals-040814912.html",
+     "source": "Yahoo Sports",
+     "date": 1798142880000,
+     "image": "https://s.yimg.com/lo/mysterio/api/aac2697c20fefd739bed170e61fb5c29b61d254b3ceadfdcdbb0288b34d1c3c2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2F5d1c640a622a33576b6c659aa24bd590.jpg",
+     "summary": "Tony Stewart reveals what finally changed his mind about sim racing after years of apprehension."
     },
     {
-     "title": "Rally racing simulator setup and configuration tips",
-     "link": "https://www.msn.com/en-us/gaming/racing-games/rally-racing-simulator-setup-and-configuration-tips/vi-AA1t7t5H",
-     "source": "Xpertgamingtech on MSN",
-     "date": 1797996781000,
-     "image": "https://www.bing.com/th?id=ONUT.pxHG3CdPWNK1mHUvsm-AEQ&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "A closer look at Nissan Silvia mod features in Assetto Corsa",
-     "link": "https://www.msn.com/en-us/gaming/general/a-closer-look-at-nissan-silvia-mod-features-in-assetto-corsa/vi-AA1uu0IW",
-     "source": "Xpertgamingtech on MSN",
-     "date": 1797996744000,
-     "image": "https://www.bing.com/th?id=ONUT.WlG1SoN5uBQoHK9zwTWFaw&pid=News&w=800&h=450&c=7"
+     "title": "Every racing game releasing in 2027",
+     "link": "https://traxion.gg/every-racing-game-releasing-in-2027/",
+     "source": "Traxion.GG",
+     "date": 1798063200000,
+     "image": "https://www.bing.com/th?id=ONUT.e594aHZ3iHsSVj1LQrzz1w&pid=News&w=800&h=450&c=7",
+     "summary": "Traxion previews every racing game releasing in 2027 for driving and simulation fans."
     }
    ]
   },
@@ -386,46 +352,36 @@
    "query": "\"GTA 6\" OR \"GTA VI\"",
    "items": [
     {
+     "title": "Modder ports GTA V world into GTA VI and shows the result",
+     "link": "https://ixbt.games/en/news/2026/12/25/modder-ports-gta-v-world-into-gta-vi-and-shows-the-result.html",
+     "source": "iXBT.games",
+     "date": 1798211940000,
+     "image": "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1848302/media-c6e168fe6136b5080dac17ff9f445e3d172768ad0052f27a1eb6651d5ecd0755.png",
+     "summary": "A modder ported the GTA V world into GTA VI and showed the result on unofficial PC ports."
+    },
+    {
+     "title": "The real estate divide that inspired GTA VI: From Miami Beach to Florida’s poorest towns",
+     "link": "https://www.msn.com/en-us/news/other/the-real-estate-divide-that-inspired-gta-vi-from-miami-beach-to-florida-s-poorest-towns/ar-AA2kjs9D",
+     "source": "Realtor.com on MSN",
+     "date": 1798164000000,
+     "image": "https://www.bing.com/th?id=ONUT.Z78y3aNa8lLnQBw09269OQ&pid=News&w=800&h=450&c=7",
+     "summary": "The real estate divide from Miami Beach to Florida's poorest towns inspired GTA VI's world."
+    },
+    {
+     "title": "GTA 6 PC release prediction: Before 2028 is favored and fairly priced",
+     "link": "https://spilled.gg/gta-6-pc-release-odds/",
+     "source": "spilled",
+     "date": 1798209240000,
+     "image": "https://spilled.gg/wp-content/uploads/gta-6-pc-release-prediction.webp",
+     "summary": "Kalshi's prediction market favours a GTA 6 PC release before 2028 at fairly priced odds."
+    },
+    {
      "title": "Your GTA 6 ultimate edition guide: First chapter bonuses revealed!",
-     "link": "https://www.msn.com/en-us/news/other/your-gta-6-ultimate-edition-guide-first-chapter-bonuses-revealed/vi-AA2kkODF",
+     "link": "https://www.msn.com/en-us/gaming/gaming-platforms/your-gta-6-ultimate-edition-guide-first-chapter-bonuses-revealed/vi-AA2kkODF",
      "source": "PC Gamer on MSN",
      "date": 1798196400000,
-     "image": "https://www.bing.com/th?id=ONUT.M4NBjJd_mQpB2VAVM8zgzg&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "GTA 6 has a giant deer that smiles at you and how to find it",
-     "link": "https://www.msn.com/en-us/lifestyle/other/gta-6-has-a-giant-deer-that-smiles-at-you-and-how-to-find-it/ar-AA2klbl2",
-     "source": "Clownfish TV on MSN",
-     "date": 1798189318000,
-     "image": "https://www.bing.com/th?id=ONUT.8r_SQYsOKV4C0_iS2qUtgg&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "Found GTA 6 Under the Christmas Tree? Don’t Start Playing Before Reading This",
-     "link": "https://beebom.com/gta-6-christmas-gift-beginner-tips-to-get-started/",
-     "source": "Beebom",
-     "date": 1798189140000,
-     "image": "https://static.beebom.com/wp-content/uploads/2026/12/gta-6-jason-lucia-christmas.jpg?w=1200&quality=75"
-    },
-    {
-     "title": "Did you get GTA VI for Christmas? Here are eight weird things to do",
-     "link": "https://www.thetimes.com/culture/gaming/article/gta-vi-what-do-side-missions-ww8702fp8",
-     "source": "The Times",
-     "date": 1798189140000,
-     "image": "https://www.bing.com/th?id=ONUT.KC9Sx5ZuAHHdPbGj_Jueag&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "GTA 6 Video Games: All 4 Playable Games, the Arcade Cabinets and Stick Fiddler",
-     "link": "https://www.neonlightsmedia.com/blog/gta-6-arcade-video-games",
-     "source": "neonlightsmedia.com",
-     "date": 1798179360000,
-     "image": "https://www.bing.com/th?id=ONUT.zURy1F2-ZA_SFdZawCa-3A&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "GTA 6 Christmas House Location: Rudolph Boat, Festive Poodle & Holiday Secrets",
-     "link": "https://gamerant.com/gta-6-christmas-house-location-rudolph-boat-poodle/",
-     "source": "Game Rant",
-     "date": 1798174320000,
-     "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/gta-6-christmas-house-1.jpg?w=1600&h=900&fit=crop"
+     "image": "https://www.bing.com/th?id=ONUT.BwLFd_pF0jHGY1bt1ydD6g&pid=News&w=800&h=450&c=7",
+     "summary": "PC Gamer reveals GTA 6 Ultimate Edition first chapter bonuses and early-game exclusives."
     }
    ]
   },
@@ -434,46 +390,44 @@
    "query": "\"AI agents\" OR Anthropic OR OpenAI",
    "items": [
     {
-     "title": "rohit on X: \"Interestingly these openai agent messages don't pass as AI written in pangram\"",
-     "link": "https://x.com/krishnanrohit/status/2136523903166263441",
-     "source": "X",
-     "date": 1798193220000,
-     "image": "https://www.bing.com/th?id=ONUT.Q6Wa0DEQbCf7ovst93JNIg&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
-     "link": "https://www.latimes.com/business/story/2026-12-25/openais-altman-warns-ai-has-reached-turning-point-urges-stronger-federal-oversight",
-     "source": "Los Angeles Times",
-     "date": 1798191660000,
-     "image": "https://ca-times.brightspotcdn.com/dims4/default/4e18446/2147483647/strip/true/crop/5353x2810+0+379/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fc0%2F1d%2F2200a10a48adb75f280ad151d206%2F5976cf490f424eaabf4b2068f75abec7.jpg"
+     "title": "This Week in Tech: AI Agents Go Off Script, Gmail Backtracks, and Arc Shuts Down",
+     "link": "https://www.techrepublic.com/article/this-week-in-tech-ai-agents-go-off-script-gmail-backtracks-and-arc-shuts-down/",
+     "source": "TechRepublic",
+     "date": 1798182000000,
+     "image": "https://www.bing.com/th?id=ONUT.z2xA8-AQfnghbQFJu-dH7Q&pid=News&w=800&h=450&c=7",
+     "summary": "This Week in Tech covers AI agents going off script, Gmail backtracking and Arc shutting down."
     },
     {
      "title": "Hugging Face CEO sends OpenAI a blunt message",
      "link": "https://www.thestreet.com/technology/hugging-face-ceo-sends-openai-a-blunt-message",
      "source": "TheStreet",
      "date": 1798188420000,
-     "image": "https://www.bing.com/th?id=ONUT.5Tqj3hFArqlTaemX2xQ5rQ&pid=News&w=800&h=450&c=7"
+     "image": "https://www.bing.com/th?id=ONUT.5Tqj3hFArqlTaemX2xQ5rQ&pid=News&w=800&h=450&c=7",
+     "summary": "Hugging Face's CEO sends OpenAI a blunt message over Sam Altman's federal oversight push."
     },
     {
      "title": "Claude users cancel subscriptions over AI training limits Anthropic won't apply to itself",
      "link": "https://www.thecooldown.com/green-tech/claude-users-cancel-anthropic-training-restrictions/",
      "source": "The Cool Down",
      "date": 1798188240000,
-     "image": "https://www.thecooldown.com/wp-content/uploads/2026/12/claudeistock1223.jpg"
+     "image": "https://www.thecooldown.com/wp-content/uploads/2026/12/claudeistock1223.jpg",
+     "summary": "Some Claude users cancel subscriptions over AI training limits Anthropic won't apply to itself."
     },
     {
      "title": "Anthropic’s revenue grew 1,200% in nine months, but so did a $104 billion loss. Is its stock worth buying for 2027?",
-     "link": "https://www.msn.com/en-us/news/other/anthropic-s-revenue-grew-1200-in-nine-months-but-so-did-a-104-billion-loss-is-its-stock-worth-buying-for-2027/ar-AA2kkaA2",
+     "link": "https://www.msn.com/en-us/money/economy/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-104-billion-loss-is-its-stock-worth-buying-for-2027/ar-AA2kkaA2",
      "source": "The Motley Fool on MSN",
      "date": 1798186921000,
-     "image": "https://www.bing.com/th?id=ONUT.06k0hko89Ez_NFbpX_TraQ&pid=News&w=800&h=450&c=7"
+     "image": "https://www.bing.com/th?id=ONUT.06k0hko89Ez_NFbpX_TraQ&pid=News&w=800&h=450&c=7",
+     "summary": "Anthropic's revenue grew 1,200% in nine months, but so did a $104 billion loss."
     },
     {
-     "title": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
-     "link": "https://finance.yahoo.com/technology/ai/articles/sam-altman-openai-substantially-slowed-155030851.html",
-     "source": "Yahoo Finance",
-     "date": 1798185000000,
-     "image": "https://www.bing.com/th?id=ONUT.bO7QwmSpNLIDTETehfgYBg&pid=News&w=800&h=450&c=7"
+     "title": "AI agents offered to do your Christmas shopping—so why did shoppers keep their wallets?",
+     "link": "https://www.msn.com/en-us/news/other/ai-agents-offered-to-do-your-christmas-shopping-so-why-did-shoppers-keep-their-wallets/ar-AA2kkrne",
+     "source": "Dagens.com on MSN",
+     "date": 1798178520000,
+     "image": "https://www.bing.com/th?id=ONUT.go-1jEvoPygGHyJeOIFUaA&pid=News&w=800&h=450&c=7",
+     "summary": "AI agents pitched to handle Christmas shopping saw shoppers keep their wallets shut."
     }
    ]
   },
@@ -482,25 +436,25 @@
    "query": "Netherlands",
    "items": [
     {
-     "title": "Meta Glasses Banned From Sale in the Netherlands as Amsterdam Court Rules They Break Privacy Law",
-     "link": "https://www.ghacks.net/2026/12/25/meta-glasses-banned-netherlands-amsterdam-court/",
-     "source": "Ghacks Technology News",
-     "date": 1798180620000,
-     "image": "https://www.bing.com/th?id=ONUT.Bn1NNJytiz8VHWplMzpadA&pid=News&w=800&h=450&c=7"
+     "title": "Netherlands bans sales of Meta glasses and processing of image data",
+     "link": "https://www.heise.de/en/news/Netherlands-bans-sales-of-Meta-glasses-and-processing-of-image-data-11571600.html",
+     "source": "heise online",
+     "date": 1798206540000,
+     "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/0/8/3/shutterstock_2397215569-1d86dbbfb56eb2ef.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200"
     },
     {
-     "title": "Netherlands bans Meta smart glasses",
-     "link": "https://www.msn.com/en-ph/news/other/netherlands-bans-meta-smart-glasses/ar-AA2khMi0",
-     "source": "Inquirer Technology on MSN",
-     "date": 1798157234000,
-     "image": "https://www.bing.com/th?id=ONUT.UXyX2GuYOwQ4aSFuNxhXkg&pid=News&w=800&h=450&c=7"
+     "title": "Meta glasses ban in the Netherlands: What it means for US owners of Ray-Ban Meta smart glasses and why a Dutch court raised privacy concerns",
+     "link": "https://economictimes.indiatimes.com/news/international/world-news/meta-glasses-ban-in-the-netherlands-what-it-means-for-us-owners-of-ray-ban-meta-smart-glasses-and-why-a-dutch-court-raised-privacy-concerns/articleshow/137038037.cms",
+     "source": "The Economic Times",
+     "date": 1798203900000,
+     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-110812,resizemode-75,msid-137038037/news/international/world-news/meta-glasses-ban-in-the-netherlands-what-it-means-for-us-owners-of-ray-ban-meta-smart-glasses-and-why-a-dutch-court-raised-privacy-concerns.jpg"
     },
     {
-     "title": "AI glasses face sales ban in Netherlands over hidden camera fears",
-     "link": "https://www.msn.com/en-xl/technology/artificial-intelligence/ai-glasses-face-sales-ban-in-netherlands-over-hidden-camera-fears/ar-AA2kiEXh",
-     "source": "The Chosun Ilbo on MSN",
-     "date": 1798156002000,
-     "image": "https://www.bing.com/th?id=ONUT.6KFr43R0QBypJzQ8qbtsVQ&pid=News&w=800&h=450&c=7"
+     "title": "Netherlands bans Meta smart glasses over privacy concerns",
+     "link": "https://www.msn.com/en-us/news/other/netherlands-bans-meta-smart-glasses-over-privacy-concerns/ar-AA2kkUVm",
+     "source": "Minneapolis Bulletin on MSN",
+     "date": 1798199942000,
+     "image": "https://www.bing.com/th?id=ONUT.mMGrecv2GQgmJ5WQCU5Hnw&pid=News&w=800&h=450&c=7"
     },
     {
      "title": "Meta smart glasses banned in Netherlands due to privacy concerns",
@@ -510,18 +464,18 @@
      "image": "https://www.bing.com/th?id=ONUT.rvrS9PnZ2FQ2U_A34UeNBQ&pid=News&w=800&h=450&c=7"
     },
     {
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "link": "https://www.yahoo.com/news/world/articles/sale-meta-smart-glasses-banned-123205791.html?bcmt=1",
-     "source": "Yahoo",
-     "date": 1798101540000,
-     "image": "https://s.yimg.com/lo/mysterio/api/bb2db98ffb98ff26c1cf821b18b4706fa5fddb6e0d55188197b5bebc58bd55db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fa25640cd1cfb045ee978d7324bba1e20.jpg"
+     "title": "Netherlands bans Meta smart glasses",
+     "link": "https://www.bbc.com/audio/play/p0pw246q",
+     "source": "BBC",
+     "date": 1798205220000,
+     "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0pw2477.jpg"
     },
     {
-     "title": "Dutch Court Orders Meta to Pull Smart Glasses From Sale in the Netherlands",
-     "link": "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-pull-155929967.html",
-     "source": "Yahoo",
-     "date": 1798099140000,
-     "image": "https://s.yimg.com/lo/mysterio/api/9fa5cde78224ccd122567db30a79b4517f88a7e29fec6e480f222da67a36df54/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F1cfb2baefbd10b8a58cb57c7e45bf94c.jpg"
+     "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+     "link": "https://www.msn.com/en-us/news/other/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/ar-AA2khFVq",
+     "source": "Los Angeles Times on MSN",
+     "date": 1798108206000,
+     "image": "https://www.bing.com/th?id=ONUT.qdZnFLqnu-AoV_4_Ru-CEg&pid=News&w=800&h=450&c=7"
     }
    ]
   },
@@ -530,39 +484,36 @@
    "query": "RC crawler OR Traxxas OR Axial RC",
    "items": [
     {
-     "title": "Weihnachtsaktion in Hachenburg - 50 Kinder erhalten Spielwarengutscheine",
-     "link": "https://www.ww-kurier.de/artikel/179896-weihnachtsaktion-in-hachenburg---50-kinder-erhalten-spielwarengutscheine",
-     "source": "Westerwald Kurier",
-     "date": 1798008840000,
-     "image": "https://www.ak-kurier.de/akkurier/www/upload/habakukha231226.jpg"
-    },
-    {
      "title": "Can a $1 RC Rock Crawler Keep Up With a $2,000 One? Kevin Talbot Found Out",
      "link": "https://www.motorbiscuit.com/can-a-1-rc-rock-crawler-keep-up-with-a-2000-one-kevin-talbot-found-out/",
      "source": "MotorBiscuit",
      "date": 1797674700000,
-     "image": "https://www.motorbiscuit.com/wp-content/uploads/2026/12/kevin-talbot-rc-jeep-range-rover-enhanced.jpg"
+     "image": "https://www.motorbiscuit.com/wp-content/uploads/2026/12/kevin-talbot-rc-jeep-range-rover-enhanced.jpg",
+     "summary": "Kevin Talbot tested whether a $1 RC rock crawler can keep up with a $2,000 one."
     },
     {
-     "title": "Axial Wraith RC crawler review and off-road performance",
-     "link": "https://www.msn.com/en-us/news/other/axial-wraith-rc-crawler-review-and-off-road-performance/vi-AA1I85VU",
-     "source": "RC Test Fight on MSN",
-     "date": 1797189518000,
-     "image": "https://www.bing.com/th?id=ONUT.UpJGC4vOpwsuN66jTLSQ-Q&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "Traxxas Maxx Slash: Built for tough RC performance",
-     "link": "https://www.msn.com/en-ca/autos/general/traxxas-maxx-slash-built-for-tough-rc-performance/vi-AA2jpr6P",
+     "title": "Is the Traxxas Slash BL-2S a better buy than the VXL?",
+     "link": "https://www.msn.com/en-ca/news/other/is-the-traxxas-slash-bl-2s-a-better-buy-than-the-vxl/vi-AA2jWBlZ",
      "source": "kpopRC on MSN",
-     "date": 1797061223000,
-     "image": "https://www.bing.com/th?id=ONUT.2bMKJFXXfihk8H0_8CkPkA&pid=News&w=800&h=450&c=7"
+     "date": 1797677475000,
+     "image": "https://www.bing.com/th?id=ONUT.yyF3TFVZmmqidanmt6U0yw&pid=News&w=800&h=450&c=7",
+     "summary": "A comparison asks whether the Traxxas Slash BL-2S is a better buy than the VXL version."
     },
     {
      "title": "Traxxas Maxx Slash vs. ARRMA Mojave: RC racing showdown",
      "link": "https://www.msn.com/en-ca/news/other/traxxas-maxx-slash-vs-arrma-mojave-rc-racing-showdown/vi-AA2jpyoM",
      "source": "kpopRC on MSN",
      "date": 1797054953000,
-     "image": "https://www.bing.com/th?id=ONUT.2vWfG1EkP1v5hGZJNxuJPw&pid=News&w=800&h=450&c=7"
+     "image": "https://www.bing.com/th?id=ONUT.2vWfG1EkP1v5hGZJNxuJPw&pid=News&w=800&h=450&c=7",
+     "summary": "The Traxxas Maxx Slash and ARRMA Mojave go head-to-head in an RC racing showdown."
+    },
+    {
+     "title": "Axial Wraith RC crawler review and off-road performance",
+     "link": "https://www.msn.com/en-us/news/other/axial-wraith-rc-crawler-review-and-off-road-performance/vi-AA1I85VU",
+     "source": "RC Test Fight on MSN",
+     "date": 1797189518000,
+     "image": "https://www.bing.com/th?id=ONUT.UpJGC4vOpwsuN66jTLSQ-Q&pid=News&w=800&h=450&c=7",
+     "summary": "A review covers the Axial Wraith RC crawler's features, off-road capability and performance."
     }
    ]
   },
@@ -571,46 +522,44 @@
    "query": "ESP32 OR Arduino OR Raspberry Pi",
    "items": [
     {
-     "title": "Building a Better Uno",
-     "link": "https://www.hackster.io/news/building-a-better-uno-152c1a7b3a7a",
-     "source": "Hackster.io",
-     "date": 1798184280000,
-     "image": "https://www.bing.com/th?id=ONUT.eI6glhTagknS238o61twaQ&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "5 Raspberry Pi Projects Users Say Will Upgrade Any Smart Home Setup",
-     "link": "https://www.aol.com/articles/5-raspberry-pi-projects-users-043500000.html",
-     "source": "AOL",
-     "date": 1798144500000,
-     "image": "https://hermes.media.static.aol.com/media/2026/12/25/207fdf6e-e8f6-38be-8dd8-52e32f5eaa84/8fc9b580-2a79-4b9d-a8f8-efc01c299576.jpg"
-    },
-    {
      "title": "macOS 27 Boots on Raspberry Pi 5 and Ampere-Based Thelio Astra, With AMD GPU Support",
      "link": "https://xenospectrum.com/en/arm-hackintosh-macos-27-amd-gpu/",
      "source": "xenospectrum",
      "date": 1798135260000,
-     "image": "https://www.bing.com/th?id=ONUT.WJdfKRX6k5ogMaL5ataKoA&pid=News&w=800&h=450&c=7"
+     "image": "https://www.bing.com/th?id=ONUT.WJdfKRX6k5ogMaL5ataKoA&pid=News&w=800&h=450&c=7",
+     "summary": "Jeff Geerling got macOS 27 booting on a Raspberry Pi 5 and an Ampere-based Thelio Astra."
     },
     {
-     "title": "Almost anything is a better buy for your homelab than the Raspberry Pi 5",
-     "link": "https://www.msn.com/en-us/technology/hardware-and-devices/almost-anything-is-a-better-buy-for-your-homelab-than-the-raspberry-pi-5/ar-AA2kjlT6",
+     "title": "Building a Better Uno",
+     "link": "https://www.hackster.io/news/building-a-better-uno-152c1a7b3a7a",
+     "source": "Hackster.io",
+     "date": 1798184280000,
+     "image": "https://www.bing.com/th?id=ONUT.eI6glhTagknS238o61twaQ&pid=News&w=800&h=450&c=7",
+     "summary": "The MicroPetal Uno gives the classic Arduino Uno Arm-powered performance without sacrifices."
+    },
+    {
+     "title": "I gave Claude Code an ESP32 and a dumb appliance, and it made the appliance work with Home Assistant",
+     "link": "https://www.xda-developers.com/gave-claude-code-esp32-dumb-appliance-made-appliance-work-home-assistant/",
+     "source": "XDA Developers",
+     "date": 1798099200000,
+     "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/washer-esp32-hero.png?w=1600&h=900&fit=crop",
+     "summary": "Claude Code paired with an ESP32 made a dumb appliance work with Home Assistant."
+    },
+    {
+     "title": "5 more ESP32 operating systems to try out this weekend (Dec 25-27)",
+     "link": "https://www.msn.com/en-us/technology/hardware-and-devices/5-more-esp32-operating-systems-to-try-out-this-weekend-dec-25-27/ar-AA2klwoF",
      "source": "How-To Geek on MSN",
-     "date": 1798115414000,
-     "image": "https://www.bing.com/th?id=ONUT.gnY0btyKaH-crh9DROp1vw&pid=News&w=800&h=450&c=7"
+     "date": 1798167615000,
+     "image": "https://www.bing.com/th?id=ONUT.rTX4Ql6-itS70mr7gVaVuw&pid=News&w=800&h=450&c=7",
+     "summary": "Five more ESP32 operating systems to try running natively on your microcontroller this weekend."
     },
     {
-     "title": "How to control a BLDC with an Arduino",
-     "link": "https://www.msn.com/en-us/technology/robotics/how-to-control-a-bldc-with-an-arduino/vi-AA2khYaQ",
-     "source": "The Engineering Mindset on MSN",
-     "date": 1798115328000,
-     "image": "https://www.bing.com/th?id=ONUT.dy-9nz90iq1VxzBV3OTFGw&pid=News&w=800&h=450&c=7"
-    },
-    {
-     "title": "What Do You Want to Build This Holiday?",
-     "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-     "source": "EE Times",
-     "date": 1798103760000,
-     "image": "https://www.bing.com/th?id=ONUT.epfJyk7B5_d9qjdc_CW8eA&pid=News&w=800&h=450&c=7"
+     "title": "I changed a setting and now my Raspberry Pi has a proper sleep mode",
+     "link": "https://www.howtogeek.com/changed-setting-raspberry-pi-proper-sleep-mode/",
+     "source": "How-To Geek",
+     "date": 1798158600000,
+     "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/12/raspberry-pi-500-cmd-key-1.jpg?w=1600&h=900&fit=crop",
+     "summary": "A simple setting change gives the Raspberry Pi a proper sleep mode."
     }
    ]
   },
@@ -684,60 +633,60 @@
    "layout": "list",
    "items": [
     {
-     "title": "Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time",
-     "link": "https://www.foxnews.com/outkick-sports/shaquille-oneal-rob-gronkowski-share-go-to-christmas-movies-all-time",
-     "source": "🔥 movies · 2000+ searches · Fox News",
-     "date": 1798226400000,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4ZMTPVhBGZK0ft41gQN2xoRBZ_LmaEHhiGjJk4WpS96rM78fBGXzDbcA-3YQ"
+     "title": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers",
+     "link": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+     "source": "🔥 flights canceled · 500000+ searches · CBS News",
+     "date": 1798240800000,
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Rnno7SaeuuU3YEbH-UlS4gzJZVxthzWPfPZ9BuVMCaEugdAIjVepFEOSWMY"
     },
     {
-     "title": "“They’ve Got Multiple Issues That Appear to Be Unsolvable”: Colin Cowherd Sounds Alarm on Matt LaFleur as Packers Face Potential Playoff Miss",
-     "link": "https://sports.yahoo.com/nfl/articles/ve-got-multiple-issues-appear-185704314.html",
-     "source": "🔥 matt lafleur · 1000+ searches · Yahoo Sports",
-     "date": 1798226400000,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0PMVtAomb7gctQq7CJbuhWGZGecyqObSU0PMujW3T76zyVbwPKLUI1cZ6AqQ"
+     "title": "Ty Johnson Week 16 Preview vs. the Broncos",
+     "link": "https://www.newsbreak.com/iheartsports-399562707/5088292937287-ty-johnson-week-16-preview-vs-the-broncos",
+     "source": "🔥 ty johnson · 500+ searches · NewsBreak: Local News & Alerts",
+     "date": 1798240800000,
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-lyXauwqF0RU0eF3scU2uBHpOR4T2iQH0tBWuwLusW2lRHDSDtGzTIl8teaY"
     },
     {
-     "title": "Pregnant Hilary Swank, 52, shares rare photo of twins celebrating Christmas ahead of baby No. 3’s arrival",
-     "link": "https://pagesix.com/2026/12/25/celebrity-news/pregnant-hilary-swank-52-shares-rare-photo-of-twins-celebrating-christmas-ahead-of-baby-no-3s-arrival/",
-     "source": "🔥 hilary swank · 500+ searches · Page Six",
-     "date": 1798226400000,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8rlCUuoARiYiGox4ABn3Z4Bvd0nPlho7Zd6L8LcbzuiHU8tRFdBQBZQZ-rE8"
+     "title": "76ers’ Tacko Fall caught smiling while choking out Steven Adams has TV broadcast dying",
+     "link": "https://sports.yahoo.com/nba/articles/76ers-tacko-fall-caught-smiling-184838462.html",
+     "source": "🔥 tacko fall · 200+ searches · Yahoo Sports",
+     "date": 1798240800000,
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOxqe141OCbv3VKPRGWMzzvvqQSjkfLQwWmymqaMdwXTiLgZ_pHEbbJgkCkgU"
     },
     {
-     "title": "Savion Williams has found his groove at receiver",
-     "link": "https://www.packers.com/news/savion-williams-has-found-his-groove-at-receiver-dec-23-2026",
-     "source": "🔥 savion williams · 500+ searches · Green Bay Packers – packers.com",
-     "date": 1798226400000,
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZn923uhwoBZYcdgWi0tY-qgl1XDqGuRsCTbcynGLkysIg7D6rDPxFqYhSbRE"
+     "title": "Timothy Olyphant's 6-Part Masterpiece Western Will Hook You in Just 3 Minutes",
+     "link": "https://collider.com/justified-timothy-olyphant-opening-scene-western/",
+     "source": "🔥 timothy olyphant · 200+ searches · Collider",
+     "date": 1798240800000,
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5og6YfVbZmrgBQg5ZHUNESPiWlFicxviq0FSEyB-12OHLmwP19-ThX9ezJmM"
     },
     {
-     "title": "Focker In-Law 4K Blu-ray and Blu-ray",
-     "link": "https://www.blu-ray.com/news/?id=39500",
-     "source": "🔥 ben stiller · 500+ searches · Blu-ray.com",
-     "date": 1798225800000,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhtrSa_jQfNaOIDph--1MHoU_48by6IVW76Kxlb7k9qU0vOFOmfA_Y2gucwtk"
+     "title": "Druski mockumentary on Black megachurches follows comedic predecessors",
+     "link": "https://religionnews.com/2026/12/22/druski-mockumentary-on-black-megachurches-follows-comedic-predecessors/",
+     "source": "🔥 druski · 200+ searches · Religion News Service",
+     "date": 1798240800000,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLFaly_FNO7BbG9EzUHyxtJi-MfTZHaJwnjf-vofhQbhlDJhUdercnnAENvzQ"
     },
     {
-     "title": "How Jaylon Johnson is different from last time Bears played Packers",
-     "link": "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/23/bears-jaylon-johnson-different-last-packers-game-analytics/93356285007/",
-     "source": "🔥 jaylon johnson · 200+ searches · Bears Wire",
-     "date": 1798225800000,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiP8CWR1cdoTXcsg0J58b7peda4auRSNRRxGr8ffnLTOgPdhiTTTOVPeZOJ2k"
+     "title": "Kevin Hart Hilariously FaceTimes Emily Blunt After Dwayne Johnson Calls Her His Best Friend (Exclusive)",
+     "link": "https://people.com/kevin-hart-facetimes-emily-blunt-after-dwayne-johnson-calls-her-his-best-friend-exclusive-12383165",
+     "source": "🔥 kevin hart · 500+ searches · People.com",
+     "date": 1798240200000,
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqDrchDn-G1Pc2nhwPy4cQilXzb-cb7AwyJbElF8ND4GiV0vXKhJPs_ItbfxU"
     },
     {
-     "title": "WRs Christian Watson, Matthew Golden on pace to make Packers history",
-     "link": "https://www.packers.com/news/wrs-christian-watson-matthew-golden-on-pace-to-make-packers-history-dec-19-2026",
-     "source": "🔥 matthew golden · 2000+ searches · Green Bay Packers – packers.com",
-     "date": 1798225200000,
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCt2Hu8f2lKGXhimU-AL5MAZCMcdWVIS8gSJcl5Ikeiea0X5rs72Q8sTlDdm0"
+     "title": "Jake LaRavia is the ‘Glue Guy’ who holds the surging Lakers together",
+     "link": "https://www.latimes.com/sports/lakers/newsletter/2026-12-22/lakers-jake-laravia-contributions-team",
+     "source": "🔥 jake laravia · 200+ searches · Los Angeles Times",
+     "date": 1798240200000,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiA-GgEoHb2DGpl_WCL_tXf6DtmaC9suK3o8PF0lZVAMZZQCxxXHbvsykFafg"
     },
     {
-     "title": "Who will find the end zone? Top predicted TD scorers for Week 16",
-     "link": "https://www.espn.com/espn/betting/story/_/id/50874239/nfl-week-16-touchdown-betting-odds-scoring-predictions",
-     "source": "🔥 christian watson · 2000+ searches · ESPN",
-     "date": 1798225200000,
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsQxMrfGs-1ntDGGVdyBHwHNLpqB_keTIeD_P55iEWhgJxYr7vAHbX5skWVgg"
+     "title": "Eastern Notes: Wilson, Powell, Harden, Hawks, Nets",
+     "link": "https://www.hoopsrumors.com/2026/12/eastern-notes-wilson-powell-harden-hawks-nets.html",
+     "source": "🔥 adem bona · 200+ searches · Hoops Rumors",
+     "date": 1798239600000,
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVvcC_TolAqEWElZL9uVai6Ae0_Fvm9BUXCAbTK-b5mljbrBlW03GBpQ3ZIXQ"
     }
    ]
   }
