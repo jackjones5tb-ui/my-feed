@@ -234,9 +234,9 @@ for (const r of results) {
   }
 }
 // editor didn't answer this time: keep the last good briefing (up to a day old)
-let briefingAt = Date.now();
-if (!briefing.length && previous.briefing?.length && Date.now() - (previous.briefingAt || previous.updated || 0) < 864e5) {
-  briefing = previous.briefing; briefingAt = previous.briefingAt || previous.updated; editorModel = previous.editor || null;
+let briefingAt = briefing.length ? Date.now() : null;
+if (!briefing.length && previous.briefing?.length && previous.briefingAt && Date.now() - previous.briefingAt < 2 * 864e5) {
+  briefing = previous.briefing; briefingAt = previous.briefingAt; editorModel = previous.editor || null;
   console.log("[editor] kept the previous briefing");
 }
 await writeFile("data.json", JSON.stringify({ updated: Date.now(), editor: editorModel, briefing, briefingAt, topics: results }, null, 1));
